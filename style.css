@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Reem+Kufi:wght@400..700&display=swap');
+
+body {
+    height: 100%;
+    margin: 0;
+    text-align: center;
+    font-family: "EB Garamond", serif;
+}
+
+.arabic {
+    font-family: "Amiri", serif;
+}
+
+h1 {
+    margin: 5px 0;
+    font-family: "Reem Kufi", serif;
+    color: darkorange;
+    font-size: 26px;
+}
+
+#middle {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+#footer {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translate(-50%, -130%);
+    font-size: 12px;
+}
+
+#stamp {
+    opacity: 25%
+}
