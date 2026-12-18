@@ -29,7 +29,9 @@ const go=i=>wheel.scrollTo({top:Math.max(0,Math.min(items.length-1,i))*row(),beh
 // surah: 1-114, ayah: optional integer
 function goTo(surah, ayah){
   wheel.style.display="none";
-  card.innerHTML=`<h1>${wheelSurahs[surah-1]}</h1>`+(ayah!==undefined?`<p>Ayah ${ayah}</p>`:"");
+  const file=String(surah).padStart(3,"0")+".json";
+  const name=wheelSurahs[surah-1].replace(/^\d+\.\s*/,""); // drop the "58. " prefix
+  card.innerHTML=`<p class="file">${file}</p><h1>${name}</h1>`+(ayah!==undefined?`<p class="ayah">Ayah ${ayah}</p>`:"");
   card.style.display="block";
 }
 
