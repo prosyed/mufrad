@@ -44,17 +44,18 @@ function showHome(){
 
 /* ---------- Routing ---------- */
 
-// /1 ... /114  or  /1/xx ... /114/xx  -> goTo; anything else -> home
+// ?surah=1..114  or  ?surah=1..114&ayah=xx  -> goTo; anything else -> home
 function route(){
-  const m=location.pathname.match(/^\/([1-9]\d{0,2})(?:\/(\d+))?\/?$/);
-  const surah=m&&+m[1];
-  if(surah>=1&&surah<=114) goTo(surah, m[2]!==undefined?+m[2]:undefined);
+  const p=new URLSearchParams(location.search);
+  const s=p.get("surah"), a=p.get("ayah");
+  const surah=/^[1-9]\d{0,2}$/.test(s||"")?+s:0;
+  if(surah>=1&&surah<=114) goTo(surah, /^\d+$/.test(a||"")?+a:undefined);
   else showHome();
 }
 
 // Called when a wheel option is clicked (or Enter/Space is pressed): i is 0-based
 function onSelect(i){
-  history.pushState(null,"","/"+(i+1)); // no ayah from the wheel
+  history.pushState(null,"","?surah="+(i+1)); // no ayah from the wheel
   goTo(i+1);
 }
 
