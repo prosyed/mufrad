@@ -17,10 +17,43 @@
     </head>
     <body>
         <div id="header">
-            <a href="https://mufrad.syedaliraza.com"><h1>مفرد</h1></a>
+            <a href="/"><h1>مفرد</h1></a>
         </div>
-        <div id="wheel" role="listbox" tabindex="0" aria-label="Select Surah"></div>
-        <div id="card" style="display: none"></div>
+        <div id="wheel" role="listbox" tabindex="0"></div>
+        <div id="card" style="display: none">
+            <button class="navigation" id="prev" onclick="navigate(-1)">&#10094;</button>
+            <button class="navigation" id="next" onclick="navigate(1)">&#10095;</button>
+            <div id="left">
+                <div id="left-reference">
+                    <span class="dim" id="surah"></span>
+                    <span class="dim" id="reference"></span>
+                </div>
+                <div id="left-verse">
+                    <span id="verse" class="arabic"></span>
+                </div>
+                <div id="left-meanings">
+                    <span id="meaning-en"></span>
+                    <span id="meaning-ur" class="urdu"></span>
+                </div>
+                <div id="left-role">
+                    <span class="dim" id="pos"></span>
+                    <span class="dim" id="role"></span>
+                    <span class="dim" id="morph"></span>
+                </div>
+            </div>
+            <div id="right">
+                <span id="label"></span>
+                <span id="root"></span>
+                <span id="root-count"></span>
+                <span id="label"></span>
+                <div id="lemmax">
+                    <div id="lemma"></div>
+                    <div id="lemma-meaning"></div>
+                </div>
+                <span id="lemma-count"></span>
+                <span id="lemma-qualities"></span>
+            </div>
+        </div>
         <div id="footer">
             <a href="https://www.syedaliraza.com">
                 <svg id="stamp" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 512 276.94601" height="25">
