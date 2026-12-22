@@ -224,7 +224,7 @@ function loadCard(surah, word) {
     document.getElementById("meaning-en").innerHTML = word.meaning_here.en;
     document.getElementById("meaning-ur").innerHTML = word.meaning_here.ur;
     document.getElementById("pos").innerHTML = word.pos.replace(/_/g, ' ').replace(/(^|\s)\S/g, letter => letter.toUpperCase());
-    document.getElementById("role").innerHTML = word.syntactic_role_en.replace(/[\p{Script_Extensions=Arabic}]+(?:\s+[\p{Script_Extensions=Arabic}]+)*/gu, '<span class="arabic">$&</span>');
+    document.getElementById("role").innerHTML = word.syntactic_role_en ? word.syntactic_role_en.replace(/[\p{Script_Extensions=Arabic}]+(?:\s+[\p{Script_Extensions=Arabic}]+)*/gu, '<span class="arabic">$&</span>') : "";
     document.getElementById("morph").innerHTML = formatMorphology(word.morphology_here);
     
     document.getElementById("lemma").innerHTML = word.lemma;

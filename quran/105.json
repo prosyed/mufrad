@@ -1,0 +1,964 @@
+{
+  "surah": 105,
+  "surah_name": "الفيل",
+  "words": [
+    {
+      "index": 1,
+      "verse": 1,
+      "word_in_verse": 2,
+      "word_here": "تَرَ",
+      "stem_here": "تَرَ",
+      "lemma": "رَأَى",
+      "root": "ر أ ي",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "imperfect",
+        "voice": "active",
+        "person": 2,
+        "number": "singular",
+        "gender": "masculine",
+        "mood": "jussive"
+      },
+      "lemma_qualities": {
+        "form": "I",
+        "root_class": "weak",
+        "weak_type": "final_y",
+        "form_i_vowels": "a~a",
+        "imperfect": "يَرَى",
+        "verbal_noun": "رُؤْيَة",
+        "transitivity": null
+      },
+      "meaning_here": {
+        "en": "you have considered",
+        "ur": "تم نے غور کیا"
+      },
+      "lemma_meaning_en": "to see, consider",
+      "lemma_meaning_ur": "دیکھنا، سمجھنا",
+      "root_meaning_en": "seeing, opinion",
+      "root_meaning_ur": "دیکھنا، رائے",
+      "lemma_frequency": {
+        "count": 271,
+        "grade": 10
+      },
+      "root_frequency": {
+        "count": 328,
+        "grade": 9
+      },
+      "syntactic_role_en": "Jussive after لَمْ; the embedded question كَيْفَ فَعَلَ fills its object slots.",
+      "qac": {
+        "location": "105:1:2:1",
+        "lemma": "ra'aA",
+        "root": "rAy"
+      }
+    },
+    {
+      "index": 2,
+      "verse": 1,
+      "word_in_verse": 4,
+      "word_here": "فَعَلَ",
+      "stem_here": "فَعَلَ",
+      "lemma": "فَعَلَ",
+      "root": "ف ع ل",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "perfect",
+        "voice": "active",
+        "person": 3,
+        "number": "singular",
+        "gender": "masculine",
+        "mood": null
+      },
+      "lemma_qualities": {
+        "form": "I",
+        "root_class": "sound",
+        "weak_type": null,
+        "form_i_vowels": "a~a",
+        "imperfect": "يَفْعَلُ",
+        "verbal_noun": "فِعْل",
+        "transitivity": "ambitransitive"
+      },
+      "meaning_here": {
+        "en": "dealt",
+        "ur": "کیا"
+      },
+      "lemma_meaning_en": "to do, act",
+      "lemma_meaning_ur": "کرنا، عمل کرنا",
+      "root_meaning_en": "doing, action",
+      "root_meaning_ur": "کرنا، عمل",
+      "lemma_frequency": {
+        "count": 88,
+        "grade": 8
+      },
+      "root_frequency": {
+        "count": 108,
+        "grade": 7
+      },
+      "syntactic_role_en": "Verb of the embedded question; its subject is رَبُّكَ.",
+      "qac": {
+        "location": "105:1:4:1",
+        "lemma": "faEala",
+        "root": "fEl"
+      }
+    },
+    {
+      "index": 3,
+      "verse": 1,
+      "word_in_verse": 5,
+      "word_here": "رَبُّكَ",
+      "stem_here": "رَبُّ",
+      "lemma": "رَبّ",
+      "root": "ر ب ب",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "nominative",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": true
+      },
+      "lemma_qualities": {
+        "derivation": "lexical_noun",
+        "pattern": "فَعْل",
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [
+          "أَرْبَاب"
+        ],
+        "is_diptote": false
+      },
+      "meaning_here": {
+        "en": "your Lord",
+        "ur": "تیرے رب نے"
+      },
+      "lemma_meaning_en": "lord, master, sustainer",
+      "lemma_meaning_ur": "رب، مالک، پروردگار",
+      "root_meaning_en": "lordship, nurture",
+      "root_meaning_ur": "ربوبیت، پرورش",
+      "lemma_frequency": {
+        "count": 975,
+        "grade": 10
+      },
+      "root_frequency": {
+        "count": 980,
+        "grade": 10
+      },
+      "syntactic_role_en": "Subject of فَعَلَ, with possessive suffix.",
+      "qac": {
+        "location": "105:1:5:1",
+        "lemma": "rab~",
+        "root": "rbb"
+      }
+    },
+    {
+      "index": 4,
+      "verse": 1,
+      "word_in_verse": 6,
+      "word_here": "بِأَصْحَـٰبِ",
+      "stem_here": "أَصْحَـٰبِ",
+      "lemma": "صَاحِب",
+      "root": "ص ح ب",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "plural",
+        "gender": "masculine",
+        "construct": true
+      },
+      "lemma_qualities": {
+        "derivation": "active_participle",
+        "pattern": "فَاعِل",
+        "base_verb": "صَحِبَ",
+        "base_verb_form": "I",
+        "broken_plurals": [
+          "أَصْحَاب",
+          "صِحَاب"
+        ],
+        "is_diptote": false
+      },
+      "meaning_here": {
+        "en": "with the Companions",
+        "ur": "والوں کے ساتھ"
+      },
+      "lemma_meaning_en": "companion, possessor",
+      "lemma_meaning_ur": "ساتھی، صاحب",
+      "root_meaning_en": "companionship, association",
+      "root_meaning_ur": "صحبت، رفاقت",
+      "lemma_frequency": {
+        "count": 78,
+        "grade": 8
+      },
+      "root_frequency": {
+        "count": 97,
+        "grade": 7
+      },
+      "syntactic_role_en": "Genitive after بِ, dependent on فَعَلَ and governing ٱلْفِيلِ.",
+      "qac": {
+        "location": "105:1:6:2",
+        "lemma": ">aSoHa`b",
+        "root": "SHb"
+      }
+    },
+    {
+      "index": 5,
+      "verse": 1,
+      "word_in_verse": 7,
+      "word_here": "ٱلْفِيلِ",
+      "stem_here": "فِيلِ",
+      "lemma": "فِيل",
+      "root": "ف ي ل",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "lexical_noun",
+        "pattern": "فِعْل",
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [
+          "أَفْيَال",
+          "فِيَلَة",
+          "فُيُول"
+        ],
+        "is_diptote": false
+      },
+      "meaning_here": {
+        "en": "of the Elephant",
+        "ur": "ہاتھی والوں کےساتھ"
+      },
+      "lemma_meaning_en": "elephant",
+      "lemma_meaning_ur": "ہاتھی",
+      "root_meaning_en": "elephant, weakness of judgment",
+      "root_meaning_ur": "ہاتھی، رائے کی کمزوری",
+      "lemma_frequency": {
+        "count": 1,
+        "grade": 1
+      },
+      "root_frequency": {
+        "count": 1,
+        "grade": 1
+      },
+      "syntactic_role_en": "Genitive complement of أَصْحَابِ.",
+      "qac": {
+        "location": "105:1:7:2",
+        "lemma": "fiyl",
+        "root": "fyl"
+      }
+    },
+    {
+      "index": 6,
+      "verse": 2,
+      "word_in_verse": 2,
+      "word_here": "يَجْعَلْ",
+      "stem_here": "يَجْعَلْ",
+      "lemma": "جَعَلَ",
+      "root": "ج ع ل",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "imperfect",
+        "voice": "active",
+        "person": 3,
+        "number": "singular",
+        "gender": "masculine",
+        "mood": "jussive"
+      },
+      "lemma_qualities": {
+        "form": "I",
+        "root_class": "sound",
+        "weak_type": null,
+        "form_i_vowels": "a~a",
+        "imperfect": "يَجْعَلُ",
+        "verbal_noun": "جَعْل",
+        "transitivity": "ditransitive"
+      },
+      "meaning_here": {
+        "en": "He make",
+        "ur": "اس نے کر دیا"
+      },
+      "lemma_meaning_en": "to make, place, render",
+      "lemma_meaning_ur": "بنانا، رکھنا، کر دینا",
+      "root_meaning_en": "making, placing",
+      "root_meaning_ur": "بنانا، رکھنا",
+      "lemma_frequency": {
+        "count": 340,
+        "grade": 10
+      },
+      "root_frequency": {
+        "count": 346,
+        "grade": 9
+      },
+      "syntactic_role_en": "Jussive after لَمْ, with implicit divine subject; governs كَيْدَهُمْ and فِي تَضْلِيلٍ.",
+      "qac": {
+        "location": "105:2:2:1",
+        "lemma": "jaEala",
+        "root": "jEl"
+      }
+    },
+    {
+      "index": 7,
+      "verse": 2,
+      "word_in_verse": 3,
+      "word_here": "كَيْدَهُمْ",
+      "stem_here": "كَيْدَ",
+      "lemma": "كَيْد",
+      "root": "ك ي د",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "accusative",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": true
+      },
+      "lemma_qualities": {
+        "derivation": "verbal_noun",
+        "pattern": "فَعْل",
+        "base_verb": "كَادَ",
+        "base_verb_form": "I",
+        "broken_plurals": [],
+        "is_diptote": false
+      },
+      "meaning_here": {
+        "en": "their plan",
+        "ur": "ان کی چال کو"
+      },
+      "lemma_meaning_en": "plot, scheme",
+      "lemma_meaning_ur": "چال، تدبیر",
+      "root_meaning_en": "plotting, contrivance",
+      "root_meaning_ur": "چال، تدبیر",
+      "lemma_frequency": {
+        "count": 26,
+        "grade": 6
+      },
+      "root_frequency": {
+        "count": 35,
+        "grade": 5
+      },
+      "syntactic_role_en": "First direct object of يَجْعَلْ.",
+      "qac": {
+        "location": "105:2:3:1",
+        "lemma": "kayod",
+        "root": "kyd"
+      }
+    },
+    {
+      "index": 8,
+      "verse": 2,
+      "word_in_verse": 5,
+      "word_here": "تَضْلِيلٍ",
+      "stem_here": "تَضْلِيلٍ",
+      "lemma": "تَضْلِيل",
+      "root": "ض ل ل",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "verbal_noun",
+        "pattern": "تَفْعِيل",
+        "base_verb": "ضَلَّلَ",
+        "base_verb_form": "II",
+        "broken_plurals": [],
+        "is_diptote": false
+      },
+      "meaning_here": {
+        "en": "failure",
+        "ur": "ناکامی"
+      },
+      "lemma_meaning_en": "misleading, rendering futile",
+      "lemma_meaning_ur": "گمراہ کرنا، ناکام کرنا",
+      "root_meaning_en": "straying, loss",
+      "root_meaning_ur": "گمراہی، ضیاع",
+      "lemma_frequency": {
+        "count": 1,
+        "grade": 1
+      },
+      "root_frequency": {
+        "count": 191,
+        "grade": 8
+      },
+      "syntactic_role_en": "Genitive after فِي; the prepositional phrase fills the second object slot of يَجْعَلْ.",
+      "qac": {
+        "location": "105:2:5:1",
+        "lemma": "taDoliyl",
+        "root": "Dll"
+      }
+    },
+    {
+      "index": 9,
+      "verse": 3,
+      "word_in_verse": 1,
+      "word_here": "وَأَرْسَلَ",
+      "stem_here": "أَرْسَلَ",
+      "lemma": "أَرْسَلَ",
+      "root": "ر س ل",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "perfect",
+        "voice": "active",
+        "person": 3,
+        "number": "singular",
+        "gender": "masculine",
+        "mood": null
+      },
+      "lemma_qualities": {
+        "form": "IV",
+        "root_class": "sound",
+        "weak_type": null,
+        "form_i_vowels": null,
+        "imperfect": "يُرْسِلُ",
+        "verbal_noun": "إِرْسَال",
+        "transitivity": "transitive"
+      },
+      "meaning_here": {
+        "en": "And He sent",
+        "ur": "اور بھیجے"
+      },
+      "lemma_meaning_en": "to send, dispatch",
+      "lemma_meaning_ur": "بھیجنا، روانہ کرنا",
+      "root_meaning_en": "sending, letting loose",
+      "root_meaning_ur": "بھیجنا، چھوڑنا",
+      "lemma_frequency": {
+        "count": 130,
+        "grade": 8
+      },
+      "root_frequency": {
+        "count": 513,
+        "grade": 10
+      },
+      "syntactic_role_en": "Coordinated with the preceding affirmative sense of the rhetorical question; its object is طَيْرًا.",
+      "qac": {
+        "location": "105:3:1:2",
+        "lemma": ">arosala",
+        "root": "rsl"
+      }
+    },
+    {
+      "index": 10,
+      "verse": 3,
+      "word_in_verse": 3,
+      "word_here": "طَيْرًا",
+      "stem_here": "طَيْرًا",
+      "lemma": "طَيْر",
+      "root": "ط ي ر",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "accusative",
+        "number": "plural",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "collective_noun",
+        "pattern": "فَعْل",
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": false
+      },
+      "meaning_here": {
+        "en": "birds",
+        "ur": "پرندے"
+      },
+      "lemma_meaning_en": "birds",
+      "lemma_meaning_ur": "پرندے",
+      "root_meaning_en": "flying, birds",
+      "root_meaning_ur": "اڑنا، پرندے",
+      "lemma_frequency": {
+        "count": 19,
+        "grade": 6
+      },
+      "root_frequency": {
+        "count": 29,
+        "grade": 5
+      },
+      "syntactic_role_en": "Direct object of أَرْسَلَ.",
+      "qac": {
+        "location": "105:3:3:1",
+        "lemma": "Tayor",
+        "root": "Tyr"
+      }
+    },
+    {
+      "index": 11,
+      "verse": 3,
+      "word_in_verse": 4,
+      "word_here": "أَبَابِيلَ",
+      "stem_here": "أَبَابِيلَ",
+      "lemma": "أَبَابِيل",
+      "root": "أ ب ل",
+      "pos": "adjective",
+      "morphology_here": {
+        "case": "accusative",
+        "number": "plural",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "other",
+        "pattern": "أَفَاعِيل",
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": true
+      },
+      "meaning_here": {
+        "en": "in flocks",
+        "ur": "جھنڈ کے جھنڈ"
+      },
+      "lemma_meaning_en": "flocks, successive groups",
+      "lemma_meaning_ur": "جھنڈ، گروہ در گروہ",
+      "root_meaning_en": "camels, groups",
+      "root_meaning_ur": "اونٹ، گروہ",
+      "lemma_frequency": {
+        "count": 1,
+        "grade": 1
+      },
+      "root_frequency": {
+        "count": 3,
+        "grade": 2
+      },
+      "syntactic_role_en": "Adjective of طَيْرًا, specifying their grouping.",
+      "qac": {
+        "location": "105:3:4:1",
+        "lemma": ">abaAbiyl",
+        "root": "Abl"
+      }
+    },
+    {
+      "index": 12,
+      "verse": 4,
+      "word_in_verse": 1,
+      "word_here": "تَرْمِيهِم",
+      "stem_here": "تَرْمِي",
+      "lemma": "رَمَى",
+      "root": "ر م ي",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "imperfect",
+        "voice": "active",
+        "person": 3,
+        "number": "singular",
+        "gender": "feminine",
+        "mood": "indicative"
+      },
+      "lemma_qualities": {
+        "form": "I",
+        "root_class": "weak",
+        "weak_type": "final_y",
+        "form_i_vowels": "a~i",
+        "imperfect": "يَرْمِي",
+        "verbal_noun": "رَمْي",
+        "transitivity": "transitive"
+      },
+      "meaning_here": {
+        "en": "Striking them",
+        "ur": "پھینکتے تھے ان پر"
+      },
+      "lemma_meaning_en": "to throw, shoot",
+      "lemma_meaning_ur": "پھینکنا، مارنا",
+      "root_meaning_en": "throwing, shooting",
+      "root_meaning_ur": "پھینکنا، نشانہ لگانا",
+      "lemma_frequency": {
+        "count": 9,
+        "grade": 5
+      },
+      "root_frequency": {
+        "count": 9,
+        "grade": 3
+      },
+      "syntactic_role_en": "Verb of a second adjectival clause describing طَيْرًا; suffix هُمْ is its object.",
+      "qac": {
+        "location": "105:4:1:1",
+        "lemma": "ramaY`",
+        "root": "rmy"
+      }
+    },
+    {
+      "index": 13,
+      "verse": 4,
+      "word_in_verse": 2,
+      "word_here": "بِحِجَارَةٍ",
+      "stem_here": "حِجَارَةٍ",
+      "lemma": "حَجَر",
+      "root": "ح ج ر",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "feminine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "lexical_noun",
+        "pattern": "فَعَل",
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [
+          "حِجَارَة",
+          "أَحْجَار"
+        ],
+        "is_diptote": false
+      },
+      "meaning_here": {
+        "en": "with stones",
+        "ur": "پتھروں سے"
+      },
+      "lemma_meaning_en": "stone",
+      "lemma_meaning_ur": "پتھر",
+      "root_meaning_en": "stone, restraint",
+      "root_meaning_ur": "پتھر، روک",
+      "lemma_frequency": {
+        "count": 10,
+        "grade": 5
+      },
+      "root_frequency": {
+        "count": 21,
+        "grade": 4
+      },
+      "syntactic_role_en": "Genitive after بِ, specifying the instrument of تَرْمِيهِمْ.",
+      "qac": {
+        "location": "105:4:2:2",
+        "lemma": "HijaArap",
+        "root": "Hjr"
+      }
+    },
+    {
+      "index": 14,
+      "verse": 4,
+      "word_in_verse": 4,
+      "word_here": "سِجِّيلٍ",
+      "stem_here": "سِجِّيلٍ",
+      "lemma": "سِجِّيل",
+      "root": "س ج ل",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "lexical_noun",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": false
+      },
+      "meaning_here": {
+        "en": "baked clay",
+        "ur": "کنکر کی قسم کے"
+      },
+      "lemma_meaning_en": "baked clay",
+      "lemma_meaning_ur": "پکی ہوئی مٹی",
+      "root_meaning_en": "recording, pouring, dispatch",
+      "root_meaning_ur": "درج کرنا، بہانا، بھیجنا",
+      "lemma_frequency": {
+        "count": 3,
+        "grade": 3
+      },
+      "root_frequency": {
+        "count": 4,
+        "grade": 2
+      },
+      "syntactic_role_en": "Genitive after مِنْ; the phrase describes the material of حِجَارَةٍ.",
+      "qac": {
+        "location": "105:4:4:1",
+        "lemma": "sij~iyl",
+        "root": "sjl"
+      }
+    },
+    {
+      "index": 15,
+      "verse": 5,
+      "word_in_verse": 1,
+      "word_here": "فَجَعَلَهُمْ",
+      "stem_here": "جَعَلَ",
+      "lemma": "جَعَلَ",
+      "root": "ج ع ل",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "perfect",
+        "voice": "active",
+        "person": 3,
+        "number": "singular",
+        "gender": "masculine",
+        "mood": null
+      },
+      "lemma_qualities": {
+        "form": "I",
+        "root_class": "sound",
+        "weak_type": null,
+        "form_i_vowels": "a~a",
+        "imperfect": "يَجْعَلُ",
+        "verbal_noun": "جَعْل",
+        "transitivity": "ditransitive"
+      },
+      "meaning_here": {
+        "en": "Then He made them",
+        "ur": "تو کردیا ان کو"
+      },
+      "lemma_meaning_en": "to make, place, render",
+      "lemma_meaning_ur": "بنانا، رکھنا، کر دینا",
+      "root_meaning_en": "making, placing",
+      "root_meaning_ur": "بنانا، رکھنا",
+      "lemma_frequency": {
+        "count": 340,
+        "grade": 10
+      },
+      "root_frequency": {
+        "count": 346,
+        "grade": 9
+      },
+      "syntactic_role_en": "Coordinated result verb; هُمْ is the first object and كَعَصْفٍ the second.",
+      "qac": {
+        "location": "105:5:1:2",
+        "lemma": "jaEala",
+        "root": "jEl"
+      }
+    },
+    {
+      "index": 16,
+      "verse": 5,
+      "word_in_verse": 2,
+      "word_here": "كَعَصْفٍ",
+      "stem_here": "عَصْفٍ",
+      "lemma": "عَصْف",
+      "root": "ع ص ف",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "collective_noun",
+        "pattern": "فَعْل",
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": false
+      },
+      "meaning_here": {
+        "en": "like straw",
+        "ur": "بھوسے کی طرح"
+      },
+      "lemma_meaning_en": "straw, dry leaves",
+      "lemma_meaning_ur": "بھوسا، سوکھے پتے",
+      "root_meaning_en": "violent blowing, straw",
+      "root_meaning_ur": "تیز ہوا، بھوسا",
+      "lemma_frequency": {
+        "count": 2,
+        "grade": 2
+      },
+      "root_frequency": {
+        "count": 7,
+        "grade": 3
+      },
+      "syntactic_role_en": "Genitive after the comparison preposition كَ; the phrase fills the second object slot of جَعَلَ.",
+      "qac": {
+        "location": "105:5:2:2",
+        "lemma": "EaSof",
+        "root": "ESf"
+      }
+    },
+    {
+      "index": 17,
+      "verse": 5,
+      "word_in_verse": 3,
+      "word_here": "مَّأْكُولٍۭ",
+      "stem_here": "مَّأْكُولٍۭ",
+      "lemma": "مَأْكُول",
+      "root": "أ ك ل",
+      "pos": "adjective",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "passive_participle",
+        "pattern": "مَفْعُول",
+        "base_verb": "أَكَلَ",
+        "base_verb_form": "I",
+        "broken_plurals": [],
+        "is_diptote": false
+      },
+      "meaning_here": {
+        "en": "eaten up",
+        "ur": "جو کھایا ہوا ہو"
+      },
+      "lemma_meaning_en": "eaten, consumed",
+      "lemma_meaning_ur": "کھایا ہوا",
+      "root_meaning_en": "eating, consumption",
+      "root_meaning_ur": "کھانا، تناول",
+      "lemma_frequency": {
+        "count": 1,
+        "grade": 1
+      },
+      "root_frequency": {
+        "count": 109,
+        "grade": 7
+      },
+      "syntactic_role_en": "Adjective of عَصْفٍ.",
+      "qac": {
+        "location": "105:5:3:1",
+        "lemma": "m~a>okuwl",
+        "root": "Akl"
+      }
+    }
+  ],
+  "metadata": {
+    "status": "needs_review",
+    "verse_count": 5,
+    "original_word_count": 23,
+    "content_word_count": 17,
+    "unique_lemmas": 16,
+    "unique_roots": 16,
+    "conventions": {
+      "indexing": "One-based consecutive eligible stem index, original QAC word positions retained.",
+      "stem_boundaries": "Aligned literal Uthmani spans; no unnumbered opening basmalah.",
+      "headwords": "Vocalized citation forms; exact corpus keys retained separately.",
+      "meanings": "Occurrence glosses from bilingual WBW and verse contexts; general bilingual meanings are editorial.",
+      "transitivity": "Direct-object licensing in active lexical constructions; copular predicates and prepositional phrases are not direct objects.",
+      "missing_values": "Null for inapplicable or unresolved values; [] for no established broken plural."
+    },
+    "frequency_method": {
+      "scope": "All 114 surahs of supplied QAC v0.4",
+      "eligible_tags": [
+        "N",
+        "ADJ",
+        "PN",
+        "V",
+        "T",
+        "LOC"
+      ],
+      "eligible_stems": 52199,
+      "lemma_types": 4767,
+      "root_types": 1642,
+      "repeated_lemma_types": 2779,
+      "repeated_root_types": 1247,
+      "grading": "Singleton grade 1; repeated keys ranked by best tied rank against cumulative percentage cutoffs; highest minimum met.",
+      "minimum_count_by_grade": [
+        {
+          "grade": 1,
+          "lemma": 1,
+          "root": 1
+        },
+        {
+          "grade": 2,
+          "lemma": 2,
+          "root": 2
+        },
+        {
+          "grade": 3,
+          "lemma": 3,
+          "root": 5
+        },
+        {
+          "grade": 4,
+          "lemma": 6,
+          "root": 13
+        },
+        {
+          "grade": 5,
+          "lemma": 9,
+          "root": 23
+        },
+        {
+          "grade": 6,
+          "lemma": 15,
+          "root": 38
+        },
+        {
+          "grade": 7,
+          "lemma": 35,
+          "root": 89
+        },
+        {
+          "grade": 8,
+          "lemma": 65,
+          "root": 168
+        },
+        {
+          "grade": 9,
+          "lemma": 136,
+          "root": 315
+        },
+        {
+          "grade": 10,
+          "lemma": 242,
+          "root": 461
+        }
+      ]
+    },
+    "reading_notes": [
+      "105:1: cognitive seeing takes two objects; the interrogative clause fills both; see pp. 585–586.",
+      "105:3: competing singulars for أَبَابِيل are reported; retained plural-only display (p. 583).",
+      "105:4: سِجِّيل is interpreted as fired clay; Persian origin is reported (pp. 583–584); QAC root remains unchanged.",
+      "105:1:2: contextual gloss adjusted using verse translations and grammatical context.",
+      "105:1:2:1: transitivity unresolved as a single label because the lexical verb admits one- and two-object frames.",
+      "105:2:2: contextual gloss adjusted using verse translations and grammatical context.",
+      "105:2:5: contextual gloss adjusted using verse translations and grammatical context.",
+      "105:4:2: contextual gloss adjusted using verse translations and grammatical context.",
+      "Lexical review outstanding: Lane root passages and Darwish surah passages were consulted, but not every individual headword paradigm, morphological weight, plural, diptote judgment or transitivity frame was independently verified against all relevant dictionary cross-references. Treat these editorial fields as provisional; nulls denote inapplicable or unresolved values."
+    ],
+    "sources": [
+      {
+        "file": "quran-uthmani.txt",
+        "source": "Tanzil Quran Text (Uthmani, Version 1.1), copyright 2007–2026 Tanzil Project, CC BY 3.0",
+        "use": "Exact aligned words and stem boundaries. # PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================",
+        "url": "https://tanzil.net"
+      },
+      {
+        "file": "quranic-corpus-morphology-0.4.txt",
+        "source": "Quranic Arabic Corpus morphology v0.4, Kais Dukes, 2011, GNU GPL",
+        "use": "Raw locations, morphology, lemma and root keys; global counts. # PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Quranic Arabic Corpus (morphology, version 0.4)\n#  Copyright (C) 2011 Kais Dukes\n#  License: GNU General Public License\n#\n#  The Quranic Arabic Corpus includes syntactic and morphological\n#  annotation of the Quran, and builds on the verified Arabic text\n#  distributed by the Tanzil project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies\n#    of this file, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This annotation can be used in any website or application,\n#    provided its source (the Quranic Arabic Corpus) is clearly\n#    indicated, and a link is made to http://corpus.quran.com to enable\n#    users to keep track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies\n#    of the text, and shall be reproduced appropriately in all works\n#    derived from or containing substantial portion of this file.\n#\n#  Please check updates at: http://corpus.quran.com/download\n# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, version 1.0.2)\n#  Copyright (C) 2008-2009 Tanzil.info\n#  License: Creative Commons BY-ND 3.0 Unported\n#\n#  This copy of quran text is carefully produced, highly\n#  verified and continuously monitored by a group of specialists\n#  at Tanzil project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies\n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This quran text can be used in any website or application,\n#    provided its source (Tanzil.info) is clearly indicated, and\n#    a link is made to http://tanzil.info to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies\n#    of the text, and shall be reproduced appropriately in all files\n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.info/updates/\n#\n#====================================================================",
+        "url": "http://corpus.quran.com"
+      },
+      {
+        "file": "wbw.en.json",
+        "source": "Supplied English word-by-word data",
+        "use": "Position-aligned contextual glosses",
+        "url": null
+      },
+      {
+        "file": "wbw.ur.json",
+        "source": "Supplied Urdu word-by-word data",
+        "use": "Position-aligned contextual glosses",
+        "url": null
+      },
+      {
+        "file": "en.sahih.txt",
+        "source": "Saheeh International",
+        "use": "Full verse context",
+        "url": null
+      },
+      {
+        "file": "ur.jalandhry.txt",
+        "source": "Fateh Muhammad Jalandhry",
+        "use": "Full Urdu verse context",
+        "url": null
+      },
+      {
+        "file": "Lane's Lexicon.txt",
+        "source": "Edward William Lane, An Arabic-English Lexicon, text conversion by Naveed Ul Islam; CC BY-SA 3.0 US",
+        "use": "Root-entry consultation; lexical glosses and selected paradigms; incomplete cross-reference audit",
+        "url": "http://www.perseus.tufts.edu/hopper/collection?collection=Perseus:corpus:perseus,work,Lane,%20An%20Arabic-English%20Lexicon"
+      },
+      {
+        "file": "I'rab al-Qur'an wa Bayanuhu.epub",
+        "source": "Muḥyī al-Dīn Darwīsh, إعراب القرآن وبيانه, vol. 10",
+        "use": "Surah heading, syntax and lexical observations; EPUB spine xhtml/P5740.xhtml–P5745.xhtml (filenames, not printed page numbers)",
+        "url": null
+      }
+    ]
+  }
+}
