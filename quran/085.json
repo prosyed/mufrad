@@ -1,0 +1,3551 @@
+{
+  "surah": 85,
+  "surah_name": "البروج",
+  "words": [
+    {
+      "index": 1,
+      "verse": 1,
+      "word_in_verse": 1,
+      "word_here": "وَٱلسَّمَآءِ",
+      "stem_here": "سَّمَآءِ",
+      "lemma": "سَمَاء",
+      "root": "س م و",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "feminine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": null,
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "By the sky",
+        "ur": "قسم ہے آسمان کی"
+      },
+      "lemma_meaning_en": "sky, heaven",
+      "lemma_meaning_ur": "آسمان",
+      "root_meaning_en": "height, elevation",
+      "root_meaning_ur": "بلندی، رفعت",
+      "lemma_frequency": {
+        "count": 310,
+        "grade": 10
+      },
+      "root_frequency": {
+        "count": 381,
+        "grade": 9
+      },
+      "syntactic_role_en": "Genitive object of the oath particle.",
+      "qac": {
+        "location": "85:1:1:3",
+        "lemma": "samaA^'",
+        "root": "smw"
+      }
+    },
+    {
+      "index": 2,
+      "verse": 1,
+      "word_in_verse": 2,
+      "word_here": "ذَاتِ",
+      "stem_here": "ذَاتِ",
+      "lemma": "ذُو",
+      "root": null,
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "feminine",
+        "construct": null
+      },
+      "lemma_qualities": {
+        "derivation": null,
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "containing",
+        "ur": "والا ہے"
+      },
+      "lemma_meaning_en": "possessor, owner",
+      "lemma_meaning_ur": "مالک، صاحب",
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 93,
+        "grade": 8
+      },
+      "root_frequency": {
+        "count": null,
+        "grade": null
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:1:2:1",
+        "lemma": "*uw",
+        "root": null
+      }
+    },
+    {
+      "index": 3,
+      "verse": 1,
+      "word_in_verse": 3,
+      "word_here": "ٱلْبُرُوجِ",
+      "stem_here": "بُرُوجِ",
+      "lemma": "بُرُوج",
+      "root": "ب ر ج",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "plural",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": null,
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "the constellations",
+        "ur": "جو برجوں (والا ہے)"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 4,
+        "grade": 3
+      },
+      "root_frequency": {
+        "count": 7,
+        "grade": 3
+      },
+      "syntactic_role_en": "Attributive modifier of the preceding noun.",
+      "qac": {
+        "location": "85:1:3:2",
+        "lemma": "buruwj",
+        "root": "brj"
+      }
+    },
+    {
+      "index": 4,
+      "verse": 2,
+      "word_in_verse": 1,
+      "word_here": "وَٱلْيَوْمِ",
+      "stem_here": "يَوْمِ",
+      "lemma": "يَوْم",
+      "root": "ي و م",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "adverb",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "And the Day",
+        "ur": "اور قسم ہے  دن کی"
+      },
+      "lemma_meaning_en": "day",
+      "lemma_meaning_ur": "دن",
+      "root_meaning_en": "day, time",
+      "root_meaning_ur": "دن، وقت",
+      "lemma_frequency": {
+        "count": 405,
+        "grade": 10
+      },
+      "root_frequency": {
+        "count": 405,
+        "grade": 9
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:2:1:3",
+        "lemma": "yawom",
+        "root": "ywm"
+      }
+    },
+    {
+      "index": 5,
+      "verse": 2,
+      "word_in_verse": 2,
+      "word_here": "ٱلْمَوْعُودِ",
+      "stem_here": "مَوْعُودِ",
+      "lemma": "مَوْعُود",
+      "root": "و ع د",
+      "pos": "adjective",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "passive_participle",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "Promised",
+        "ur": "وعدہ کئے گئے"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": "promise",
+      "root_meaning_ur": "وعدہ",
+      "lemma_frequency": {
+        "count": 1,
+        "grade": 1
+      },
+      "root_frequency": {
+        "count": 151,
+        "grade": 7
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:2:2:2",
+        "lemma": "mawoEuwd",
+        "root": "wEd"
+      }
+    },
+    {
+      "index": 6,
+      "verse": 3,
+      "word_in_verse": 1,
+      "word_here": "وَشَاهِدٍ",
+      "stem_here": "شَاهِدٍ",
+      "lemma": "شَاهِد",
+      "root": "ش ه د",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "active_participle",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "And (the) witness",
+        "ur": "اور حاضر ہونے والی"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 21,
+        "grade": 6
+      },
+      "root_frequency": {
+        "count": 160,
+        "grade": 7
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:3:1:2",
+        "lemma": "$aAhid",
+        "root": "$hd"
+      }
+    },
+    {
+      "index": 7,
+      "verse": 3,
+      "word_in_verse": 2,
+      "word_here": "وَمَشْهُودٍ",
+      "stem_here": "مَشْهُودٍ",
+      "lemma": "مَشْهُود",
+      "root": "ش ه د",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "passive_participle",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "and what is witnessed",
+        "ur": "اور حاضر کیے ہوئے کی"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 3,
+        "grade": 3
+      },
+      "root_frequency": {
+        "count": 160,
+        "grade": 7
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:3:2:2",
+        "lemma": "ma$ohuwd",
+        "root": "$hd"
+      }
+    },
+    {
+      "index": 8,
+      "verse": 4,
+      "word_in_verse": 1,
+      "word_here": "قُتِلَ",
+      "stem_here": "قُتِلَ",
+      "lemma": "قَتَلَ",
+      "root": "ق ت ل",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "perfect",
+        "voice": "passive",
+        "person": 3,
+        "number": "singular",
+        "gender": "masculine",
+        "mood": null
+      },
+      "lemma_qualities": {
+        "form": "I",
+        "root_class": "sound",
+        "weak_type": null,
+        "form_i_vowels": null,
+        "imperfect": null,
+        "verbal_noun": "قَتْل",
+        "transitivity": null
+      },
+      "meaning_here": {
+        "en": "Destroyed were",
+        "ur": "مارے گئے"
+      },
+      "lemma_meaning_en": "to kill",
+      "lemma_meaning_ur": "قتل کرنا",
+      "root_meaning_en": "killing",
+      "root_meaning_ur": "قتل",
+      "lemma_frequency": {
+        "count": 83,
+        "grade": 8
+      },
+      "root_frequency": {
+        "count": 170,
+        "grade": 8
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:4:1:1",
+        "lemma": "qatala",
+        "root": "qtl"
+      }
+    },
+    {
+      "index": 9,
+      "verse": 4,
+      "word_in_verse": 2,
+      "word_here": "أَصْحَـٰبُ",
+      "stem_here": "أَصْحَـٰبُ",
+      "lemma": "صَاحِب",
+      "root": "ص ح ب",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "nominative",
+        "number": "plural",
+        "gender": "masculine",
+        "construct": null
+      },
+      "lemma_qualities": {
+        "derivation": null,
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "(the) companions",
+        "ur": "والے"
+      },
+      "lemma_meaning_en": "companion, associate",
+      "lemma_meaning_ur": "ساتھی، رفیق",
+      "root_meaning_en": "companionship",
+      "root_meaning_ur": "صحبت، رفاقت",
+      "lemma_frequency": {
+        "count": 78,
+        "grade": 8
+      },
+      "root_frequency": {
+        "count": 97,
+        "grade": 7
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:4:2:1",
+        "lemma": ">aSoHa`b",
+        "root": "SHb"
+      }
+    },
+    {
+      "index": 10,
+      "verse": 4,
+      "word_in_verse": 3,
+      "word_here": "ٱلْأُخْدُودِ",
+      "stem_here": "أُخْدُودِ",
+      "lemma": "أُخْدُود",
+      "root": "خ د د",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": null,
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "(of) the pit",
+        "ur": "خندقوں (والے)"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 1,
+        "grade": 1
+      },
+      "root_frequency": {
+        "count": 2,
+        "grade": 2
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:4:3:2",
+        "lemma": ">uxoduwd",
+        "root": "xdd"
+      }
+    },
+    {
+      "index": 11,
+      "verse": 5,
+      "word_in_verse": 1,
+      "word_here": "ٱلنَّارِ",
+      "stem_here": "نَّارِ",
+      "lemma": "نَار",
+      "root": "ن و ر",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "feminine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": null,
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "(Of) the fire",
+        "ur": "جو آگ تھی"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 145,
+        "grade": 9
+      },
+      "root_frequency": {
+        "count": 194,
+        "grade": 8
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:5:1:2",
+        "lemma": "naAr",
+        "root": "nwr"
+      }
+    },
+    {
+      "index": 12,
+      "verse": 5,
+      "word_in_verse": 2,
+      "word_here": "ذَاتِ",
+      "stem_here": "ذَاتِ",
+      "lemma": "ذُو",
+      "root": null,
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "feminine",
+        "construct": null
+      },
+      "lemma_qualities": {
+        "derivation": null,
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "full",
+        "ur": "والی"
+      },
+      "lemma_meaning_en": "possessor, owner",
+      "lemma_meaning_ur": "مالک، صاحب",
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 93,
+        "grade": 8
+      },
+      "root_frequency": {
+        "count": null,
+        "grade": null
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:5:2:1",
+        "lemma": "*uw",
+        "root": null
+      }
+    },
+    {
+      "index": 13,
+      "verse": 5,
+      "word_in_verse": 3,
+      "word_here": "ٱلْوَقُودِ",
+      "stem_here": "وَقُودِ",
+      "lemma": "وَقُود",
+      "root": "و ق د",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": null,
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "(of) the fuel",
+        "ur": "ایندھن (والی)"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 4,
+        "grade": 3
+      },
+      "root_frequency": {
+        "count": 11,
+        "grade": 3
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:5:3:2",
+        "lemma": "waquwd",
+        "root": "wqd"
+      }
+    },
+    {
+      "index": 14,
+      "verse": 6,
+      "word_in_verse": 1,
+      "word_here": "إِذْ",
+      "stem_here": "إِذْ",
+      "lemma": "إِذْ",
+      "root": null,
+      "pos": "time_adverb",
+      "morphology_here": {
+        "case": null,
+        "number": null,
+        "gender": null,
+        "construct": null
+      },
+      "lemma_qualities": {
+        "derivation": "adverb",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "When",
+        "ur": "جب"
+      },
+      "lemma_meaning_en": "when",
+      "lemma_meaning_ur": "جب",
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 239,
+        "grade": 9
+      },
+      "root_frequency": {
+        "count": null,
+        "grade": null
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:6:1:1",
+        "lemma": "<i*",
+        "root": null
+      }
+    },
+    {
+      "index": 15,
+      "verse": 6,
+      "word_in_verse": 4,
+      "word_here": "قُعُودٌ",
+      "stem_here": "قُعُودٌ",
+      "lemma": "قُعُود",
+      "root": "ق ع د",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "nominative",
+        "number": null,
+        "gender": null,
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "verbal_noun",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "(were) sitting",
+        "ur": "بیٹھے ہوئے تھے"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 4,
+        "grade": 3
+      },
+      "root_frequency": {
+        "count": 31,
+        "grade": 5
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:6:4:1",
+        "lemma": "quEuwd",
+        "root": "qEd"
+      }
+    },
+    {
+      "index": 16,
+      "verse": 7,
+      "word_in_verse": 4,
+      "word_here": "يَفْعَلُونَ",
+      "stem_here": "يَفْعَلُ",
+      "lemma": "فَعَلَ",
+      "root": "ف ع ل",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "imperfect",
+        "voice": "active",
+        "person": 3,
+        "number": "plural",
+        "gender": "masculine",
+        "mood": "indicative"
+      },
+      "lemma_qualities": {
+        "form": "I",
+        "root_class": "sound",
+        "weak_type": null,
+        "form_i_vowels": null,
+        "imperfect": "يَفْعَلُ",
+        "verbal_noun": "فَعْل",
+        "transitivity": null
+      },
+      "meaning_here": {
+        "en": "they were doing",
+        "ur": "وہ کر رہے تھے"
+      },
+      "lemma_meaning_en": "to do, to act",
+      "lemma_meaning_ur": "کرنا، عمل کرنا",
+      "root_meaning_en": "doing, action",
+      "root_meaning_ur": "کرنا، عمل",
+      "lemma_frequency": {
+        "count": 88,
+        "grade": 8
+      },
+      "root_frequency": {
+        "count": 108,
+        "grade": 7
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:7:4:1",
+        "lemma": "faEala",
+        "root": "fEl"
+      }
+    },
+    {
+      "index": 17,
+      "verse": 7,
+      "word_in_verse": 5,
+      "word_here": "بِٱلْمُؤْمِنِينَ",
+      "stem_here": "مُؤْمِنِينَ",
+      "lemma": "مُؤْمِن",
+      "root": "أ م ن",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "plural",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "active_participle",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "to the believers",
+        "ur": "مومنوں کے ساتھ"
+      },
+      "lemma_meaning_en": "believer",
+      "lemma_meaning_ur": "مومن، ایمان والا",
+      "root_meaning_en": "security, trust, belief",
+      "root_meaning_ur": "امن، اعتماد، ایمان",
+      "lemma_frequency": {
+        "count": 202,
+        "grade": 9
+      },
+      "root_frequency": {
+        "count": 879,
+        "grade": 10
+      },
+      "syntactic_role_en": "Genitive complement of the attached preposition بِ.",
+      "qac": {
+        "location": "85:7:5:3",
+        "lemma": "mu&omin",
+        "root": "Amn"
+      }
+    },
+    {
+      "index": 18,
+      "verse": 7,
+      "word_in_verse": 6,
+      "word_here": "شُهُودٌ",
+      "stem_here": "شُهُودٌ",
+      "lemma": "شَاهِد",
+      "root": "ش ه د",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "nominative",
+        "number": "plural",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "active_participle",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "witnesses",
+        "ur": "حاضر تھے"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 21,
+        "grade": 6
+      },
+      "root_frequency": {
+        "count": 160,
+        "grade": 7
+      },
+      "syntactic_role_en": "Predicate of the nominal clause.",
+      "qac": {
+        "location": "85:7:6:1",
+        "lemma": "$aAhid",
+        "root": "$hd"
+      }
+    },
+    {
+      "index": 19,
+      "verse": 8,
+      "word_in_verse": 2,
+      "word_here": "نَقَمُوا۟",
+      "stem_here": "نَقَمُ",
+      "lemma": "نَقَمَ",
+      "root": "ن ق م",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "perfect",
+        "voice": "active",
+        "person": 3,
+        "number": "plural",
+        "gender": "masculine",
+        "mood": null
+      },
+      "lemma_qualities": {
+        "form": "I",
+        "root_class": "sound",
+        "weak_type": null,
+        "form_i_vowels": null,
+        "imperfect": null,
+        "verbal_noun": null,
+        "transitivity": null
+      },
+      "meaning_here": {
+        "en": "they resented",
+        "ur": "وہ ناراض ہوئے"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 4,
+        "grade": 3
+      },
+      "root_frequency": {
+        "count": 17,
+        "grade": 4
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:8:2:1",
+        "lemma": "naqamu",
+        "root": "nqm"
+      }
+    },
+    {
+      "index": 20,
+      "verse": 8,
+      "word_in_verse": 6,
+      "word_here": "يُؤْمِنُوا۟",
+      "stem_here": "يُؤْمِنُ",
+      "lemma": "آمَنَ",
+      "root": "أ م ن",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "imperfect",
+        "voice": "active",
+        "person": 3,
+        "number": "plural",
+        "gender": "masculine",
+        "mood": "subjunctive"
+      },
+      "lemma_qualities": {
+        "form": "IV",
+        "root_class": "sound",
+        "weak_type": null,
+        "form_i_vowels": null,
+        "imperfect": "يُؤْمِنُ",
+        "verbal_noun": "إِيمَان",
+        "transitivity": null
+      },
+      "meaning_here": {
+        "en": "they believed",
+        "ur": "وہ ایمان لائے"
+      },
+      "lemma_meaning_en": "to believe, to give security",
+      "lemma_meaning_ur": "ایمان لانا، امن دینا",
+      "root_meaning_en": "security, trust, belief",
+      "root_meaning_ur": "امن، اعتماد، ایمان",
+      "lemma_frequency": {
+        "count": 537,
+        "grade": 10
+      },
+      "root_frequency": {
+        "count": 879,
+        "grade": 10
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:8:6:1",
+        "lemma": "'aAmana",
+        "root": "Amn"
+      }
+    },
+    {
+      "index": 21,
+      "verse": 8,
+      "word_in_verse": 7,
+      "word_here": "بِٱللَّهِ",
+      "stem_here": "ٱللَّهِ",
+      "lemma": "اللَّه",
+      "root": "أ ل ه",
+      "pos": "proper_noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": null,
+        "gender": null,
+        "construct": null
+      },
+      "lemma_qualities": {
+        "derivation": "proper_name",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "in Allah",
+        "ur": "اللہ پر"
+      },
+      "lemma_meaning_en": "Allah",
+      "lemma_meaning_ur": "اللہ",
+      "root_meaning_en": "deity, worship",
+      "root_meaning_ur": "الٰہ، عبادت",
+      "lemma_frequency": {
+        "count": 2699,
+        "grade": 10
+      },
+      "root_frequency": {
+        "count": 2851,
+        "grade": 10
+      },
+      "syntactic_role_en": "Subject of the nominal clause.",
+      "qac": {
+        "location": "85:8:7:2",
+        "lemma": "{ll~ah",
+        "root": "Alh"
+      }
+    },
+    {
+      "index": 22,
+      "verse": 8,
+      "word_in_verse": 8,
+      "word_here": "ٱلْعَزِيزِ",
+      "stem_here": "عَزِيزِ",
+      "lemma": "عَزِيز",
+      "root": "ع ز ز",
+      "pos": "adjective",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "adjective",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "the All-Mighty",
+        "ur": "جو زبردست ہے"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 101,
+        "grade": 8
+      },
+      "root_frequency": {
+        "count": 119,
+        "grade": 7
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:8:8:2",
+        "lemma": "Eaziyz",
+        "root": "Ezz"
+      }
+    },
+    {
+      "index": 23,
+      "verse": 8,
+      "word_in_verse": 9,
+      "word_here": "ٱلْحَمِيدِ",
+      "stem_here": "حَمِيدِ",
+      "lemma": "حَمِيد",
+      "root": "ح م د",
+      "pos": "adjective",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "adjective",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "the Praiseworthy",
+        "ur": "تعریف والا ہے"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 17,
+        "grade": 6
+      },
+      "root_frequency": {
+        "count": 63,
+        "grade": 6
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:8:9:2",
+        "lemma": "Hamiyd",
+        "root": "Hmd"
+      }
+    },
+    {
+      "index": 24,
+      "verse": 9,
+      "word_in_verse": 3,
+      "word_here": "مُلْكُ",
+      "stem_here": "مُلْكُ",
+      "lemma": "مُلْك",
+      "root": "م ل ك",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "nominative",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": null
+      },
+      "lemma_qualities": {
+        "derivation": null,
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "(is) the dominion",
+        "ur": "بادشاہت"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": "ownership, authority",
+      "root_meaning_ur": "ملکیت، اختیار",
+      "lemma_frequency": {
+        "count": 48,
+        "grade": 7
+      },
+      "root_frequency": {
+        "count": 206,
+        "grade": 8
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:9:3:1",
+        "lemma": "mulok",
+        "root": "mlk"
+      }
+    },
+    {
+      "index": 25,
+      "verse": 9,
+      "word_in_verse": 4,
+      "word_here": "ٱلسَّمَـٰوَٰتِ",
+      "stem_here": "سَّمَـٰوَٰتِ",
+      "lemma": "سَمَاء",
+      "root": "س م و",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "plural",
+        "gender": "feminine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": null,
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "(of) the heavens",
+        "ur": "آسمانوں کی"
+      },
+      "lemma_meaning_en": "sky, heaven",
+      "lemma_meaning_ur": "آسمان",
+      "root_meaning_en": "height, elevation",
+      "root_meaning_ur": "بلندی، رفعت",
+      "lemma_frequency": {
+        "count": 310,
+        "grade": 10
+      },
+      "root_frequency": {
+        "count": 381,
+        "grade": 9
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:9:4:2",
+        "lemma": "samaA^'",
+        "root": "smw"
+      }
+    },
+    {
+      "index": 26,
+      "verse": 9,
+      "word_in_verse": 5,
+      "word_here": "وَٱلْأَرْضِ",
+      "stem_here": "أَرْضِ",
+      "lemma": "أَرْض",
+      "root": "أ ر ض",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "feminine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": null,
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "and the earth",
+        "ur": "اور زمین کی"
+      },
+      "lemma_meaning_en": "earth, land",
+      "lemma_meaning_ur": "زمین، سرزمین",
+      "root_meaning_en": "earth, land",
+      "root_meaning_ur": "زمین، سرزمین",
+      "lemma_frequency": {
+        "count": 461,
+        "grade": 10
+      },
+      "root_frequency": {
+        "count": 461,
+        "grade": 10
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:9:5:3",
+        "lemma": ">aroD",
+        "root": "ArD"
+      }
+    },
+    {
+      "index": 27,
+      "verse": 9,
+      "word_in_verse": 6,
+      "word_here": "وَٱللَّهُ",
+      "stem_here": "ٱللَّهُ",
+      "lemma": "اللَّه",
+      "root": "أ ل ه",
+      "pos": "proper_noun",
+      "morphology_here": {
+        "case": "nominative",
+        "number": null,
+        "gender": null,
+        "construct": null
+      },
+      "lemma_qualities": {
+        "derivation": "proper_name",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "and Allah",
+        "ur": "اور اللہ"
+      },
+      "lemma_meaning_en": "Allah",
+      "lemma_meaning_ur": "اللہ",
+      "root_meaning_en": "deity, worship",
+      "root_meaning_ur": "الٰہ، عبادت",
+      "lemma_frequency": {
+        "count": 2699,
+        "grade": 10
+      },
+      "root_frequency": {
+        "count": 2851,
+        "grade": 10
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:9:6:2",
+        "lemma": "{ll~ah",
+        "root": "Alh"
+      }
+    },
+    {
+      "index": 28,
+      "verse": 9,
+      "word_in_verse": 8,
+      "word_here": "كُلِّ",
+      "stem_here": "كُلِّ",
+      "lemma": "كُلّ",
+      "root": "ك ل ل",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": null
+      },
+      "lemma_qualities": {
+        "derivation": null,
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "every",
+        "ur": "ہر"
+      },
+      "lemma_meaning_en": "all, every",
+      "lemma_meaning_ur": "سب، ہر",
+      "root_meaning_en": "entirety, totality",
+      "root_meaning_ur": "کلیت، تمام",
+      "lemma_frequency": {
+        "count": 359,
+        "grade": 10
+      },
+      "root_frequency": {
+        "count": 377,
+        "grade": 9
+      },
+      "syntactic_role_en": "Genitive complement of the preposition عَلَىٰ.",
+      "qac": {
+        "location": "85:9:8:1",
+        "lemma": "kul~",
+        "root": "kll"
+      }
+    },
+    {
+      "index": 29,
+      "verse": 9,
+      "word_in_verse": 9,
+      "word_here": "شَىْءٍ",
+      "stem_here": "شَىْءٍ",
+      "lemma": "شَيْء",
+      "root": "ش ي أ",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": null,
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "thing",
+        "ur": "چیز (پر)"
+      },
+      "lemma_meaning_en": "thing",
+      "lemma_meaning_ur": "چیز",
+      "root_meaning_en": "thing, will",
+      "root_meaning_ur": "چیز، ارادہ",
+      "lemma_frequency": {
+        "count": 283,
+        "grade": 10
+      },
+      "root_frequency": {
+        "count": 519,
+        "grade": 10
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:9:9:1",
+        "lemma": "$aYo'",
+        "root": "$yA"
+      }
+    },
+    {
+      "index": 30,
+      "verse": 9,
+      "word_in_verse": 10,
+      "word_here": "شَهِيدٌ",
+      "stem_here": "شَهِيدٌ",
+      "lemma": "شَهِيد",
+      "root": "ش ه د",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "nominative",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": null,
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "(is) a Witness",
+        "ur": "گواہ ہے"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 56,
+        "grade": 7
+      },
+      "root_frequency": {
+        "count": 160,
+        "grade": 7
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:9:10:1",
+        "lemma": "$ahiyd",
+        "root": "$hd"
+      }
+    },
+    {
+      "index": 31,
+      "verse": 10,
+      "word_in_verse": 3,
+      "word_here": "فَتَنُوا۟",
+      "stem_here": "فَتَنُ",
+      "lemma": null,
+      "root": "ف ت ن",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "perfect",
+        "voice": "active",
+        "person": 3,
+        "number": "plural",
+        "gender": "masculine",
+        "mood": null
+      },
+      "lemma_qualities": {
+        "form": "I",
+        "root_class": "sound",
+        "weak_type": null,
+        "form_i_vowels": null,
+        "imperfect": null,
+        "verbal_noun": null,
+        "transitivity": null
+      },
+      "meaning_here": {
+        "en": "persecuted",
+        "ur": "جنہوں نے آزمائش میں ڈالا"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 23,
+        "grade": 6
+      },
+      "root_frequency": {
+        "count": 60,
+        "grade": 6
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:10:3:1",
+        "lemma": "fatanu",
+        "root": "ftn"
+      }
+    },
+    {
+      "index": 32,
+      "verse": 10,
+      "word_in_verse": 4,
+      "word_here": "ٱلْمُؤْمِنِينَ",
+      "stem_here": "مُؤْمِنِينَ",
+      "lemma": "مُؤْمِن",
+      "root": "أ م ن",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "accusative",
+        "number": "plural",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "active_participle",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "the believing men",
+        "ur": "مومن مردوں کو"
+      },
+      "lemma_meaning_en": "believer",
+      "lemma_meaning_ur": "مومن، ایمان والا",
+      "root_meaning_en": "security, trust, belief",
+      "root_meaning_ur": "امن، اعتماد، ایمان",
+      "lemma_frequency": {
+        "count": 202,
+        "grade": 9
+      },
+      "root_frequency": {
+        "count": 879,
+        "grade": 10
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:10:4:2",
+        "lemma": "mu&omin",
+        "root": "Amn"
+      }
+    },
+    {
+      "index": 33,
+      "verse": 10,
+      "word_in_verse": 5,
+      "word_here": "وَٱلْمُؤْمِنَـٰتِ",
+      "stem_here": "مُؤْمِنَـٰتِ",
+      "lemma": "مُؤْمِنَات",
+      "root": "أ م ن",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "accusative",
+        "number": "plural",
+        "gender": "feminine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "active_participle",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "and the believing women",
+        "ur": "اور مومن عورتوں کو"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": "security, trust, belief",
+      "root_meaning_ur": "امن، اعتماد، ایمان",
+      "lemma_frequency": {
+        "count": 22,
+        "grade": 6
+      },
+      "root_frequency": {
+        "count": 879,
+        "grade": 10
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:10:5:3",
+        "lemma": "m~u&omina`t",
+        "root": "Amn"
+      }
+    },
+    {
+      "index": 34,
+      "verse": 10,
+      "word_in_verse": 8,
+      "word_here": "يَتُوبُوا۟",
+      "stem_here": "يَتُوبُ",
+      "lemma": "تَابَ",
+      "root": "ت و ب",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "imperfect",
+        "voice": "active",
+        "person": 3,
+        "number": "plural",
+        "gender": "masculine",
+        "mood": "jussive"
+      },
+      "lemma_qualities": {
+        "form": "I",
+        "root_class": "weak",
+        "weak_type": "hollow_w",
+        "form_i_vowels": null,
+        "imperfect": "يَتُوبُ",
+        "verbal_noun": "تَوْبَة",
+        "transitivity": null
+      },
+      "meaning_here": {
+        "en": "they repented",
+        "ur": "انہوں نے توبہ  کی"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 63,
+        "grade": 7
+      },
+      "root_frequency": {
+        "count": 87,
+        "grade": 6
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:10:8:1",
+        "lemma": "taAba",
+        "root": "twb"
+      }
+    },
+    {
+      "index": 35,
+      "verse": 10,
+      "word_in_verse": 10,
+      "word_here": "عَذَابُ",
+      "stem_here": "عَذَابُ",
+      "lemma": "عَذَاب",
+      "root": "ع ذ ب",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "nominative",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": null
+      },
+      "lemma_qualities": {
+        "derivation": null,
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "(is the) punishment",
+        "ur": "عذاب ہے"
+      },
+      "lemma_meaning_en": "punishment, torment",
+      "lemma_meaning_ur": "عذاب، سزا",
+      "root_meaning_en": "punishment, torment",
+      "root_meaning_ur": "عذاب، سزا",
+      "lemma_frequency": {
+        "count": 322,
+        "grade": 10
+      },
+      "root_frequency": {
+        "count": 373,
+        "grade": 9
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:10:10:1",
+        "lemma": "Ea*aAb",
+        "root": "E*b"
+      }
+    },
+    {
+      "index": 36,
+      "verse": 10,
+      "word_in_verse": 11,
+      "word_here": "جَهَنَّمَ",
+      "stem_here": "جَهَنَّمَ",
+      "lemma": "جَهَنَّم",
+      "root": null,
+      "pos": "proper_noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": null,
+        "gender": null,
+        "construct": null
+      },
+      "lemma_qualities": {
+        "derivation": "proper_name",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "(of) Hell",
+        "ur": "جہنم کا"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 77,
+        "grade": 8
+      },
+      "root_frequency": {
+        "count": null,
+        "grade": null
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:10:11:1",
+        "lemma": "jahan~am",
+        "root": null
+      }
+    },
+    {
+      "index": 37,
+      "verse": 10,
+      "word_in_verse": 13,
+      "word_here": "عَذَابُ",
+      "stem_here": "عَذَابُ",
+      "lemma": "عَذَاب",
+      "root": "ع ذ ب",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "nominative",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": null
+      },
+      "lemma_qualities": {
+        "derivation": null,
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "(is the) punishment",
+        "ur": "عذاب ہے"
+      },
+      "lemma_meaning_en": "punishment, torment",
+      "lemma_meaning_ur": "عذاب، سزا",
+      "root_meaning_en": "punishment, torment",
+      "root_meaning_ur": "عذاب، سزا",
+      "lemma_frequency": {
+        "count": 322,
+        "grade": 10
+      },
+      "root_frequency": {
+        "count": 373,
+        "grade": 9
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:10:13:1",
+        "lemma": "Ea*aAb",
+        "root": "E*b"
+      }
+    },
+    {
+      "index": 38,
+      "verse": 10,
+      "word_in_verse": 14,
+      "word_here": "ٱلْحَرِيقِ",
+      "stem_here": "حَرِيقِ",
+      "lemma": "حَرِيق",
+      "root": "ح ر ق",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": null,
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "(of) the Burning Fire",
+        "ur": "جلنے کا"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 5,
+        "grade": 3
+      },
+      "root_frequency": {
+        "count": 9,
+        "grade": 3
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:10:14:2",
+        "lemma": "Hariyq",
+        "root": "Hrq"
+      }
+    },
+    {
+      "index": 39,
+      "verse": 11,
+      "word_in_verse": 3,
+      "word_here": "ءَامَنُوا۟",
+      "stem_here": "ءَامَنُ",
+      "lemma": "آمَنَ",
+      "root": "أ م ن",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "perfect",
+        "voice": "active",
+        "person": 3,
+        "number": "plural",
+        "gender": "masculine",
+        "mood": null
+      },
+      "lemma_qualities": {
+        "form": "IV",
+        "root_class": "sound",
+        "weak_type": null,
+        "form_i_vowels": null,
+        "imperfect": "يُؤْمِنُ",
+        "verbal_noun": "إِيمَان",
+        "transitivity": null
+      },
+      "meaning_here": {
+        "en": "believe",
+        "ur": "جو ایمان لائے"
+      },
+      "lemma_meaning_en": "to believe, to give security",
+      "lemma_meaning_ur": "ایمان لانا، امن دینا",
+      "root_meaning_en": "security, trust, belief",
+      "root_meaning_ur": "امن، اعتماد، ایمان",
+      "lemma_frequency": {
+        "count": 537,
+        "grade": 10
+      },
+      "root_frequency": {
+        "count": 879,
+        "grade": 10
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:11:3:1",
+        "lemma": "'aAmana",
+        "root": "Amn"
+      }
+    },
+    {
+      "index": 40,
+      "verse": 11,
+      "word_in_verse": 4,
+      "word_here": "وَعَمِلُوا۟",
+      "stem_here": "عَمِلُ",
+      "lemma": "عَمِلَ",
+      "root": "ع م ل",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "perfect",
+        "voice": "active",
+        "person": 3,
+        "number": "plural",
+        "gender": "masculine",
+        "mood": null
+      },
+      "lemma_qualities": {
+        "form": "I",
+        "root_class": "sound",
+        "weak_type": null,
+        "form_i_vowels": null,
+        "imperfect": "يَعْمَلُ",
+        "verbal_noun": "عَمَل",
+        "transitivity": null
+      },
+      "meaning_here": {
+        "en": "and do",
+        "ur": "اور انہوں نے عمل کئے"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 276,
+        "grade": 10
+      },
+      "root_frequency": {
+        "count": 360,
+        "grade": 9
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:11:4:2",
+        "lemma": "Eamila",
+        "root": "Eml"
+      }
+    },
+    {
+      "index": 41,
+      "verse": 11,
+      "word_in_verse": 5,
+      "word_here": "ٱلصَّـٰلِحَـٰتِ",
+      "stem_here": "صَّـٰلِحَـٰتِ",
+      "lemma": "صَّالِحَات",
+      "root": "ص ل ح",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "accusative",
+        "number": "plural",
+        "gender": "feminine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "active_participle",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "the righteous deeds",
+        "ur": "اچھے"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 62,
+        "grade": 7
+      },
+      "root_frequency": {
+        "count": 180,
+        "grade": 8
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:11:5:2",
+        "lemma": "S~a`liHa`t",
+        "root": "SlH"
+      }
+    },
+    {
+      "index": 42,
+      "verse": 11,
+      "word_in_verse": 7,
+      "word_here": "جَنَّـٰتٌ",
+      "stem_here": "جَنَّـٰتٌ",
+      "lemma": "جَنَّة",
+      "root": "ج ن ن",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "nominative",
+        "number": "plural",
+        "gender": "feminine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": null,
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "(will be) Gardens",
+        "ur": "باغ ہیں"
+      },
+      "lemma_meaning_en": "garden, paradise",
+      "lemma_meaning_ur": "باغ، جنت",
+      "root_meaning_en": "concealment, covering",
+      "root_meaning_ur": "چھپانا، ڈھانپنا",
+      "lemma_frequency": {
+        "count": 147,
+        "grade": 9
+      },
+      "root_frequency": {
+        "count": 201,
+        "grade": 8
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:11:7:1",
+        "lemma": "jan~ap",
+        "root": "jnn"
+      }
+    },
+    {
+      "index": 43,
+      "verse": 11,
+      "word_in_verse": 8,
+      "word_here": "تَجْرِى",
+      "stem_here": "تَجْرِى",
+      "lemma": "جَرَى",
+      "root": "ج ر ي",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "imperfect",
+        "voice": "active",
+        "person": 3,
+        "number": "singular",
+        "gender": "feminine",
+        "mood": "indicative"
+      },
+      "lemma_qualities": {
+        "form": "I",
+        "root_class": "weak",
+        "weak_type": "final_y",
+        "form_i_vowels": null,
+        "imperfect": null,
+        "verbal_noun": "جَرْى",
+        "transitivity": null
+      },
+      "meaning_here": {
+        "en": "flow",
+        "ur": "بہتی ہیں"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 57,
+        "grade": 7
+      },
+      "root_frequency": {
+        "count": 64,
+        "grade": 6
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:11:8:1",
+        "lemma": "jarayo",
+        "root": "jry"
+      }
+    },
+    {
+      "index": 44,
+      "verse": 11,
+      "word_in_verse": 10,
+      "word_here": "تَحْتِهَا",
+      "stem_here": "تَحْتِ",
+      "lemma": "تَحْت",
+      "root": "ت ح ت",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": null,
+        "gender": null,
+        "construct": true
+      },
+      "lemma_qualities": {
+        "derivation": null,
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "underneath it",
+        "ur": "ان کے نیچے (سے)"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 51,
+        "grade": 7
+      },
+      "root_frequency": {
+        "count": 51,
+        "grade": 6
+      },
+      "syntactic_role_en": "Genitive complement of the preposition مِن.",
+      "qac": {
+        "location": "85:11:10:1",
+        "lemma": "taHot",
+        "root": "tHt"
+      }
+    },
+    {
+      "index": 45,
+      "verse": 11,
+      "word_in_verse": 11,
+      "word_here": "ٱلْأَنْهَـٰرُ",
+      "stem_here": "أَنْهَـٰرُ",
+      "lemma": "نَهَر",
+      "root": "ن ه ر",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "nominative",
+        "number": "plural",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": null,
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "the rivers",
+        "ur": "نہریں"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 54,
+        "grade": 7
+      },
+      "root_frequency": {
+        "count": 113,
+        "grade": 7
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:11:11:2",
+        "lemma": "nahar",
+        "root": "nhr"
+      }
+    },
+    {
+      "index": 46,
+      "verse": 11,
+      "word_in_verse": 13,
+      "word_here": "ٱلْفَوْزُ",
+      "stem_here": "فَوْزُ",
+      "lemma": "فَوْز",
+      "root": "ف و ز",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "nominative",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": null,
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "(is) the success",
+        "ur": "کامیابی ہے"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 19,
+        "grade": 6
+      },
+      "root_frequency": {
+        "count": 29,
+        "grade": 5
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:11:13:2",
+        "lemma": "fawoz",
+        "root": "fwz"
+      }
+    },
+    {
+      "index": 47,
+      "verse": 11,
+      "word_in_verse": 14,
+      "word_here": "ٱلْكَبِيرُ",
+      "stem_here": "كَبِيرُ",
+      "lemma": "كَبِير",
+      "root": "ك ب ر",
+      "pos": "adjective",
+      "morphology_here": {
+        "case": "nominative",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "adjective",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "the great",
+        "ur": "بڑی"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 40,
+        "grade": 7
+      },
+      "root_frequency": {
+        "count": 161,
+        "grade": 7
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:11:14:2",
+        "lemma": "kabiyr",
+        "root": "kbr"
+      }
+    },
+    {
+      "index": 48,
+      "verse": 12,
+      "word_in_verse": 2,
+      "word_here": "بَطْشَ",
+      "stem_here": "بَطْشَ",
+      "lemma": "بَطْش",
+      "root": "ب ط ش",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "accusative",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": null
+      },
+      "lemma_qualities": {
+        "derivation": "verbal_noun",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "(the) Grip",
+        "ur": "پکڑ"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 3,
+        "grade": 3
+      },
+      "root_frequency": {
+        "count": 10,
+        "grade": 3
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:12:2:1",
+        "lemma": "baTo$",
+        "root": "bT$"
+      }
+    },
+    {
+      "index": 49,
+      "verse": 12,
+      "word_in_verse": 3,
+      "word_here": "رَبِّكَ",
+      "stem_here": "رَبِّ",
+      "lemma": "رَبّ",
+      "root": "ر ب ب",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": true
+      },
+      "lemma_qualities": {
+        "derivation": null,
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "(of) your Lord",
+        "ur": "تیرے رب کی"
+      },
+      "lemma_meaning_en": "lord, master, sustainer",
+      "lemma_meaning_ur": "رب، مالک، پروردگار",
+      "root_meaning_en": "lordship, care, nurture",
+      "root_meaning_ur": "ربوبیت، پرورش، نگہداشت",
+      "lemma_frequency": {
+        "count": 975,
+        "grade": 10
+      },
+      "root_frequency": {
+        "count": 980,
+        "grade": 10
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:12:3:1",
+        "lemma": "rab~",
+        "root": "rbb"
+      }
+    },
+    {
+      "index": 50,
+      "verse": 12,
+      "word_in_verse": 4,
+      "word_here": "لَشَدِيدٌ",
+      "stem_here": "شَدِيدٌ",
+      "lemma": "شَدِيد",
+      "root": "ش د د",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "nominative",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "adjective",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "(is) surely strong",
+        "ur": "البتہ بہت شدید ہے"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 56,
+        "grade": 7
+      },
+      "root_frequency": {
+        "count": 102,
+        "grade": 7
+      },
+      "syntactic_role_en": "Predicate of the preceding grammatical operator.",
+      "qac": {
+        "location": "85:12:4:2",
+        "lemma": "$adiyd",
+        "root": "$dd"
+      }
+    },
+    {
+      "index": 51,
+      "verse": 13,
+      "word_in_verse": 3,
+      "word_here": "يُبْدِئُ",
+      "stem_here": "يُبْدِئُ",
+      "lemma": null,
+      "root": "ب د أ",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "imperfect",
+        "voice": "active",
+        "person": 3,
+        "number": "singular",
+        "gender": "masculine",
+        "mood": "indicative"
+      },
+      "lemma_qualities": {
+        "form": "IV",
+        "root_class": "sound",
+        "weak_type": null,
+        "form_i_vowels": null,
+        "imperfect": "يُبْدِئُ",
+        "verbal_noun": null,
+        "transitivity": null
+      },
+      "meaning_here": {
+        "en": "originates",
+        "ur": "پیدا کرتا ہے"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 3,
+        "grade": 3
+      },
+      "root_frequency": {
+        "count": 15,
+        "grade": 4
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:13:3:1",
+        "lemma": "yubodi}u",
+        "root": "bdA"
+      }
+    },
+    {
+      "index": 52,
+      "verse": 13,
+      "word_in_verse": 4,
+      "word_here": "وَيُعِيدُ",
+      "stem_here": "يُعِيدُ",
+      "lemma": null,
+      "root": "ع و د",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "imperfect",
+        "voice": "active",
+        "person": 3,
+        "number": "singular",
+        "gender": "masculine",
+        "mood": "indicative"
+      },
+      "lemma_qualities": {
+        "form": "IV",
+        "root_class": "weak",
+        "weak_type": "hollow_w",
+        "form_i_vowels": null,
+        "imperfect": "يُعِيدُ",
+        "verbal_noun": null,
+        "transitivity": null
+      },
+      "meaning_here": {
+        "en": "and repeats",
+        "ur": "اور لوٹاتا ہے"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 18,
+        "grade": 6
+      },
+      "root_frequency": {
+        "count": 63,
+        "grade": 6
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:13:4:2",
+        "lemma": ">uEiydu",
+        "root": "Ewd"
+      }
+    },
+    {
+      "index": 53,
+      "verse": 14,
+      "word_in_verse": 2,
+      "word_here": "ٱلْغَفُورُ",
+      "stem_here": "غَفُورُ",
+      "lemma": "غَفُور",
+      "root": "غ ف ر",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "nominative",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": null,
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "(is) the Oft-Forgiving",
+        "ur": "بخشش فرمانے والا"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 91,
+        "grade": 8
+      },
+      "root_frequency": {
+        "count": 234,
+        "grade": 8
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:14:2:2",
+        "lemma": "gafuwr",
+        "root": "gfr"
+      }
+    },
+    {
+      "index": 54,
+      "verse": 14,
+      "word_in_verse": 3,
+      "word_here": "ٱلْوَدُودُ",
+      "stem_here": "وَدُودُ",
+      "lemma": "وَدُود",
+      "root": "و د د",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "nominative",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": null,
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "the Most Loving",
+        "ur": "محبت کرنے والا ہے"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 2,
+        "grade": 2
+      },
+      "root_frequency": {
+        "count": 29,
+        "grade": 5
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:14:3:2",
+        "lemma": "waduwd",
+        "root": "wdd"
+      }
+    },
+    {
+      "index": 55,
+      "verse": 15,
+      "word_in_verse": 1,
+      "word_here": "ذُو",
+      "stem_here": "ذُو",
+      "lemma": "ذُو",
+      "root": null,
+      "pos": "noun",
+      "morphology_here": {
+        "case": "nominative",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": null
+      },
+      "lemma_qualities": {
+        "derivation": null,
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "Owner (of)",
+        "ur": "والا ہے"
+      },
+      "lemma_meaning_en": "possessor, owner",
+      "lemma_meaning_ur": "مالک، صاحب",
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 93,
+        "grade": 8
+      },
+      "root_frequency": {
+        "count": null,
+        "grade": null
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:15:1:1",
+        "lemma": "*uw",
+        "root": null
+      }
+    },
+    {
+      "index": 56,
+      "verse": 15,
+      "word_in_verse": 2,
+      "word_here": "ٱلْعَرْشِ",
+      "stem_here": "عَرْشِ",
+      "lemma": "عَرْش",
+      "root": "ع ر ش",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": null,
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "the Throne",
+        "ur": "عرش (والا ہے)"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 29,
+        "grade": 6
+      },
+      "root_frequency": {
+        "count": 33,
+        "grade": 5
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:15:2:2",
+        "lemma": "Earo$",
+        "root": "Er$"
+      }
+    },
+    {
+      "index": 57,
+      "verse": 15,
+      "word_in_verse": 3,
+      "word_here": "ٱلْمَجِيدُ",
+      "stem_here": "مَجِيدُ",
+      "lemma": "مَجِيد",
+      "root": "م ج د",
+      "pos": "adjective",
+      "morphology_here": {
+        "case": "nominative",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "adjective",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "the Glorious",
+        "ur": "صاحب فضل و کرم ہے/ بزرگ و برتر ہے"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 4,
+        "grade": 3
+      },
+      "root_frequency": {
+        "count": 4,
+        "grade": 2
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:15:3:2",
+        "lemma": "m~ajiyd",
+        "root": "mjd"
+      }
+    },
+    {
+      "index": 58,
+      "verse": 16,
+      "word_in_verse": 1,
+      "word_here": "فَعَّالٌ",
+      "stem_here": "فَعَّالٌ",
+      "lemma": "فَعَّال",
+      "root": "ف ع ل",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "nominative",
+        "number": null,
+        "gender": null,
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "active_participle",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "Doer",
+        "ur": "کہ ڈالنے والا ہے/ کر گزرنے والا ہے"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": "doing, action",
+      "root_meaning_ur": "کرنا، عمل",
+      "lemma_frequency": {
+        "count": 2,
+        "grade": 2
+      },
+      "root_frequency": {
+        "count": 108,
+        "grade": 7
+      },
+      "syntactic_role_en": "Predicate of the nominal clause.",
+      "qac": {
+        "location": "85:16:1:1",
+        "lemma": "faE~aAl",
+        "root": "fEl"
+      }
+    },
+    {
+      "index": 59,
+      "verse": 16,
+      "word_in_verse": 3,
+      "word_here": "يُرِيدُ",
+      "stem_here": "يُرِيدُ",
+      "lemma": "أَرَادَ",
+      "root": "ر و د",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "imperfect",
+        "voice": "active",
+        "person": 3,
+        "number": "singular",
+        "gender": "masculine",
+        "mood": "indicative"
+      },
+      "lemma_qualities": {
+        "form": "IV",
+        "root_class": "weak",
+        "weak_type": "hollow_w",
+        "form_i_vowels": null,
+        "imperfect": "يُرِيدُ",
+        "verbal_noun": null,
+        "transitivity": null
+      },
+      "meaning_here": {
+        "en": "He intends",
+        "ur": "وہ چاہتا ہے"
+      },
+      "lemma_meaning_en": "to want, to intend",
+      "lemma_meaning_ur": "چاہنا، ارادہ کرنا",
+      "root_meaning_en": "seeking, intending",
+      "root_meaning_ur": "طلب، ارادہ",
+      "lemma_frequency": {
+        "count": 139,
+        "grade": 9
+      },
+      "root_frequency": {
+        "count": 148,
+        "grade": 7
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:16:3:1",
+        "lemma": ">araAda",
+        "root": "rwd"
+      }
+    },
+    {
+      "index": 60,
+      "verse": 17,
+      "word_in_verse": 2,
+      "word_here": "أَتَىٰكَ",
+      "stem_here": "أَتَىٰ",
+      "lemma": "أَتَى",
+      "root": "أ ت ي",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "perfect",
+        "voice": "active",
+        "person": 3,
+        "number": "singular",
+        "gender": "masculine",
+        "mood": null
+      },
+      "lemma_qualities": {
+        "form": "I",
+        "root_class": "weak",
+        "weak_type": "final_y",
+        "form_i_vowels": null,
+        "imperfect": null,
+        "verbal_noun": "إِتْيَان",
+        "transitivity": null
+      },
+      "meaning_here": {
+        "en": "come to you",
+        "ur": "آئی تیرے پاس"
+      },
+      "lemma_meaning_en": "to come, to bring",
+      "lemma_meaning_ur": "آنا، لانا",
+      "root_meaning_en": "coming, giving",
+      "root_meaning_ur": "آنا، دینا",
+      "lemma_frequency": {
+        "count": 264,
+        "grade": 10
+      },
+      "root_frequency": {
+        "count": 549,
+        "grade": 10
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:17:2:1",
+        "lemma": ">ataY",
+        "root": "Aty"
+      }
+    },
+    {
+      "index": 61,
+      "verse": 17,
+      "word_in_verse": 3,
+      "word_here": "حَدِيثُ",
+      "stem_here": "حَدِيثُ",
+      "lemma": "حَدِيث",
+      "root": "ح د ث",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "nominative",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": null
+      },
+      "lemma_qualities": {
+        "derivation": null,
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "(the) story",
+        "ur": "خبر"
+      },
+      "lemma_meaning_en": "speech, report",
+      "lemma_meaning_ur": "بات، خبر",
+      "root_meaning_en": "newness, occurrence, speech",
+      "root_meaning_ur": "جدت، وقوع، بات",
+      "lemma_frequency": {
+        "count": 28,
+        "grade": 6
+      },
+      "root_frequency": {
+        "count": 36,
+        "grade": 5
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:17:3:1",
+        "lemma": "Hadiyv",
+        "root": "Hdv"
+      }
+    },
+    {
+      "index": 62,
+      "verse": 17,
+      "word_in_verse": 4,
+      "word_here": "ٱلْجُنُودِ",
+      "stem_here": "جُنُودِ",
+      "lemma": "جُند",
+      "root": "ج ن د",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "plural",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": null,
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "(of) the hosts",
+        "ur": "لشکروں کی"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 29,
+        "grade": 6
+      },
+      "root_frequency": {
+        "count": 29,
+        "grade": 5
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:17:4:2",
+        "lemma": "jund",
+        "root": "jnd"
+      }
+    },
+    {
+      "index": 63,
+      "verse": 18,
+      "word_in_verse": 1,
+      "word_here": "فِرْعَوْنَ",
+      "stem_here": "فِرْعَوْنَ",
+      "lemma": "فِرْعَوْن",
+      "root": null,
+      "pos": "proper_noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": null
+      },
+      "lemma_qualities": {
+        "derivation": "proper_name",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "Firaun",
+        "ur": "فرعون"
+      },
+      "lemma_meaning_en": "Pharaoh",
+      "lemma_meaning_ur": "فرعون",
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 74,
+        "grade": 8
+      },
+      "root_frequency": {
+        "count": null,
+        "grade": null
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:18:1:1",
+        "lemma": "firoEawon",
+        "root": null
+      }
+    },
+    {
+      "index": 64,
+      "verse": 18,
+      "word_in_verse": 2,
+      "word_here": "وَثَمُودَ",
+      "stem_here": "ثَمُودَ",
+      "lemma": "ثَمُود",
+      "root": null,
+      "pos": "proper_noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": null,
+        "gender": null,
+        "construct": null
+      },
+      "lemma_qualities": {
+        "derivation": "proper_name",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "and Thamud",
+        "ur": "اور ثمود کی"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 26,
+        "grade": 6
+      },
+      "root_frequency": {
+        "count": null,
+        "grade": null
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:18:2:2",
+        "lemma": "vamuwd",
+        "root": null
+      }
+    },
+    {
+      "index": 65,
+      "verse": 19,
+      "word_in_verse": 3,
+      "word_here": "كَفَرُوا۟",
+      "stem_here": "كَفَرُ",
+      "lemma": "كَفَرَ",
+      "root": "ك ف ر",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "perfect",
+        "voice": "active",
+        "person": 3,
+        "number": "plural",
+        "gender": "masculine",
+        "mood": null
+      },
+      "lemma_qualities": {
+        "form": "I",
+        "root_class": "sound",
+        "weak_type": null,
+        "form_i_vowels": null,
+        "imperfect": "يَكْفُرُ",
+        "verbal_noun": "كَفْر",
+        "transitivity": null
+      },
+      "meaning_here": {
+        "en": "disbelieve",
+        "ur": "جنہوں نے کفر کیا"
+      },
+      "lemma_meaning_en": "to disbelieve, to deny",
+      "lemma_meaning_ur": "کفر کرنا، انکار کرنا",
+      "root_meaning_en": "covering, denial, disbelief",
+      "root_meaning_ur": "چھپانا، انکار، کفر",
+      "lemma_frequency": {
+        "count": 289,
+        "grade": 10
+      },
+      "root_frequency": {
+        "count": 525,
+        "grade": 10
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:19:3:1",
+        "lemma": "kafara",
+        "root": "kfr"
+      }
+    },
+    {
+      "index": 66,
+      "verse": 19,
+      "word_in_verse": 5,
+      "word_here": "تَكْذِيبٍ",
+      "stem_here": "تَكْذِيبٍ",
+      "lemma": "تَكْذِيب",
+      "root": "ك ذ ب",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "verbal_noun",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "denial",
+        "ur": "جھٹلانے میں ہیں"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": "falsehood, denial",
+      "root_meaning_ur": "جھوٹ، تکذیب",
+      "lemma_frequency": {
+        "count": 1,
+        "grade": 1
+      },
+      "root_frequency": {
+        "count": 282,
+        "grade": 8
+      },
+      "syntactic_role_en": "Genitive complement of the preposition فِى.",
+      "qac": {
+        "location": "85:19:5:1",
+        "lemma": "tako*iyb",
+        "root": "k*b"
+      }
+    },
+    {
+      "index": 67,
+      "verse": 20,
+      "word_in_verse": 1,
+      "word_here": "وَٱللَّهُ",
+      "stem_here": "ٱللَّهُ",
+      "lemma": "اللَّه",
+      "root": "أ ل ه",
+      "pos": "proper_noun",
+      "morphology_here": {
+        "case": "nominative",
+        "number": null,
+        "gender": null,
+        "construct": null
+      },
+      "lemma_qualities": {
+        "derivation": "proper_name",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "But Allah",
+        "ur": "اور اللہ"
+      },
+      "lemma_meaning_en": "Allah",
+      "lemma_meaning_ur": "اللہ",
+      "root_meaning_en": "deity, worship",
+      "root_meaning_ur": "الٰہ، عبادت",
+      "lemma_frequency": {
+        "count": 2699,
+        "grade": 10
+      },
+      "root_frequency": {
+        "count": 2851,
+        "grade": 10
+      },
+      "syntactic_role_en": "Subject of the nominal clause.",
+      "qac": {
+        "location": "85:20:1:2",
+        "lemma": "{ll~ah",
+        "root": "Alh"
+      }
+    },
+    {
+      "index": 68,
+      "verse": 20,
+      "word_in_verse": 3,
+      "word_here": "وَرَآئِهِم",
+      "stem_here": "وَرَآئِ",
+      "lemma": "وَرَاء",
+      "root": "و ر ي",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": null,
+        "gender": null,
+        "construct": true
+      },
+      "lemma_qualities": {
+        "derivation": "adverb",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "behind them",
+        "ur": "ان کے آگے/ پیچھے سے"
+      },
+      "lemma_meaning_en": "behind, beyond",
+      "lemma_meaning_ur": "پیچھے، پرے",
+      "root_meaning_en": "concealment, behind",
+      "root_meaning_ur": "پوشیدگی، پیچھے",
+      "lemma_frequency": {
+        "count": 24,
+        "grade": 6
+      },
+      "root_frequency": {
+        "count": 32,
+        "grade": 5
+      },
+      "syntactic_role_en": "Genitive complement of the preposition مِن.",
+      "qac": {
+        "location": "85:20:3:1",
+        "lemma": "waraA^'",
+        "root": "wry"
+      }
+    },
+    {
+      "index": 69,
+      "verse": 20,
+      "word_in_verse": 4,
+      "word_here": "مُّحِيطٌۢ",
+      "stem_here": "مُّحِيطٌۢ",
+      "lemma": "مُحِيط",
+      "root": "ح و ط",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "nominative",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "active_participle",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "encompasses",
+        "ur": "گھیرے ہوئے ہے"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 9,
+        "grade": 5
+      },
+      "root_frequency": {
+        "count": 28,
+        "grade": 5
+      },
+      "syntactic_role_en": "Predicate of the nominal clause.",
+      "qac": {
+        "location": "85:20:4:1",
+        "lemma": "muHiyT",
+        "root": "HwT"
+      }
+    },
+    {
+      "index": 70,
+      "verse": 21,
+      "word_in_verse": 3,
+      "word_here": "قُرْءَانٌ",
+      "stem_here": "قُرْءَانٌ",
+      "lemma": "قُرْآن",
+      "root": "ق ر أ",
+      "pos": "proper_noun",
+      "morphology_here": {
+        "case": "nominative",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "proper_name",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "(is) a Quran",
+        "ur": "قرآن"
+      },
+      "lemma_meaning_en": "Quran, recitation",
+      "lemma_meaning_ur": "قرآن، تلاوت",
+      "root_meaning_en": "reading, recitation",
+      "root_meaning_ur": "قرأت، تلاوت",
+      "lemma_frequency": {
+        "count": 70,
+        "grade": 8
+      },
+      "root_frequency": {
+        "count": 88,
+        "grade": 6
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:21:3:1",
+        "lemma": "quro'aAn",
+        "root": "qrA"
+      }
+    },
+    {
+      "index": 71,
+      "verse": 21,
+      "word_in_verse": 4,
+      "word_here": "مَّجِيدٌ",
+      "stem_here": "مَّجِيدٌ",
+      "lemma": "مَجِيد",
+      "root": "م ج د",
+      "pos": "adjective",
+      "morphology_here": {
+        "case": "nominative",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "adjective",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "Glorious",
+        "ur": "مجید ہے"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 4,
+        "grade": 3
+      },
+      "root_frequency": {
+        "count": 4,
+        "grade": 2
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:21:4:1",
+        "lemma": "m~ajiyd",
+        "root": "mjd"
+      }
+    },
+    {
+      "index": 72,
+      "verse": 22,
+      "word_in_verse": 2,
+      "word_here": "لَوْحٍ",
+      "stem_here": "لَوْحٍ",
+      "lemma": "لَوْح",
+      "root": "ل و ح",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": null,
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "a Tablet",
+        "ur": "لوح"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 5,
+        "grade": 3
+      },
+      "root_frequency": {
+        "count": 6,
+        "grade": 3
+      },
+      "syntactic_role_en": "Genitive complement of the preposition فِى.",
+      "qac": {
+        "location": "85:22:2:1",
+        "lemma": "lawoH",
+        "root": "lwH"
+      }
+    },
+    {
+      "index": 73,
+      "verse": 22,
+      "word_in_verse": 3,
+      "word_here": "مَّحْفُوظٍۭ",
+      "stem_here": "مَّحْفُوظٍۭ",
+      "lemma": "مَحْفُوظ",
+      "root": "ح ف ظ",
+      "pos": "adjective",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "passive_participle",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "Guarded",
+        "ur": "محفوظ"
+      },
+      "lemma_meaning_en": null,
+      "lemma_meaning_ur": null,
+      "root_meaning_en": "guarding, preservation",
+      "root_meaning_ur": "حفاظت، نگہداشت",
+      "lemma_frequency": {
+        "count": 2,
+        "grade": 2
+      },
+      "root_frequency": {
+        "count": 44,
+        "grade": 6
+      },
+      "syntactic_role_en": null,
+      "qac": {
+        "location": "85:22:3:1",
+        "lemma": "m~aHofuwZ",
+        "root": "HfZ"
+      }
+    }
+  ],
+  "metadata": {
+    "status": "needs_review",
+    "verse_count": 22,
+    "original_word_count": 109,
+    "content_word_count": 73,
+    "unique_lemmas": 63,
+    "unique_roots": 53,
+    "conventions": {
+      "indexing": "Consecutive retained-stem index, original 1-based QAC word position and full location.",
+      "stem_boundaries": "All QAC segments aligned to original Tanzil offsets. Opening unnumbered basmalah and standalone pause signs excluded.",
+      "headwords": "QAC citation forms rendered in Arabic; selected headwords restored, others provisional or null. Raw corpus keys retained.",
+      "meanings": "Occurrence glosses copied from aligned WBW; general bilingual glosses are partial editorial summaries.",
+      "transitivity": "Not asserted without adequate lexical verification.",
+      "missing_values": "Null for unknown or inapplicable scalars; [] for broken plurals not established."
+    },
+    "frequency_method": {
+      "scope": "All 114 surahs, QAC v0.4, exact raw lemma/root keys",
+      "eligible_tags": [
+        "N",
+        "ADJ",
+        "PN",
+        "V",
+        "T",
+        "LOC"
+      ],
+      "eligible_stems": 52199,
+      "lemma_types": 4767,
+      "root_types": 1642,
+      "repeated_lemma_types": 2779,
+      "repeated_root_types": 1247,
+      "grading": "Singleton grade 1; repeated types ranked independently by best tied rank, using cumulative percentages and verified minima.",
+      "minimum_count_by_grade": [
+        {
+          "grade": 1,
+          "lemma": 1,
+          "root": 1
+        },
+        {
+          "grade": 2,
+          "lemma": 2,
+          "root": 2
+        },
+        {
+          "grade": 3,
+          "lemma": 3,
+          "root": 5
+        },
+        {
+          "grade": 4,
+          "lemma": 6,
+          "root": 13
+        },
+        {
+          "grade": 5,
+          "lemma": 9,
+          "root": 23
+        },
+        {
+          "grade": 6,
+          "lemma": 15,
+          "root": 38
+        },
+        {
+          "grade": 7,
+          "lemma": 35,
+          "root": 89
+        },
+        {
+          "grade": 8,
+          "lemma": 65,
+          "root": 168
+        },
+        {
+          "grade": 9,
+          "lemma": 136,
+          "root": 315
+        },
+        {
+          "grade": 10,
+          "lemma": 242,
+          "root": 461
+        }
+      ]
+    },
+    "reading_notes": [
+      "85:1–22: structurally validated extraction; linguistic enrichment is partial. Unverified fields are null (or [] for unverified broken plurals). WBW glosses retained as supplied and not individually proofread; dictionary and syntactic fields need manual verification. Some mechanically restored Arabic headwords may be incorrect. No external sources used.",
+      "lemma: 3 unresolved occurrences: 85:10:3:1, 85:13:3:1, 85:13:4:2",
+      "lemma_meaning_en: 42 unresolved occurrences: 85:1:3:2, 85:2:2:2, 85:3:1:2, 85:3:2:2, 85:4:3:2, 85:5:1:2, 85:5:3:2, 85:6:4:1, 85:7:6:1, 85:8:2:1, 85:8:8:2, 85:8:9:2, 85:9:3:1, 85:9:10:1, 85:10:3:1, 85:10:5:3, 85:10:8:1, 85:10:11:1, 85:10:14:2, 85:11:4:2, 85:11:5:2, 85:11:8:1, 85:11:10:1, 85:11:11:2, 85:11:13:2, 85:11:14:2, 85:12:2:1, 85:12:4:2, 85:13:3:1, 85:13:4:2, 85:14:2:2, 85:14:3:2, 85:15:2:2, 85:15:3:2, 85:16:1:1, 85:17:4:2, 85:18:2:2, 85:19:5:1, 85:20:4:1, 85:21:4:1, 85:22:2:1, 85:22:3:1",
+      "root_meaning_en: 34 unresolved occurrences: 85:1:3:2, 85:3:1:2, 85:3:2:2, 85:4:3:2, 85:5:1:2, 85:5:3:2, 85:6:4:1, 85:7:6:1, 85:8:2:1, 85:8:8:2, 85:8:9:2, 85:9:10:1, 85:10:3:1, 85:10:8:1, 85:10:14:2, 85:11:4:2, 85:11:5:2, 85:11:8:1, 85:11:10:1, 85:11:11:2, 85:11:13:2, 85:11:14:2, 85:12:2:1, 85:12:4:2, 85:13:3:1, 85:13:4:2, 85:14:2:2, 85:14:3:2, 85:15:2:2, 85:15:3:2, 85:17:4:2, 85:20:4:1, 85:21:4:1, 85:22:2:1",
+      "syntactic_role_en: 59 unresolved occurrences: 85:1:2:1, 85:2:1:3, 85:2:2:2, 85:3:1:2, 85:3:2:2, 85:4:1:1, 85:4:2:1, 85:4:3:2, 85:5:1:2, 85:5:2:1, 85:5:3:2, 85:6:1:1, 85:6:4:1, 85:7:4:1, 85:8:2:1, 85:8:6:1, 85:8:8:2, 85:8:9:2, 85:9:3:1, 85:9:4:2, 85:9:5:3, 85:9:6:2, 85:9:9:1, 85:9:10:1, 85:10:3:1, 85:10:4:2, 85:10:5:3, 85:10:8:1, 85:10:10:1, 85:10:11:1, 85:10:13:1, 85:10:14:2, 85:11:3:1, 85:11:4:2, 85:11:5:2, 85:11:7:1, 85:11:8:1, 85:11:11:2, 85:11:13:2, 85:11:14:2, 85:12:2:1, 85:12:3:1, 85:13:3:1, 85:13:4:2, 85:14:2:2, 85:14:3:2, 85:15:1:1, 85:15:2:2, 85:15:3:2, 85:16:3:1, 85:17:2:1, 85:17:3:1, 85:17:4:2, 85:18:1:1, 85:18:2:2, 85:19:3:1, 85:21:3:1, 85:21:4:1, 85:22:3:1",
+      "Lemma qualities: verbal transitivity, Form I vowel classes, nominal patterns, base verbs, plurals and diptote status not comprehensively verified; null or [] retained. Construct state left null when not explicit in corpus or confidently determinable from article/possessive attachment.",
+      "Lane root entries located by normalized headings; some weak, doubled or hamzated headings are not resolved. Root/lemma glosses supplied for a limited common vocabulary subset; these editorial glosses require headword-by-headword verification.",
+      "Darwish: selected short explicit role labels matched automatically within verse-range headings; unresolved or ambiguous roles left null. Short identified roles may omit the precise governor or coordination partner. Individual alternatives have not been systematically adjudicated."
+    ],
+    "sources": [
+      {
+        "file": "quran-uthmani.txt",
+        "source": "Tanzil Uthmani Quran text",
+        "use": "Exact aligned word and stem display text; Quranic Arabic Corpus morphology v0.4, copyright 2011 Kais Dukes, GNU GPL; annotation based on Tanzil text. Source attribution: http://corpus.quran.com. Tanzil Quran text, Creative Commons Attribution-NoDerivs 3.0, copyright Tanzil Project; verbatim text segments, http://tanzil.net.",
+        "url": "https://tanzil.net"
+      },
+      {
+        "file": "quranic-corpus-morphology-0.4.txt",
+        "source": "Quranic Arabic Corpus v0.4, Kais Dukes",
+        "use": "All eligible positions, segment boundaries, POS, inflection, raw lemma and root keys, global frequency counts; Quranic Arabic Corpus morphology v0.4, copyright 2011 Kais Dukes, GNU GPL; annotation based on Tanzil text. Source attribution: http://corpus.quran.com. Tanzil Quran text, Creative Commons Attribution-NoDerivs 3.0, copyright Tanzil Project; verbatim text segments, http://tanzil.net.",
+        "url": "http://corpus.quran.com"
+      },
+      {
+        "file": "wbw.en.json",
+        "source": "Supplied English word-by-word data",
+        "use": "English occurrence glosses by position",
+        "url": "https://quran.com"
+      },
+      {
+        "file": "wbw.ur.json",
+        "source": "Supplied Urdu word-by-word data",
+        "use": "Urdu occurrence glosses by position",
+        "url": "https://quran.com"
+      },
+      {
+        "file": "en.sahih.txt",
+        "source": "Saheeh International",
+        "use": "English verse context",
+        "url": "https://tanzil.net/trans/"
+      },
+      {
+        "file": "ur.jalandhry.txt",
+        "source": "Fateh Muhammad Jalandhry",
+        "use": "Urdu verse context",
+        "url": "https://tanzil.net/trans/"
+      },
+      {
+        "file": "Lane's Lexicon.txt",
+        "source": "Edward William Lane, An Arabic-English Lexicon; text conversion by Naveed Ul Islam; CC BY-SA 3.0 US",
+        "use": "Root section lookup and selected headword/paradigm checks; not all meanings or paradigms verified",
+        "url": "http://www.perseus.tufts.edu/hopper/collection?collection=Perseus:corpus:perseus,work,Lane,%20An%20Arabic-English%20Lexicon"
+      },
+      {
+        "file": "I'rab al-Qur'an wa Bayanuhu.epub",
+        "source": "Muḥyī al-Dīn Darwīsh, إعراب القرآن وبيانه, volume 10",
+        "use": "OPF spine XHTML pages P5587.xhtml–P5595.xhtml; verse headings and selected explicit syntactic labels, partial automated extraction",
+        "url": null
+      }
+    ]
+  }
+}

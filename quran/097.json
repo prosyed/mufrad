@@ -1,0 +1,1151 @@
+{
+  "surah": 97,
+  "surah_name": "القدر",
+  "words": [
+    {
+      "index": 1,
+      "verse": 1,
+      "word_in_verse": 2,
+      "word_here": "أَنزَلْنَـٰهُ",
+      "stem_here": "أَنزَلْ",
+      "lemma": "أَنْزَلَ",
+      "root": "ن ز ل",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "perfect",
+        "voice": "active",
+        "person": 1,
+        "number": "plural",
+        "gender": null,
+        "mood": null
+      },
+      "lemma_qualities": {
+        "form": "IV",
+        "root_class": "sound",
+        "weak_type": null,
+        "form_i_vowels": null,
+        "imperfect": "يُنْزِلُ",
+        "verbal_noun": "إِنْزَال",
+        "transitivity": "transitive"
+      },
+      "meaning_here": {
+        "en": "revealed it",
+        "ur": "نازل کیا ہم نے اس کو"
+      },
+      "lemma_meaning_en": "to send down",
+      "lemma_meaning_ur": "نازل کرنا، اتارنا",
+      "root_meaning_en": "send down; descend",
+      "root_meaning_ur": "نازل کرنا، اتارنا، اترنا",
+      "lemma_frequency": {
+        "count": 183,
+        "grade": 9
+      },
+      "root_frequency": {
+        "count": 293,
+        "grade": 8
+      },
+      "syntactic_role_en": "Verb of the clause in أَنزَلْنَـٰهُ. The subject is implicit or expressed by inflection (we).",
+      "qac": {
+        "location": "97:1:2:1",
+        "lemma": ">anzala",
+        "root": "nzl"
+      }
+    },
+    {
+      "index": 2,
+      "verse": 1,
+      "word_in_verse": 4,
+      "word_here": "لَيْلَةِ",
+      "stem_here": "لَيْلَةِ",
+      "lemma": "لَيْلَة",
+      "root": "ل ي ل",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "feminine",
+        "construct": true
+      },
+      "lemma_qualities": {
+        "derivation": "time_noun",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [
+          "لَيَالٍ"
+        ],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "(the) Night",
+        "ur": "لیلۃ"
+      },
+      "lemma_meaning_en": "a night",
+      "lemma_meaning_ur": "ایک رات",
+      "root_meaning_en": "night; a night",
+      "root_meaning_ur": "رات، ایک رات",
+      "lemma_frequency": {
+        "count": 8,
+        "grade": 4
+      },
+      "root_frequency": {
+        "count": 92,
+        "grade": 7
+      },
+      "syntactic_role_en": "Complement in the prepositional expression فِى لَيْلَةِ.",
+      "qac": {
+        "location": "97:1:4:1",
+        "lemma": "layolap",
+        "root": "lyl"
+      }
+    },
+    {
+      "index": 3,
+      "verse": 1,
+      "word_in_verse": 5,
+      "word_here": "ٱلْقَدْرِ",
+      "stem_here": "قَدْرِ",
+      "lemma": "قَدْر",
+      "root": "ق د ر",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "lexical_noun",
+        "pattern": "فَعْل",
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "of Decree",
+        "ur": "قدر کی"
+      },
+      "lemma_meaning_en": "measure, decree, worth",
+      "lemma_meaning_ur": "اندازہ، تقدیر، قدر",
+      "root_meaning_en": "measure, capacity, decree, restriction",
+      "root_meaning_ur": "اندازہ، قدرت، تقدیر، تنگی",
+      "lemma_frequency": {
+        "count": 7,
+        "grade": 4
+      },
+      "root_frequency": {
+        "count": 132,
+        "grade": 7
+      },
+      "syntactic_role_en": "Genitive complement of لَيْلَةِ in the construct phrase.",
+      "qac": {
+        "location": "97:1:5:2",
+        "lemma": "qador",
+        "root": "qdr"
+      }
+    },
+    {
+      "index": 4,
+      "verse": 2,
+      "word_in_verse": 2,
+      "word_here": "أَدْرَىٰكَ",
+      "stem_here": "أَدْرَىٰ",
+      "lemma": "أَدْرَى",
+      "root": "د ر ي",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "perfect",
+        "voice": "active",
+        "person": 3,
+        "number": "singular",
+        "gender": "masculine",
+        "mood": null
+      },
+      "lemma_qualities": {
+        "form": "IV",
+        "root_class": "weak",
+        "weak_type": "final_y",
+        "form_i_vowels": null,
+        "imperfect": "يُدْرِي",
+        "verbal_noun": "إِدْرَاء",
+        "transitivity": "ditransitive"
+      },
+      "meaning_here": {
+        "en": "can make you know",
+        "ur": "بتائے تجھ کو"
+      },
+      "lemma_meaning_en": "to make known",
+      "lemma_meaning_ur": "آگاہ کرنا",
+      "root_meaning_en": "make known",
+      "root_meaning_ur": "آگاہ کرنا",
+      "lemma_frequency": {
+        "count": 17,
+        "grade": 6
+      },
+      "root_frequency": {
+        "count": 29,
+        "grade": 5
+      },
+      "syntactic_role_en": "Verb of the clause in أَدْرَىٰكَ. Its expressed subject is لَيْلَةُ.",
+      "qac": {
+        "location": "97:2:2:1",
+        "lemma": ">adoraY`",
+        "root": "dry"
+      }
+    },
+    {
+      "index": 5,
+      "verse": 2,
+      "word_in_verse": 4,
+      "word_here": "لَيْلَةُ",
+      "stem_here": "لَيْلَةُ",
+      "lemma": "لَيْلَة",
+      "root": "ل ي ل",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "nominative",
+        "number": "singular",
+        "gender": "feminine",
+        "construct": true
+      },
+      "lemma_qualities": {
+        "derivation": "time_noun",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [
+          "لَيَالٍ"
+        ],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "(the) Night",
+        "ur": "لیلۃ"
+      },
+      "lemma_meaning_en": "a night",
+      "lemma_meaning_ur": "ایک رات",
+      "root_meaning_en": "night; a night",
+      "root_meaning_ur": "رات، ایک رات",
+      "lemma_frequency": {
+        "count": 8,
+        "grade": 4
+      },
+      "root_frequency": {
+        "count": 92,
+        "grade": 7
+      },
+      "syntactic_role_en": "Predicate of the interrogative مَا in the embedded question; the question supplies a complement of أَدْرَىٰ.",
+      "qac": {
+        "location": "97:2:4:1",
+        "lemma": "layolap",
+        "root": "lyl"
+      }
+    },
+    {
+      "index": 6,
+      "verse": 2,
+      "word_in_verse": 5,
+      "word_here": "ٱلْقَدْرِ",
+      "stem_here": "قَدْرِ",
+      "lemma": "قَدْر",
+      "root": "ق د ر",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "lexical_noun",
+        "pattern": "فَعْل",
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "of Decree",
+        "ur": "قدر کی"
+      },
+      "lemma_meaning_en": "measure, decree, worth",
+      "lemma_meaning_ur": "اندازہ، تقدیر، قدر",
+      "root_meaning_en": "measure, capacity, decree, restriction",
+      "root_meaning_ur": "اندازہ، قدرت، تقدیر، تنگی",
+      "lemma_frequency": {
+        "count": 7,
+        "grade": 4
+      },
+      "root_frequency": {
+        "count": 132,
+        "grade": 7
+      },
+      "syntactic_role_en": "Genitive complement of لَيْلَةُ in the construct phrase.",
+      "qac": {
+        "location": "97:2:5:2",
+        "lemma": "qador",
+        "root": "qdr"
+      }
+    },
+    {
+      "index": 7,
+      "verse": 3,
+      "word_in_verse": 1,
+      "word_here": "لَيْلَةُ",
+      "stem_here": "لَيْلَةُ",
+      "lemma": "لَيْلَة",
+      "root": "ل ي ل",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "nominative",
+        "number": "singular",
+        "gender": "feminine",
+        "construct": true
+      },
+      "lemma_qualities": {
+        "derivation": "time_noun",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [
+          "لَيَالٍ"
+        ],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "(The) Night",
+        "ur": "لیلۃ"
+      },
+      "lemma_meaning_en": "a night",
+      "lemma_meaning_ur": "ایک رات",
+      "root_meaning_en": "night; a night",
+      "root_meaning_ur": "رات، ایک رات",
+      "lemma_frequency": {
+        "count": 8,
+        "grade": 4
+      },
+      "root_frequency": {
+        "count": 92,
+        "grade": 7
+      },
+      "syntactic_role_en": "Subject of the nominal clause; the predicate is supplied by the associated expression.",
+      "qac": {
+        "location": "97:3:1:1",
+        "lemma": "layolap",
+        "root": "lyl"
+      }
+    },
+    {
+      "index": 8,
+      "verse": 3,
+      "word_in_verse": 2,
+      "word_here": "ٱلْقَدْرِ",
+      "stem_here": "قَدْرِ",
+      "lemma": "قَدْر",
+      "root": "ق د ر",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "lexical_noun",
+        "pattern": "فَعْل",
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "of Decree",
+        "ur": "قدر کی"
+      },
+      "lemma_meaning_en": "measure, decree, worth",
+      "lemma_meaning_ur": "اندازہ، تقدیر، قدر",
+      "root_meaning_en": "measure, capacity, decree, restriction",
+      "root_meaning_ur": "اندازہ، قدرت، تقدیر، تنگی",
+      "lemma_frequency": {
+        "count": 7,
+        "grade": 4
+      },
+      "root_frequency": {
+        "count": 132,
+        "grade": 7
+      },
+      "syntactic_role_en": "Genitive complement of لَيْلَةُ in the construct phrase.",
+      "qac": {
+        "location": "97:3:2:2",
+        "lemma": "qador",
+        "root": "qdr"
+      }
+    },
+    {
+      "index": 9,
+      "verse": 3,
+      "word_in_verse": 3,
+      "word_here": "خَيْرٌ",
+      "stem_here": "خَيْرٌ",
+      "lemma": "خَيْر",
+      "root": "خ ي ر",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "nominative",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "lexical_noun",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": false
+      },
+      "meaning_here": {
+        "en": "(is) better",
+        "ur": "بہتر ہے"
+      },
+      "lemma_meaning_en": "good, better, wealth",
+      "lemma_meaning_ur": "بھلائی، بہتر، مال",
+      "root_meaning_en": "goodness, preference, choice, wealth",
+      "root_meaning_ur": "خیر، ترجیح، انتخاب، مال",
+      "lemma_frequency": {
+        "count": 178,
+        "grade": 9
+      },
+      "root_frequency": {
+        "count": 196,
+        "grade": 8
+      },
+      "syntactic_role_en": "Predicate in the nominal or deficient-verb clause, describing ٱلْقَدْرِ.",
+      "qac": {
+        "location": "97:3:3:1",
+        "lemma": "xayor",
+        "root": "xyr"
+      }
+    },
+    {
+      "index": 10,
+      "verse": 3,
+      "word_in_verse": 5,
+      "word_here": "أَلْفِ",
+      "stem_here": "أَلْفِ",
+      "lemma": "أَلْف",
+      "root": "أ ل ف",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": true
+      },
+      "lemma_qualities": {
+        "derivation": "numeral",
+        "pattern": "فَعْل",
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [
+          "آلَاف"
+        ],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "a thousand",
+        "ur": "ہزار"
+      },
+      "lemma_meaning_en": "thousand",
+      "lemma_meaning_ur": "ہزار",
+      "root_meaning_en": "thousand",
+      "root_meaning_ur": "ہزار",
+      "lemma_frequency": {
+        "count": 14,
+        "grade": 5
+      },
+      "root_frequency": {
+        "count": 22,
+        "grade": 4
+      },
+      "syntactic_role_en": "Complement in the prepositional expression مِّنْ أَلْفِ.",
+      "qac": {
+        "location": "97:3:5:1",
+        "lemma": ">alof",
+        "root": "Alf"
+      }
+    },
+    {
+      "index": 11,
+      "verse": 3,
+      "word_in_verse": 6,
+      "word_here": "شَهْرٍ",
+      "stem_here": "شَهْرٍ",
+      "lemma": "شَهْر",
+      "root": "ش ه ر",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "time_noun",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [
+          "شُهُور",
+          "أَشْهُر"
+        ],
+        "is_diptote": false
+      },
+      "meaning_here": {
+        "en": "month(s)",
+        "ur": "مہینوں (سے)"
+      },
+      "lemma_meaning_en": "month",
+      "lemma_meaning_ur": "مہینہ",
+      "root_meaning_en": "month",
+      "root_meaning_ur": "مہینہ",
+      "lemma_frequency": {
+        "count": 21,
+        "grade": 6
+      },
+      "root_frequency": {
+        "count": 21,
+        "grade": 4
+      },
+      "syntactic_role_en": "Genitive complement of أَلْفِ in the construct phrase.",
+      "qac": {
+        "location": "97:3:6:1",
+        "lemma": "$ahor",
+        "root": "$hr"
+      }
+    },
+    {
+      "index": 12,
+      "verse": 4,
+      "word_in_verse": 1,
+      "word_here": "تَنَزَّلُ",
+      "stem_here": "تَنَزَّلُ",
+      "lemma": "تَنَزَّلَ",
+      "root": "ن ز ل",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "imperfect",
+        "voice": "active",
+        "person": 3,
+        "number": "singular",
+        "gender": "feminine",
+        "mood": "indicative"
+      },
+      "lemma_qualities": {
+        "form": "V",
+        "root_class": "sound",
+        "weak_type": null,
+        "form_i_vowels": null,
+        "imperfect": "يَتَنَزَّلُ",
+        "verbal_noun": "تَنَزُّل",
+        "transitivity": "intransitive"
+      },
+      "meaning_here": {
+        "en": "Descend",
+        "ur": "اترتے ہیں"
+      },
+      "lemma_meaning_en": "to descend",
+      "lemma_meaning_ur": "اترنا",
+      "root_meaning_en": "send down; descend",
+      "root_meaning_ur": "نازل کرنا، اتارنا، اترنا",
+      "lemma_frequency": {
+        "count": 7,
+        "grade": 4
+      },
+      "root_frequency": {
+        "count": 293,
+        "grade": 8
+      },
+      "syntactic_role_en": "Verb of the clause in تَنَزَّلُ. Its expressed subject is ٱلْمَلَـٰٓئِكَةُ.",
+      "qac": {
+        "location": "97:4:1:1",
+        "lemma": "tanaz~alato",
+        "root": "nzl"
+      }
+    },
+    {
+      "index": 13,
+      "verse": 4,
+      "word_in_verse": 2,
+      "word_here": "ٱلْمَلَـٰٓئِكَةُ",
+      "stem_here": "مَلَـٰٓئِكَةُ",
+      "lemma": "مَلَك",
+      "root": "م ل ك",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "nominative",
+        "number": "plural",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "lexical_noun",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "the Angels",
+        "ur": "فرشتے"
+      },
+      "lemma_meaning_en": "angel",
+      "lemma_meaning_ur": "فرشتہ",
+      "root_meaning_en": "possession, power, sovereignty; angel in the corpus family",
+      "root_meaning_ur": "ملکیت، اقتدار، فرشتہ (کورپس کی نسبت)",
+      "lemma_frequency": {
+        "count": 88,
+        "grade": 8
+      },
+      "root_frequency": {
+        "count": 206,
+        "grade": 8
+      },
+      "syntactic_role_en": "Expressed subject of تَنَزَّلُ.",
+      "qac": {
+        "location": "97:4:2:2",
+        "lemma": "malak",
+        "root": "mlk"
+      }
+    },
+    {
+      "index": 14,
+      "verse": 4,
+      "word_in_verse": 3,
+      "word_here": "وَٱلرُّوحُ",
+      "stem_here": "رُّوحُ",
+      "lemma": "رُوح",
+      "root": "ر و ح",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "nominative",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "lexical_noun",
+        "pattern": "فُعْل",
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [
+          "أَرْوَاح"
+        ],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "and the Spirit",
+        "ur": "اور جبرئیل"
+      },
+      "lemma_meaning_en": "spirit, soul",
+      "lemma_meaning_ur": "روح، جان",
+      "root_meaning_en": "spirit, soul",
+      "root_meaning_ur": "روح، جان",
+      "lemma_frequency": {
+        "count": 21,
+        "grade": 6
+      },
+      "root_frequency": {
+        "count": 57,
+        "grade": 6
+      },
+      "syntactic_role_en": "Expressed subject of تَنَزَّلُ.",
+      "qac": {
+        "location": "97:4:3:3",
+        "lemma": "ruwH",
+        "root": "rwH"
+      }
+    },
+    {
+      "index": 15,
+      "verse": 4,
+      "word_in_verse": 5,
+      "word_here": "بِإِذْنِ",
+      "stem_here": "إِذْنِ",
+      "lemma": "إِذْن",
+      "root": "أ ذ ن",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": true
+      },
+      "lemma_qualities": {
+        "derivation": "lexical_noun",
+        "pattern": "فِعْل",
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "by (the) permission",
+        "ur": "اذن کے ساتھ"
+      },
+      "lemma_meaning_en": "permission",
+      "lemma_meaning_ur": "اجازت، اذن",
+      "root_meaning_en": "permission",
+      "root_meaning_ur": "اجازت، اذن",
+      "lemma_frequency": {
+        "count": 39,
+        "grade": 7
+      },
+      "root_frequency": {
+        "count": 102,
+        "grade": 7
+      },
+      "syntactic_role_en": "Complement in the prepositional expression فِيهَا بِإِذْنِ.",
+      "qac": {
+        "location": "97:4:5:2",
+        "lemma": "<i*on",
+        "root": "A*n"
+      }
+    },
+    {
+      "index": 16,
+      "verse": 4,
+      "word_in_verse": 6,
+      "word_here": "رَبِّهِم",
+      "stem_here": "رَبِّ",
+      "lemma": "رَبّ",
+      "root": "ر ب ب",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": true
+      },
+      "lemma_qualities": {
+        "derivation": "lexical_noun",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "(of) their Lord",
+        "ur": "اپنے رب کے"
+      },
+      "lemma_meaning_en": "lord, master, sustainer",
+      "lemma_meaning_ur": "رب، مالک، پروردگار",
+      "root_meaning_en": "lordship, mastery, nurture",
+      "root_meaning_ur": "ربوبیت، مالک ہونا، پرورش",
+      "lemma_frequency": {
+        "count": 975,
+        "grade": 10
+      },
+      "root_frequency": {
+        "count": 980,
+        "grade": 10
+      },
+      "syntactic_role_en": "Genitive complement of بِإِذْنِ in the construct phrase.",
+      "qac": {
+        "location": "97:4:6:1",
+        "lemma": "rab~",
+        "root": "rbb"
+      }
+    },
+    {
+      "index": 17,
+      "verse": 4,
+      "word_in_verse": 8,
+      "word_here": "كُلِّ",
+      "stem_here": "كُلِّ",
+      "lemma": "كُلّ",
+      "root": "ك ل ل",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": true
+      },
+      "lemma_qualities": {
+        "derivation": "relational_noun",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "every",
+        "ur": "ہر"
+      },
+      "lemma_meaning_en": "all, every",
+      "lemma_meaning_ur": "تمام، ہر",
+      "root_meaning_en": "all, every",
+      "root_meaning_ur": "تمام، ہر",
+      "lemma_frequency": {
+        "count": 359,
+        "grade": 10
+      },
+      "root_frequency": {
+        "count": 377,
+        "grade": 9
+      },
+      "syntactic_role_en": "Complement in the prepositional expression مِّن كُلِّ.",
+      "qac": {
+        "location": "97:4:8:1",
+        "lemma": "kul~",
+        "root": "kll"
+      }
+    },
+    {
+      "index": 18,
+      "verse": 4,
+      "word_in_verse": 9,
+      "word_here": "أَمْرٍ",
+      "stem_here": "أَمْرٍ",
+      "lemma": "أَمْر",
+      "root": "أ م ر",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "lexical_noun",
+        "pattern": "فَعْل",
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [
+          "أُمُور",
+          "أَوَامِر"
+        ],
+        "is_diptote": false
+      },
+      "meaning_here": {
+        "en": "affair",
+        "ur": "حکم (سے)"
+      },
+      "lemma_meaning_en": "command, affair",
+      "lemma_meaning_ur": "حکم، معاملہ",
+      "root_meaning_en": "command; command, affair",
+      "root_meaning_ur": "حکم دینا، حکم، معاملہ",
+      "lemma_frequency": {
+        "count": 166,
+        "grade": 9
+      },
+      "root_frequency": {
+        "count": 248,
+        "grade": 8
+      },
+      "syntactic_role_en": "Genitive complement of كُلِّ in the construct phrase.",
+      "qac": {
+        "location": "97:4:9:1",
+        "lemma": ">amor",
+        "root": "Amr"
+      }
+    },
+    {
+      "index": 19,
+      "verse": 5,
+      "word_in_verse": 1,
+      "word_here": "سَلَـٰمٌ",
+      "stem_here": "سَلَـٰمٌ",
+      "lemma": "سَلَام",
+      "root": "س ل م",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "nominative",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "lexical_noun",
+        "pattern": "فَعَال",
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": false
+      },
+      "meaning_here": {
+        "en": "Peace",
+        "ur": "سرسر سلامتی ہے"
+      },
+      "lemma_meaning_en": "peace, safety",
+      "lemma_meaning_ur": "سلامتی، امن",
+      "root_meaning_en": "peace, safety",
+      "root_meaning_ur": "سلامتی، امن",
+      "lemma_frequency": {
+        "count": 42,
+        "grade": 7
+      },
+      "root_frequency": {
+        "count": 140,
+        "grade": 7
+      },
+      "syntactic_role_en": "Fronted predicate of the pronoun هِيَ, referring to the Night of Decree.",
+      "qac": {
+        "location": "97:5:1:1",
+        "lemma": "sala`m",
+        "root": "slm"
+      }
+    },
+    {
+      "index": 20,
+      "verse": 5,
+      "word_in_verse": 4,
+      "word_here": "مَطْلَعِ",
+      "stem_here": "مَطْلَعِ",
+      "lemma": "مَطْلَع",
+      "root": "ط ل ع",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": true
+      },
+      "lemma_qualities": {
+        "derivation": "place_noun",
+        "pattern": "مَفْعَل",
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "(the) emergence",
+        "ur": "طلوع ہوجائے"
+      },
+      "lemma_meaning_en": "rising, place or time of rising",
+      "lemma_meaning_ur": "طلوع، طلوع کا وقت یا مقام",
+      "root_meaning_en": "rising, place or time of rising",
+      "root_meaning_ur": "طلوع، طلوع کا وقت یا مقام",
+      "lemma_frequency": {
+        "count": 1,
+        "grade": 1
+      },
+      "root_frequency": {
+        "count": 19,
+        "grade": 4
+      },
+      "syntactic_role_en": "Complement in the prepositional expression حَتَّىٰ مَطْلَعِ.",
+      "qac": {
+        "location": "97:5:4:1",
+        "lemma": "maTolaE",
+        "root": "TlE"
+      }
+    },
+    {
+      "index": 21,
+      "verse": 5,
+      "word_in_verse": 5,
+      "word_here": "ٱلْفَجْرِ",
+      "stem_here": "فَجْرِ",
+      "lemma": "فَجْر",
+      "root": "ف ج ر",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "time_noun",
+        "pattern": "فَعْل",
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "(of) the dawn",
+        "ur": "فجر"
+      },
+      "lemma_meaning_en": "dawn",
+      "lemma_meaning_ur": "فجر، صبح",
+      "root_meaning_en": "cleaving, bursting forth, dawn, transgression",
+      "root_meaning_ur": "چیرنا، پھوٹنا، فجر، نافرمانی",
+      "lemma_frequency": {
+        "count": 6,
+        "grade": 4
+      },
+      "root_frequency": {
+        "count": 24,
+        "grade": 5
+      },
+      "syntactic_role_en": "Genitive complement of مَطْلَعِ in the construct phrase.",
+      "qac": {
+        "location": "97:5:5:2",
+        "lemma": "fajor",
+        "root": "fjr"
+      }
+    }
+  ],
+  "metadata": {
+    "status": "needs_review",
+    "verse_count": 5,
+    "original_word_count": 30,
+    "content_word_count": 21,
+    "unique_lemmas": 17,
+    "unique_roots": 16,
+    "conventions": {
+      "indexing": "Consecutive qualifying stems, one-based; original word positions include excluded particles and pronouns.",
+      "stem_boundaries": "Exact Tanzil substrings aligned against all QAC segments.",
+      "headwords": "Vocalized editorial citation forms; QAC keys remain unmodified.",
+      "meanings": "Contextual English and Urdu WBW glosses with selected repairs; general lemma and family senses are editorial.",
+      "transitivity": "Lexical active-construction classification, provisional where not fully verified against Lane and parallel usages.",
+      "missing_values": "Null marks inapplicability or unresolved values; [] means no verified broken plural was included. All files are needs_review for incomplete lexical and syntax verification."
+    },
+    "frequency_method": {
+      "scope": "All 114 surahs of QAC v0.4; exact LEM and ROOT keys, eligible STEM segments only.",
+      "eligible_tags": [
+        "N",
+        "ADJ",
+        "PN",
+        "V",
+        "T",
+        "LOC"
+      ],
+      "eligible_stems": 52199,
+      "lemma_types": 4767,
+      "root_types": 1642,
+      "repeated_lemma_types": 2779,
+      "repeated_root_types": 1247,
+      "grading": "Singletons grade 1; repeated types ranked by descending count, best rank among ties, cumulative 1/2/5/10/20/30/40/60 percent cutoffs.",
+      "minimum_count_by_grade": [
+        {
+          "grade": 1,
+          "lemma": 1,
+          "root": 1
+        },
+        {
+          "grade": 2,
+          "lemma": 2,
+          "root": 2
+        },
+        {
+          "grade": 3,
+          "lemma": 3,
+          "root": 5
+        },
+        {
+          "grade": 4,
+          "lemma": 6,
+          "root": 13
+        },
+        {
+          "grade": 5,
+          "lemma": 9,
+          "root": 23
+        },
+        {
+          "grade": 6,
+          "lemma": 15,
+          "root": 38
+        },
+        {
+          "grade": 7,
+          "lemma": 35,
+          "root": 89
+        },
+        {
+          "grade": 8,
+          "lemma": 65,
+          "root": 168
+        },
+        {
+          "grade": 9,
+          "lemma": 136,
+          "root": 315
+        },
+        {
+          "grade": 10,
+          "lemma": 242,
+          "root": 461
+        }
+      ]
+    },
+    "reading_notes": [
+      "Linguistic review incomplete: lexical headwords, paradigms, transitivity, semantic-family glosses and English syntax annotations are provisional editorial analyses. Lane root-heading matching and Darwīsh section consultation do not constitute full headword-by-headword or occurrence-by-occurrence verification. Unknown fields are null; unverified plurals omitted. Some WBW glosses retain source phrasing and require naturalness review.",
+      "97:1:5:2: contextual gloss revised against the verse translations and grammar.",
+      "97:2:5:2: contextual gloss revised against the verse translations and grammar.",
+      "97:3:2:2: contextual gloss revised against the verse translations and grammar.",
+      "Lemma $ahor (شَهْر): pattern not independently settled.",
+      "Lemma <i*on (إِذْن): is_diptote not independently settled.",
+      "Lemma >alof (أَلْف): is_diptote not independently settled.",
+      "Lemma fajor (فَجْر): is_diptote not independently settled.",
+      "Lemma kul~ (كُلّ): pattern, is_diptote not independently settled.",
+      "Lemma layolap (لَيْلَة): pattern, is_diptote not independently settled.",
+      "Lemma maTolaE (مَطْلَع): is_diptote not independently settled.",
+      "Lemma malak (مَلَك): pattern, is_diptote not independently settled.",
+      "Lemma qador (قَدْر): is_diptote not independently settled.",
+      "Lemma rab~ (رَبّ): pattern, is_diptote not independently settled.",
+      "Lemma ruwH (رُوح): is_diptote not independently settled.",
+      "Lemma xayor (خَيْر): pattern not independently settled.",
+      "97:4–5: Darwīsh, vol. 10, p. 538 (P5696.xhtml), provides alternatives for the governing phrase of حَتَّىٰ مَطْلَعِ الْفَجْرِ."
+    ],
+    "sources": [
+      {
+        "file": "quran-uthmani.txt",
+        "source": "Tanzil Quran Text, Uthmani 1.1. # PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================",
+        "use": "Exact word and stem display text; numbered verse alignment.",
+        "url": "https://tanzil.net/"
+      },
+      {
+        "file": "quranic-corpus-morphology-0.4.txt",
+        "source": "Quranic Arabic Corpus morphology 0.4, Kais Dukes. # PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Quranic Arabic Corpus (morphology, version 0.4)\n#  Copyright (C) 2011 Kais Dukes\n#  License: GNU General Public License\n#\n#  The Quranic Arabic Corpus includes syntactic and morphological\n#  annotation of the Quran, and builds on the verified Arabic text\n#  distributed by the Tanzil project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies\n#    of this file, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This annotation can be used in any website or application,\n#    provided its source (the Quranic Arabic Corpus) is clearly\n#    indicated, and a link is made to http://corpus.quran.com to enable\n#    users to keep track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies\n#    of the text, and shall be reproduced appropriately in all works\n#    derived from or containing substantial portion of this file.\n#\n#  Please check updates at: http://corpus.quran.com/download\n\n# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, version 1.0.2)\n#  Copyright (C) 2008-2009 Tanzil.info\n#  License: Creative Commons BY-ND 3.0 Unported\n#\n#  This copy of quran text is carefully produced, highly\n#  verified and continuously monitored by a group of specialists\n#  at Tanzil project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies\n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This quran text can be used in any website or application,\n#    provided its source (Tanzil.info) is clearly indicated, and\n#    a link is made to http://tanzil.info to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies\n#    of the text, and shall be reproduced appropriately in all files\n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.info/updates/\n#\n#====================================================================",
+        "use": "Locations, features, raw keys, eligible stems and all-Quran frequencies.",
+        "url": "http://corpus.quran.com/"
+      },
+      {
+        "file": "wbw.en.json",
+        "source": "Supplied English Quran word-by-word translation data.",
+        "use": "English contextual glosses by verse key and original position.",
+        "url": null
+      },
+      {
+        "file": "wbw.ur.json",
+        "source": "Supplied Urdu Quran word-by-word translation data.",
+        "use": "Urdu contextual glosses by verse key and original position.",
+        "url": null
+      },
+      {
+        "file": "en.sahih.txt",
+        "source": "Saheeh International English Quran translation.",
+        "use": "Verse-level context and selected repairs.",
+        "url": null
+      },
+      {
+        "file": "ur.jalandhry.txt",
+        "source": "Fateh Muhammad Jalandhry Urdu Quran translation.",
+        "use": "Verse-level context and selected repairs.",
+        "url": null
+      },
+      {
+        "file": "Lane's Lexicon.txt",
+        "source": "Edward William Lane, An Arabic-English Lexicon, text conversion by Naveed Ul Islam; CC BY-SA 3.0 US.",
+        "use": "Root heading and headword/plural evidence lookup; full lexical verification remains incomplete.",
+        "url": "http://www.perseus.tufts.edu/hopper/collection?collection=Perseus:corpus:perseus,work,Lane,%20An%20Arabic-English%20Lexicon"
+      },
+      {
+        "file": "I'rab al-Qur'an wa Bayanuhu.epub",
+        "source": "Muḥyī al-Dīn Darwīsh, إعراب القرآن وبيانه, vol. 10; XHTML xhtml/P5695.xhtml–xhtml/P5697.xhtml; printed pages 537–539.",
+        "use": "Surah heading, syntax passages and selected alternative analyses; provisional English role summaries.",
+        "url": null
+      }
+    ]
+  }
+}

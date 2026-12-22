@@ -1,0 +1,2591 @@
+{
+  "surah": 92,
+  "surah_name": "الليل",
+  "words": [
+    {
+      "index": 1,
+      "verse": 1,
+      "word_in_verse": 1,
+      "word_here": "وَٱلَّيْلِ",
+      "stem_here": "يْلِ",
+      "lemma": "لَيْل",
+      "root": "ل ي ل",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "time_noun",
+        "pattern": "فَعْل",
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [
+          "لَيَالٍ"
+        ],
+        "is_diptote": false
+      },
+      "meaning_here": {
+        "en": "By the night",
+        "ur": "قسم ہے رات کی"
+      },
+      "lemma_meaning_en": "night",
+      "lemma_meaning_ur": "رات",
+      "root_meaning_en": "night; a night",
+      "root_meaning_ur": "رات، ایک رات",
+      "lemma_frequency": {
+        "count": 84,
+        "grade": 8
+      },
+      "root_frequency": {
+        "count": 92,
+        "grade": 7
+      },
+      "syntactic_role_en": "Object of the oath, governed by the oath construction or coordinated with its preceding object.",
+      "qac": {
+        "location": "92:1:1:3",
+        "lemma": "layol",
+        "root": "lyl"
+      }
+    },
+    {
+      "index": 2,
+      "verse": 1,
+      "word_in_verse": 2,
+      "word_here": "إِذَا",
+      "stem_here": "إِذَا",
+      "lemma": "إِذَا",
+      "root": null,
+      "pos": "time_adverb",
+      "morphology_here": {
+        "case": null,
+        "number": null,
+        "gender": null,
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "adverb",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "when",
+        "ur": "جب"
+      },
+      "lemma_meaning_en": "when",
+      "lemma_meaning_ur": "جب",
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 405,
+        "grade": 10
+      },
+      "root_frequency": {
+        "count": null,
+        "grade": null
+      },
+      "syntactic_role_en": "Temporal adjunct specifying when the action or clause involving يَغْشَىٰ occurs.",
+      "qac": {
+        "location": "92:1:2:1",
+        "lemma": "<i*aA",
+        "root": null
+      }
+    },
+    {
+      "index": 3,
+      "verse": 1,
+      "word_in_verse": 3,
+      "word_here": "يَغْشَىٰ",
+      "stem_here": "يَغْشَىٰ",
+      "lemma": "غَشِيَ",
+      "root": "غ ش و",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "imperfect",
+        "voice": "active",
+        "person": 3,
+        "number": "singular",
+        "gender": "masculine",
+        "mood": "indicative"
+      },
+      "lemma_qualities": {
+        "form": "I",
+        "root_class": "weak",
+        "weak_type": "final_w",
+        "form_i_vowels": "i~a",
+        "imperfect": "يَغْشَى",
+        "verbal_noun": "غِشْيَان",
+        "transitivity": "transitive"
+      },
+      "meaning_here": {
+        "en": "it covers",
+        "ur": "وہ چھا جائے"
+      },
+      "lemma_meaning_en": "to cover, envelop",
+      "lemma_meaning_ur": "ڈھانپنا، چھا جانا",
+      "root_meaning_en": "cover, envelop",
+      "root_meaning_ur": "ڈھانپنا، چھا جانا",
+      "lemma_frequency": {
+        "count": 13,
+        "grade": 5
+      },
+      "root_frequency": {
+        "count": 29,
+        "grade": 5
+      },
+      "syntactic_role_en": "Verb of the clause in يَغْشَىٰ. The subject is implicit or expressed by inflection (he/it).",
+      "qac": {
+        "location": "92:1:3:1",
+        "lemma": "ga$iya",
+        "root": "g$w"
+      }
+    },
+    {
+      "index": 4,
+      "verse": 2,
+      "word_in_verse": 1,
+      "word_here": "وَٱلنَّهَارِ",
+      "stem_here": "نَّهَارِ",
+      "lemma": "نَهَار",
+      "root": "ن ه ر",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "time_noun",
+        "pattern": "فَعَال",
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "And the day",
+        "ur": "قسم ہے دن کی"
+      },
+      "lemma_meaning_en": "daytime",
+      "lemma_meaning_ur": "دن، دن کی روشنی",
+      "root_meaning_en": "river, flowing, day, rebuke",
+      "root_meaning_ur": "نہر، بہاؤ، دن، جھڑکنا",
+      "lemma_frequency": {
+        "count": 57,
+        "grade": 7
+      },
+      "root_frequency": {
+        "count": 113,
+        "grade": 7
+      },
+      "syntactic_role_en": "Object of the oath, governed by the oath construction or coordinated with its preceding object.",
+      "qac": {
+        "location": "92:2:1:3",
+        "lemma": "nahaAr",
+        "root": "nhr"
+      }
+    },
+    {
+      "index": 5,
+      "verse": 2,
+      "word_in_verse": 2,
+      "word_here": "إِذَا",
+      "stem_here": "إِذَا",
+      "lemma": "إِذَا",
+      "root": null,
+      "pos": "time_adverb",
+      "morphology_here": {
+        "case": null,
+        "number": null,
+        "gender": null,
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "adverb",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "when",
+        "ur": "جب"
+      },
+      "lemma_meaning_en": "when",
+      "lemma_meaning_ur": "جب",
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 405,
+        "grade": 10
+      },
+      "root_frequency": {
+        "count": null,
+        "grade": null
+      },
+      "syntactic_role_en": "Temporal adjunct specifying when the action or clause involving تَجَلَّىٰ occurs.",
+      "qac": {
+        "location": "92:2:2:1",
+        "lemma": "<i*aA",
+        "root": null
+      }
+    },
+    {
+      "index": 6,
+      "verse": 2,
+      "word_in_verse": 3,
+      "word_here": "تَجَلَّىٰ",
+      "stem_here": "تَجَلَّىٰ",
+      "lemma": "تَجَلَّى",
+      "root": "ج ل و",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "perfect",
+        "voice": "active",
+        "person": 3,
+        "number": "singular",
+        "gender": "masculine",
+        "mood": null
+      },
+      "lemma_qualities": {
+        "form": "I",
+        "root_class": "weak",
+        "weak_type": "final_w",
+        "form_i_vowels": null,
+        "imperfect": "يَتَجَلَّى",
+        "verbal_noun": "تَجَلٍّ",
+        "transitivity": "intransitive"
+      },
+      "meaning_here": {
+        "en": "it shines in brightness",
+        "ur": "وہ روشن ہو"
+      },
+      "lemma_meaning_en": "to appear, shine forth",
+      "lemma_meaning_ur": "ظاہر ہونا، چمکنا",
+      "root_meaning_en": "clarity, unveiling, manifestation",
+      "root_meaning_ur": "وضوح، پردہ ہٹانا، ظاہر ہونا",
+      "lemma_frequency": {
+        "count": 2,
+        "grade": 2
+      },
+      "root_frequency": {
+        "count": 5,
+        "grade": 3
+      },
+      "syntactic_role_en": "Verb of the clause in تَجَلَّىٰ. The subject is implicit or expressed by inflection (he/it).",
+      "qac": {
+        "location": "92:2:3:1",
+        "lemma": "tajal~aY`",
+        "root": "jlw"
+      }
+    },
+    {
+      "index": 7,
+      "verse": 3,
+      "word_in_verse": 2,
+      "word_here": "خَلَقَ",
+      "stem_here": "خَلَقَ",
+      "lemma": "خَلَقَ",
+      "root": "خ ل ق",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "perfect",
+        "voice": "active",
+        "person": 3,
+        "number": "singular",
+        "gender": "masculine",
+        "mood": null
+      },
+      "lemma_qualities": {
+        "form": "I",
+        "root_class": "sound",
+        "weak_type": null,
+        "form_i_vowels": "a~u",
+        "imperfect": "يَخْلُقُ",
+        "verbal_noun": "خَلْق",
+        "transitivity": "transitive"
+      },
+      "meaning_here": {
+        "en": "created",
+        "ur": "پیدا کیا"
+      },
+      "lemma_meaning_en": "to create",
+      "lemma_meaning_ur": "پیدا کرنا",
+      "root_meaning_en": "create",
+      "root_meaning_ur": "پیدا کرنا",
+      "lemma_frequency": {
+        "count": 184,
+        "grade": 9
+      },
+      "root_frequency": {
+        "count": 261,
+        "grade": 8
+      },
+      "syntactic_role_en": "Verb of the clause in خَلَقَ. The subject is implicit or expressed by inflection (he/it). The following object is ٱلذَّكَرَ.",
+      "qac": {
+        "location": "92:3:2:1",
+        "lemma": "xalaqa",
+        "root": "xlq"
+      }
+    },
+    {
+      "index": 8,
+      "verse": 3,
+      "word_in_verse": 3,
+      "word_here": "ٱلذَّكَرَ",
+      "stem_here": "ذَّكَرَ",
+      "lemma": "ذَكَر",
+      "root": "ذ ك ر",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "accusative",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "lexical_noun",
+        "pattern": "فَعَل",
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [
+          "ذُكُور"
+        ],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "the male",
+        "ur": "نر کو"
+      },
+      "lemma_meaning_en": "male",
+      "lemma_meaning_ur": "نر، مذکر",
+      "root_meaning_en": "remember, take heed; reminder, remembrance; male; remembrance, mention",
+      "root_meaning_ur": "یاد کرنا، نصیحت پکڑنا، یاد، نصیحت، نر، مذکر، ذکر، یاد",
+      "lemma_frequency": {
+        "count": 18,
+        "grade": 6
+      },
+      "root_frequency": {
+        "count": 292,
+        "grade": 8
+      },
+      "syntactic_role_en": "Accusative object or complement of خَلَقَ.",
+      "qac": {
+        "location": "92:3:3:2",
+        "lemma": "*akar",
+        "root": "*kr"
+      }
+    },
+    {
+      "index": 9,
+      "verse": 3,
+      "word_in_verse": 4,
+      "word_here": "وَٱلْأُنثَىٰٓ",
+      "stem_here": "أُنثَىٰٓ",
+      "lemma": "أُنْثَى",
+      "root": "أ ن ث",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "accusative",
+        "number": "singular",
+        "gender": "feminine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "lexical_noun",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [
+          "إِنَاث"
+        ],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "and the female",
+        "ur": "اور مادہ کو"
+      },
+      "lemma_meaning_en": "female",
+      "lemma_meaning_ur": "مادہ، مؤنث",
+      "root_meaning_en": "female",
+      "root_meaning_ur": "مادہ، مؤنث",
+      "lemma_frequency": {
+        "count": 24,
+        "grade": 6
+      },
+      "root_frequency": {
+        "count": 30,
+        "grade": 5
+      },
+      "syntactic_role_en": "Accusative object or complement of خَلَقَ.",
+      "qac": {
+        "location": "92:3:4:3",
+        "lemma": ">unvaY`",
+        "root": "Anv"
+      }
+    },
+    {
+      "index": 10,
+      "verse": 4,
+      "word_in_verse": 2,
+      "word_here": "سَعْيَكُمْ",
+      "stem_here": "سَعْيَ",
+      "lemma": "سَعْي",
+      "root": "س ع ي",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "accusative",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": true
+      },
+      "lemma_qualities": {
+        "derivation": "verbal_noun",
+        "pattern": "فَعْل",
+        "base_verb": "سَعَى",
+        "base_verb_form": "I",
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "your efforts",
+        "ur": "تمہاری کوشش"
+      },
+      "lemma_meaning_en": "striving, effort",
+      "lemma_meaning_ur": "کوشش، سعی",
+      "root_meaning_en": "striving, effort",
+      "root_meaning_ur": "کوشش، سعی",
+      "lemma_frequency": {
+        "count": 10,
+        "grade": 5
+      },
+      "root_frequency": {
+        "count": 30,
+        "grade": 5
+      },
+      "syntactic_role_en": "Subject governed by the emphatic particle إِنَّ.",
+      "qac": {
+        "location": "92:4:2:1",
+        "lemma": "saEoy",
+        "root": "sEy"
+      }
+    },
+    {
+      "index": 11,
+      "verse": 4,
+      "word_in_verse": 3,
+      "word_here": "لَشَتَّىٰ",
+      "stem_here": "شَتَّىٰ",
+      "lemma": "شَتَّى",
+      "root": "ش ت ت",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "nominative",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "lexical_noun",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "(are) surely diverse",
+        "ur": "البتہ مختلف طرح کی ہے"
+      },
+      "lemma_meaning_en": "diverse, scattered",
+      "lemma_meaning_ur": "مختلف، جدا جدا",
+      "root_meaning_en": "separation, scattering, diversity",
+      "root_meaning_ur": "جدائی، انتشار، اختلاف",
+      "lemma_frequency": {
+        "count": 3,
+        "grade": 3
+      },
+      "root_frequency": {
+        "count": 5,
+        "grade": 3
+      },
+      "syntactic_role_en": "Predicate in the nominal or deficient-verb clause, describing سَعْيَكُمْ.",
+      "qac": {
+        "location": "92:4:3:2",
+        "lemma": "$at~aY`",
+        "root": "$tt"
+      }
+    },
+    {
+      "index": 12,
+      "verse": 5,
+      "word_in_verse": 3,
+      "word_here": "أَعْطَىٰ",
+      "stem_here": "أَعْطَىٰ",
+      "lemma": "أَعْطَى",
+      "root": "ع ط و",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "perfect",
+        "voice": "active",
+        "person": 3,
+        "number": "singular",
+        "gender": "masculine",
+        "mood": null
+      },
+      "lemma_qualities": {
+        "form": "IV",
+        "root_class": "weak",
+        "weak_type": "final_w",
+        "form_i_vowels": null,
+        "imperfect": "يُعْطِي",
+        "verbal_noun": "إِعْطَاء",
+        "transitivity": "ditransitive"
+      },
+      "meaning_here": {
+        "en": "gives",
+        "ur": "دیا"
+      },
+      "lemma_meaning_en": "to give",
+      "lemma_meaning_ur": "دینا",
+      "root_meaning_en": "give",
+      "root_meaning_ur": "دینا",
+      "lemma_frequency": {
+        "count": 8,
+        "grade": 4
+      },
+      "root_frequency": {
+        "count": 14,
+        "grade": 4
+      },
+      "syntactic_role_en": "Verb of the clause in أَعْطَىٰ. The subject is implicit or expressed by inflection (he/it).",
+      "qac": {
+        "location": "92:5:3:1",
+        "lemma": ">aEoTaY`",
+        "root": "ETw"
+      }
+    },
+    {
+      "index": 13,
+      "verse": 5,
+      "word_in_verse": 4,
+      "word_here": "وَٱتَّقَىٰ",
+      "stem_here": "ٱتَّقَىٰ",
+      "lemma": "اِتَّقَى",
+      "root": "و ق ي",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "perfect",
+        "voice": "active",
+        "person": 3,
+        "number": "singular",
+        "gender": "masculine",
+        "mood": null
+      },
+      "lemma_qualities": {
+        "form": "VIII",
+        "root_class": "weak",
+        "weak_type": "double_separated",
+        "form_i_vowels": null,
+        "imperfect": "يَتَّقِي",
+        "verbal_noun": "اِتِّقَاء",
+        "transitivity": "transitive"
+      },
+      "meaning_here": {
+        "en": "and fears",
+        "ur": "اور تقویٰ کیا"
+      },
+      "lemma_meaning_en": "to guard against, fear",
+      "lemma_meaning_ur": "بچنا، تقویٰ اختیار کرنا",
+      "root_meaning_en": "protection, guarding, piety",
+      "root_meaning_ur": "حفاظت، بچاؤ، تقویٰ",
+      "lemma_frequency": {
+        "count": 166,
+        "grade": 9
+      },
+      "root_frequency": {
+        "count": 258,
+        "grade": 8
+      },
+      "syntactic_role_en": "Verb of the clause in وَٱتَّقَىٰ. The subject is implicit or expressed by inflection (he/it).",
+      "qac": {
+        "location": "92:5:4:2",
+        "lemma": "{t~aqaY`",
+        "root": "wqy"
+      }
+    },
+    {
+      "index": 14,
+      "verse": 6,
+      "word_in_verse": 1,
+      "word_here": "وَصَدَّقَ",
+      "stem_here": "صَدَّقَ",
+      "lemma": "صَدَّقَ",
+      "root": "ص د ق",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "perfect",
+        "voice": "active",
+        "person": 3,
+        "number": "singular",
+        "gender": "masculine",
+        "mood": null
+      },
+      "lemma_qualities": {
+        "form": "II",
+        "root_class": "sound",
+        "weak_type": null,
+        "form_i_vowels": null,
+        "imperfect": "يُصَدِّقُ",
+        "verbal_noun": "تَصْدِيق",
+        "transitivity": "ambitransitive"
+      },
+      "meaning_here": {
+        "en": "And believes",
+        "ur": "اور تصدیق کی"
+      },
+      "lemma_meaning_en": "to affirm, believe",
+      "lemma_meaning_ur": "تصدیق کرنا، سچ ماننا",
+      "root_meaning_en": "affirm, believe",
+      "root_meaning_ur": "تصدیق کرنا، سچ ماننا",
+      "lemma_frequency": {
+        "count": 10,
+        "grade": 5
+      },
+      "root_frequency": {
+        "count": 155,
+        "grade": 7
+      },
+      "syntactic_role_en": "Verb of the clause in وَصَدَّقَ. The subject is implicit or expressed by inflection (he/it).",
+      "qac": {
+        "location": "92:6:1:2",
+        "lemma": "Sad~aqa",
+        "root": "Sdq"
+      }
+    },
+    {
+      "index": 15,
+      "verse": 6,
+      "word_in_verse": 2,
+      "word_here": "بِٱلْحُسْنَىٰ",
+      "stem_here": "حُسْنَىٰ",
+      "lemma": "حُسْنَى",
+      "root": "ح س ن",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "feminine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "elative",
+        "pattern": "فُعْلَى",
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": true
+      },
+      "meaning_here": {
+        "en": "in the best",
+        "ur": "بھلائی کی"
+      },
+      "lemma_meaning_en": "the best, finest",
+      "lemma_meaning_ur": "بہترین، بھلائی",
+      "root_meaning_en": "beauty, goodness, excellence",
+      "root_meaning_ur": "خوبصورتی، بھلائی، خوبی",
+      "lemma_frequency": {
+        "count": 17,
+        "grade": 6
+      },
+      "root_frequency": {
+        "count": 194,
+        "grade": 8
+      },
+      "syntactic_role_en": "Complement in the prepositional expression وَصَدَّقَ بِٱلْحُسْنَىٰ.",
+      "qac": {
+        "location": "92:6:2:3",
+        "lemma": "HusonaY`",
+        "root": "Hsn"
+      }
+    },
+    {
+      "index": 16,
+      "verse": 7,
+      "word_in_verse": 1,
+      "word_here": "فَسَنُيَسِّرُهُۥ",
+      "stem_here": "نُيَسِّرُ",
+      "lemma": "يَسَّرَ",
+      "root": "ي س ر",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "imperfect",
+        "voice": "active",
+        "person": 1,
+        "number": "plural",
+        "gender": null,
+        "mood": "indicative"
+      },
+      "lemma_qualities": {
+        "form": "II",
+        "root_class": "weak",
+        "weak_type": "initial_y",
+        "form_i_vowels": null,
+        "imperfect": "يُيَسِّرُ",
+        "verbal_noun": "تَيْسِير",
+        "transitivity": "transitive"
+      },
+      "meaning_here": {
+        "en": "Then We will ease him",
+        "ur": "پس عنقریب ہم آسانی دیں گے اس کو"
+      },
+      "lemma_meaning_en": "to facilitate",
+      "lemma_meaning_ur": "آسان کرنا",
+      "root_meaning_en": "facilitate; ease, easier way; ease, facility",
+      "root_meaning_ur": "آسان کرنا، آسانی، آسان راستہ، آسانی، سہولت",
+      "lemma_frequency": {
+        "count": 11,
+        "grade": 5
+      },
+      "root_frequency": {
+        "count": 44,
+        "grade": 6
+      },
+      "syntactic_role_en": "Verb of the clause in فَسَنُيَسِّرُهُۥ. The subject is implicit or expressed by inflection (we).",
+      "qac": {
+        "location": "92:7:1:3",
+        "lemma": "yas~ara",
+        "root": "ysr"
+      }
+    },
+    {
+      "index": 17,
+      "verse": 7,
+      "word_in_verse": 2,
+      "word_here": "لِلْيُسْرَىٰ",
+      "stem_here": "يُسْرَىٰ",
+      "lemma": "يُسْرَى",
+      "root": "ي س ر",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "feminine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "elative",
+        "pattern": "فُعْلَى",
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": true
+      },
+      "meaning_here": {
+        "en": "towards [the] ease",
+        "ur": "نیکی کے لئے/ آسانی کے لئے"
+      },
+      "lemma_meaning_en": "ease, easier way",
+      "lemma_meaning_ur": "آسانی، آسان راستہ",
+      "root_meaning_en": "facilitate; ease, easier way; ease, facility",
+      "root_meaning_ur": "آسان کرنا، آسانی، آسان راستہ، آسانی، سہولت",
+      "lemma_frequency": {
+        "count": 2,
+        "grade": 2
+      },
+      "root_frequency": {
+        "count": 44,
+        "grade": 6
+      },
+      "syntactic_role_en": "Complement in the prepositional expression فَسَنُيَسِّرُهُۥ لِلْيُسْرَىٰ.",
+      "qac": {
+        "location": "92:7:2:3",
+        "lemma": "yusoraY`",
+        "root": "ysr"
+      }
+    },
+    {
+      "index": 18,
+      "verse": 8,
+      "word_in_verse": 3,
+      "word_here": "بَخِلَ",
+      "stem_here": "بَخِلَ",
+      "lemma": "بَخِلَ",
+      "root": "ب خ ل",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "perfect",
+        "voice": "active",
+        "person": 3,
+        "number": "singular",
+        "gender": "masculine",
+        "mood": null
+      },
+      "lemma_qualities": {
+        "form": "I",
+        "root_class": "sound",
+        "weak_type": null,
+        "form_i_vowels": "i~a",
+        "imperfect": "يَبْخَلُ",
+        "verbal_noun": "بُخْل",
+        "transitivity": "intransitive"
+      },
+      "meaning_here": {
+        "en": "withholds",
+        "ur": "بخل کیا"
+      },
+      "lemma_meaning_en": "to be stingy, withhold",
+      "lemma_meaning_ur": "بخل کرنا، روک رکھنا",
+      "root_meaning_en": "be stingy, withhold",
+      "root_meaning_ur": "بخل کرنا، روک رکھنا",
+      "lemma_frequency": {
+        "count": 10,
+        "grade": 5
+      },
+      "root_frequency": {
+        "count": 12,
+        "grade": 3
+      },
+      "syntactic_role_en": "Verb of the clause in بَخِلَ. The subject is implicit or expressed by inflection (he/it).",
+      "qac": {
+        "location": "92:8:3:1",
+        "lemma": "baxila",
+        "root": "bxl"
+      }
+    },
+    {
+      "index": 19,
+      "verse": 8,
+      "word_in_verse": 4,
+      "word_here": "وَٱسْتَغْنَىٰ",
+      "stem_here": "ٱسْتَغْنَىٰ",
+      "lemma": "اِسْتَغْنَى",
+      "root": "غ ن ي",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "perfect",
+        "voice": "active",
+        "person": 3,
+        "number": "singular",
+        "gender": "masculine",
+        "mood": null
+      },
+      "lemma_qualities": {
+        "form": "X",
+        "root_class": "weak",
+        "weak_type": "final_y",
+        "form_i_vowels": null,
+        "imperfect": "يَسْتَغْنِي",
+        "verbal_noun": "اِسْتِغْنَاء",
+        "transitivity": "intransitive"
+      },
+      "meaning_here": {
+        "en": "and considers himself free from need",
+        "ur": "اور بےپروائی برتی"
+      },
+      "lemma_meaning_en": "to be free of need",
+      "lemma_meaning_ur": "بے نیاز ہونا",
+      "root_meaning_en": "wealth, sufficiency, freedom from need",
+      "root_meaning_ur": "دولت، کفایت، بے نیازی",
+      "lemma_frequency": {
+        "count": 4,
+        "grade": 3
+      },
+      "root_frequency": {
+        "count": 73,
+        "grade": 6
+      },
+      "syntactic_role_en": "Verb of the clause in وَٱسْتَغْنَىٰ. The subject is implicit or expressed by inflection (he/it).",
+      "qac": {
+        "location": "92:8:4:2",
+        "lemma": "{sotagonaY`",
+        "root": "gny"
+      }
+    },
+    {
+      "index": 20,
+      "verse": 9,
+      "word_in_verse": 1,
+      "word_here": "وَكَذَّبَ",
+      "stem_here": "كَذَّبَ",
+      "lemma": "كَذَّبَ",
+      "root": "ك ذ ب",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "perfect",
+        "voice": "active",
+        "person": 3,
+        "number": "singular",
+        "gender": "masculine",
+        "mood": null
+      },
+      "lemma_qualities": {
+        "form": "II",
+        "root_class": "sound",
+        "weak_type": null,
+        "form_i_vowels": null,
+        "imperfect": "يُكَذِّبُ",
+        "verbal_noun": "تَكْذِيب",
+        "transitivity": "ambitransitive"
+      },
+      "meaning_here": {
+        "en": "And denies",
+        "ur": "اور جھٹلایا"
+      },
+      "lemma_meaning_en": "to deny, declare false",
+      "lemma_meaning_ur": "جھٹلانا، تکذیب کرنا",
+      "root_meaning_en": "falsehood, lying, denial",
+      "root_meaning_ur": "جھوٹ، دروغ، تکذیب",
+      "lemma_frequency": {
+        "count": 176,
+        "grade": 9
+      },
+      "root_frequency": {
+        "count": 282,
+        "grade": 8
+      },
+      "syntactic_role_en": "Verb of the clause in وَكَذَّبَ. The subject is implicit or expressed by inflection (he/it).",
+      "qac": {
+        "location": "92:9:1:2",
+        "lemma": "ka*~aba",
+        "root": "k*b"
+      }
+    },
+    {
+      "index": 21,
+      "verse": 9,
+      "word_in_verse": 2,
+      "word_here": "بِٱلْحُسْنَىٰ",
+      "stem_here": "حُسْنَىٰ",
+      "lemma": "حُسْنَى",
+      "root": "ح س ن",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "feminine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "elative",
+        "pattern": "فُعْلَى",
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": true
+      },
+      "meaning_here": {
+        "en": "the best",
+        "ur": "نیکی کو/ بھلائی کو"
+      },
+      "lemma_meaning_en": "the best, finest",
+      "lemma_meaning_ur": "بہترین، بھلائی",
+      "root_meaning_en": "beauty, goodness, excellence",
+      "root_meaning_ur": "خوبصورتی، بھلائی، خوبی",
+      "lemma_frequency": {
+        "count": 17,
+        "grade": 6
+      },
+      "root_frequency": {
+        "count": 194,
+        "grade": 8
+      },
+      "syntactic_role_en": "Complement in the prepositional expression وَكَذَّبَ بِٱلْحُسْنَىٰ.",
+      "qac": {
+        "location": "92:9:2:3",
+        "lemma": "HusonaY`",
+        "root": "Hsn"
+      }
+    },
+    {
+      "index": 22,
+      "verse": 10,
+      "word_in_verse": 1,
+      "word_here": "فَسَنُيَسِّرُهُۥ",
+      "stem_here": "نُيَسِّرُ",
+      "lemma": "يَسَّرَ",
+      "root": "ي س ر",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "imperfect",
+        "voice": "active",
+        "person": 1,
+        "number": "plural",
+        "gender": null,
+        "mood": "indicative"
+      },
+      "lemma_qualities": {
+        "form": "II",
+        "root_class": "weak",
+        "weak_type": "initial_y",
+        "form_i_vowels": null,
+        "imperfect": "يُيَسِّرُ",
+        "verbal_noun": "تَيْسِير",
+        "transitivity": "transitive"
+      },
+      "meaning_here": {
+        "en": "Then We will ease him",
+        "ur": "پس عنقریب ہم آسانی دیں گے اس کو"
+      },
+      "lemma_meaning_en": "to facilitate",
+      "lemma_meaning_ur": "آسان کرنا",
+      "root_meaning_en": "facilitate; ease, easier way; ease, facility",
+      "root_meaning_ur": "آسان کرنا، آسانی، آسان راستہ، آسانی، سہولت",
+      "lemma_frequency": {
+        "count": 11,
+        "grade": 5
+      },
+      "root_frequency": {
+        "count": 44,
+        "grade": 6
+      },
+      "syntactic_role_en": "Verb of the clause in فَسَنُيَسِّرُهُۥ. The subject is implicit or expressed by inflection (we).",
+      "qac": {
+        "location": "92:10:1:3",
+        "lemma": "yas~ara",
+        "root": "ysr"
+      }
+    },
+    {
+      "index": 23,
+      "verse": 10,
+      "word_in_verse": 2,
+      "word_here": "لِلْعُسْرَىٰ",
+      "stem_here": "عُسْرَىٰ",
+      "lemma": "عُسْرَى",
+      "root": "ع س ر",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "feminine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "elative",
+        "pattern": "فُعْلَى",
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": true
+      },
+      "meaning_here": {
+        "en": "towards [the] difficulty",
+        "ur": "تنگی کے لئے"
+      },
+      "lemma_meaning_en": "difficulty, harder way",
+      "lemma_meaning_ur": "تنگی، دشوار راستہ",
+      "root_meaning_en": "difficulty, harder way; difficulty, hardship",
+      "root_meaning_ur": "تنگی، دشوار راستہ، تنگی، دشواری",
+      "lemma_frequency": {
+        "count": 1,
+        "grade": 1
+      },
+      "root_frequency": {
+        "count": 12,
+        "grade": 3
+      },
+      "syntactic_role_en": "Complement in the prepositional expression فَسَنُيَسِّرُهُۥ لِلْعُسْرَىٰ.",
+      "qac": {
+        "location": "92:10:2:3",
+        "lemma": "EusoraY`",
+        "root": "Esr"
+      }
+    },
+    {
+      "index": 24,
+      "verse": 11,
+      "word_in_verse": 2,
+      "word_here": "يُغْنِى",
+      "stem_here": "يُغْنِى",
+      "lemma": "أَغْنَى",
+      "root": "غ ن ي",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "imperfect",
+        "voice": "active",
+        "person": 3,
+        "number": "singular",
+        "gender": "masculine",
+        "mood": "indicative"
+      },
+      "lemma_qualities": {
+        "form": "IV",
+        "root_class": "weak",
+        "weak_type": "final_y",
+        "form_i_vowels": null,
+        "imperfect": "يُغْنِي",
+        "verbal_noun": "إِغْنَاء",
+        "transitivity": "ambitransitive"
+      },
+      "meaning_here": {
+        "en": "will avail",
+        "ur": "کس کام آئے گا/  کام آئے گا"
+      },
+      "lemma_meaning_en": "to enrich, avail",
+      "lemma_meaning_ur": "غنی کرنا، کام آنا",
+      "root_meaning_en": "wealth, sufficiency, freedom from need",
+      "root_meaning_ur": "دولت، کفایت، بے نیازی",
+      "lemma_frequency": {
+        "count": 28,
+        "grade": 6
+      },
+      "root_frequency": {
+        "count": 73,
+        "grade": 6
+      },
+      "syntactic_role_en": "Verb of the clause in يُغْنِى. Its expressed subject is مَالُهُۥٓ.",
+      "qac": {
+        "location": "92:11:2:1",
+        "lemma": ">agonato",
+        "root": "gny"
+      }
+    },
+    {
+      "index": 25,
+      "verse": 11,
+      "word_in_verse": 4,
+      "word_here": "مَالُهُۥٓ",
+      "stem_here": "مَالُ",
+      "lemma": "مَال",
+      "root": "م و ل",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "nominative",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": true
+      },
+      "lemma_qualities": {
+        "derivation": "lexical_noun",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [
+          "أَمْوَال"
+        ],
+        "is_diptote": false
+      },
+      "meaning_here": {
+        "en": "his wealth",
+        "ur": "اس کا مال"
+      },
+      "lemma_meaning_en": "wealth, property",
+      "lemma_meaning_ur": "مال، دولت",
+      "root_meaning_en": "wealth, property",
+      "root_meaning_ur": "مال، دولت",
+      "lemma_frequency": {
+        "count": 86,
+        "grade": 8
+      },
+      "root_frequency": {
+        "count": 86,
+        "grade": 6
+      },
+      "syntactic_role_en": "Expressed subject of يُغْنِى.",
+      "qac": {
+        "location": "92:11:4:1",
+        "lemma": "maAl",
+        "root": "mwl"
+      }
+    },
+    {
+      "index": 26,
+      "verse": 11,
+      "word_in_verse": 5,
+      "word_here": "إِذَا",
+      "stem_here": "إِذَا",
+      "lemma": "إِذَا",
+      "root": null,
+      "pos": "time_adverb",
+      "morphology_here": {
+        "case": null,
+        "number": null,
+        "gender": null,
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "adverb",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "when",
+        "ur": "جب"
+      },
+      "lemma_meaning_en": "when",
+      "lemma_meaning_ur": "جب",
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 405,
+        "grade": 10
+      },
+      "root_frequency": {
+        "count": null,
+        "grade": null
+      },
+      "syntactic_role_en": "Temporal adjunct specifying when the action or clause involving تَرَدَّىٰٓ occurs.",
+      "qac": {
+        "location": "92:11:5:1",
+        "lemma": "<i*aA",
+        "root": null
+      }
+    },
+    {
+      "index": 27,
+      "verse": 11,
+      "word_in_verse": 6,
+      "word_here": "تَرَدَّىٰٓ",
+      "stem_here": "تَرَدَّىٰٓ",
+      "lemma": "تَرَدَّى",
+      "root": "ر د ي",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "perfect",
+        "voice": "active",
+        "person": 3,
+        "number": "singular",
+        "gender": "masculine",
+        "mood": null
+      },
+      "lemma_qualities": {
+        "form": "V",
+        "root_class": "weak",
+        "weak_type": "final_y",
+        "form_i_vowels": null,
+        "imperfect": "يَتَرَدَّى",
+        "verbal_noun": "تَرَدٍّ",
+        "transitivity": "intransitive"
+      },
+      "meaning_here": {
+        "en": "he falls",
+        "ur": "وہ ہلاک ہوگیا"
+      },
+      "lemma_meaning_en": "to fall, perish",
+      "lemma_meaning_ur": "گرنا، ہلاک ہونا",
+      "root_meaning_en": "fall, perish",
+      "root_meaning_ur": "گرنا، ہلاک ہونا",
+      "lemma_frequency": {
+        "count": 1,
+        "grade": 1
+      },
+      "root_frequency": {
+        "count": 6,
+        "grade": 3
+      },
+      "syntactic_role_en": "Verb of the clause in تَرَدَّىٰٓ. The subject is implicit or expressed by inflection (he/it).",
+      "qac": {
+        "location": "92:11:6:1",
+        "lemma": "tarad~aY`^",
+        "root": "rdy"
+      }
+    },
+    {
+      "index": 28,
+      "verse": 12,
+      "word_in_verse": 3,
+      "word_here": "لَلْهُدَىٰ",
+      "stem_here": "هُدَىٰ",
+      "lemma": "هُدًى",
+      "root": "ه د ي",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "accusative",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "lexical_noun",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "(is) the guidance",
+        "ur": "البتہ ہدایت ہے"
+      },
+      "lemma_meaning_en": "guidance",
+      "lemma_meaning_ur": "ہدایت",
+      "root_meaning_en": "guidance, leading, showing the way",
+      "root_meaning_ur": "ہدایت، رہنمائی، راستہ دکھانا",
+      "lemma_frequency": {
+        "count": 85,
+        "grade": 8
+      },
+      "root_frequency": {
+        "count": 316,
+        "grade": 9
+      },
+      "syntactic_role_en": "Delayed subject of إِنَّ; عَلَيْنَا is the fronted predicate.",
+      "qac": {
+        "location": "92:12:3:3",
+        "lemma": "hudFY",
+        "root": "hdy"
+      }
+    },
+    {
+      "index": 29,
+      "verse": 13,
+      "word_in_verse": 3,
+      "word_here": "لَلْـَٔاخِرَةَ",
+      "stem_here": "ـَٔاخِرَةَ",
+      "lemma": "آخِرَة",
+      "root": "أ خ ر",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "accusative",
+        "number": "singular",
+        "gender": "feminine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "lexical_noun",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "(is) the Hereafter",
+        "ur": "البتہ آخرت ہے"
+      },
+      "lemma_meaning_en": "the latter life, Hereafter",
+      "lemma_meaning_ur": "آخرت، پچھلی زندگی",
+      "root_meaning_en": "the latter life, Hereafter",
+      "root_meaning_ur": "آخرت، پچھلی زندگی",
+      "lemma_frequency": {
+        "count": 155,
+        "grade": 9
+      },
+      "root_frequency": {
+        "count": 250,
+        "grade": 8
+      },
+      "syntactic_role_en": "Delayed subject of إِنَّ; لَنَا is the fronted predicate.",
+      "qac": {
+        "location": "92:13:3:3",
+        "lemma": "A^xir",
+        "root": "Axr"
+      }
+    },
+    {
+      "index": 30,
+      "verse": 13,
+      "word_in_verse": 4,
+      "word_here": "وَٱلْأُولَىٰ",
+      "stem_here": "أُولَىٰ",
+      "lemma": "أُولَى",
+      "root": "أ و ل",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "accusative",
+        "number": "singular",
+        "gender": "feminine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "elative",
+        "pattern": "أَفْعَل",
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": true
+      },
+      "meaning_here": {
+        "en": "and the first (life)",
+        "ur": "اور اولیٰ / دنیا"
+      },
+      "lemma_meaning_en": "first, former",
+      "lemma_meaning_ur": "پہلی، سابقہ",
+      "root_meaning_en": "first, former",
+      "root_meaning_ur": "پہلی، سابقہ",
+      "lemma_frequency": {
+        "count": 82,
+        "grade": 8
+      },
+      "root_frequency": {
+        "count": 170,
+        "grade": 8
+      },
+      "syntactic_role_en": "Coordinated with الْآخِرَةَ.",
+      "qac": {
+        "location": "92:13:4:3",
+        "lemma": ">aw~al",
+        "root": "Awl"
+      }
+    },
+    {
+      "index": 31,
+      "verse": 14,
+      "word_in_verse": 1,
+      "word_here": "فَأَنذَرْتُكُمْ",
+      "stem_here": "أَنذَرْ",
+      "lemma": "أَنْذَرَ",
+      "root": "ن ذ ر",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "perfect",
+        "voice": "active",
+        "person": 1,
+        "number": "singular",
+        "gender": null,
+        "mood": null
+      },
+      "lemma_qualities": {
+        "form": "IV",
+        "root_class": "sound",
+        "weak_type": null,
+        "form_i_vowels": null,
+        "imperfect": "يُنْذِرُ",
+        "verbal_noun": "إِنْذَار",
+        "transitivity": "ditransitive"
+      },
+      "meaning_here": {
+        "en": "So I warn you",
+        "ur": "تو خبردار کیا میں نے تم کو"
+      },
+      "lemma_meaning_en": "to warn",
+      "lemma_meaning_ur": "خبردار کرنا",
+      "root_meaning_en": "warn",
+      "root_meaning_ur": "خبردار کرنا",
+      "lemma_frequency": {
+        "count": 44,
+        "grade": 7
+      },
+      "root_frequency": {
+        "count": 130,
+        "grade": 7
+      },
+      "syntactic_role_en": "Verb of the clause in فَأَنذَرْتُكُمْ. The subject is implicit or expressed by inflection (I). The following object is نَارًا.",
+      "qac": {
+        "location": "92:14:1:2",
+        "lemma": ">an*ara",
+        "root": "n*r"
+      }
+    },
+    {
+      "index": 32,
+      "verse": 14,
+      "word_in_verse": 2,
+      "word_here": "نَارًا",
+      "stem_here": "نَارًا",
+      "lemma": "نَار",
+      "root": "ن و ر",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "accusative",
+        "number": "singular",
+        "gender": "feminine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "lexical_noun",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [
+          "نِيرَان"
+        ],
+        "is_diptote": false
+      },
+      "meaning_here": {
+        "en": "(of) a Fire",
+        "ur": "ایک آگ سے"
+      },
+      "lemma_meaning_en": "fire",
+      "lemma_meaning_ur": "آگ",
+      "root_meaning_en": "fire",
+      "root_meaning_ur": "آگ",
+      "lemma_frequency": {
+        "count": 145,
+        "grade": 9
+      },
+      "root_frequency": {
+        "count": 194,
+        "grade": 8
+      },
+      "syntactic_role_en": "Second direct object of أَنْذَرْتُ; the attached plural pronoun is the first object.",
+      "qac": {
+        "location": "92:14:2:1",
+        "lemma": "naAr",
+        "root": "nwr"
+      }
+    },
+    {
+      "index": 33,
+      "verse": 14,
+      "word_in_verse": 3,
+      "word_here": "تَلَظَّىٰ",
+      "stem_here": "تَلَظَّىٰ",
+      "lemma": "تَلَظَّى",
+      "root": "ل ظ ي",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "imperfect",
+        "voice": "active",
+        "person": 3,
+        "number": "singular",
+        "gender": "feminine",
+        "mood": "indicative"
+      },
+      "lemma_qualities": {
+        "form": "V",
+        "root_class": "weak",
+        "weak_type": "final_y",
+        "form_i_vowels": null,
+        "imperfect": "يَتَلَظَّى",
+        "verbal_noun": "تَلَظٍّ",
+        "transitivity": "intransitive"
+      },
+      "meaning_here": {
+        "en": "blazing",
+        "ur": "جو بھٹرکتی ہے"
+      },
+      "lemma_meaning_en": "to blaze",
+      "lemma_meaning_ur": "بھڑکنا",
+      "root_meaning_en": "blaze",
+      "root_meaning_ur": "بھڑکنا",
+      "lemma_frequency": {
+        "count": 1,
+        "grade": 1
+      },
+      "root_frequency": {
+        "count": 1,
+        "grade": 1
+      },
+      "syntactic_role_en": "Verb of the clause in تَلَظَّىٰ. The subject is implicit or expressed by inflection (she/it).",
+      "qac": {
+        "location": "92:14:3:1",
+        "lemma": "talaZ~aY`",
+        "root": "lZy"
+      }
+    },
+    {
+      "index": 34,
+      "verse": 15,
+      "word_in_verse": 2,
+      "word_here": "يَصْلَىٰهَآ",
+      "stem_here": "يَصْلَىٰ",
+      "lemma": "صَلِيَ",
+      "root": "ص ل ي",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "imperfect",
+        "voice": "active",
+        "person": 3,
+        "number": "singular",
+        "gender": "masculine",
+        "mood": "indicative"
+      },
+      "lemma_qualities": {
+        "form": "I",
+        "root_class": "weak",
+        "weak_type": "final_y",
+        "form_i_vowels": "i~a",
+        "imperfect": "يَصْلَى",
+        "verbal_noun": "صَلْي",
+        "transitivity": "transitive"
+      },
+      "meaning_here": {
+        "en": "will burn (in) it",
+        "ur": "داخل ہوگا اس میں"
+      },
+      "lemma_meaning_en": "to burn in, suffer heat",
+      "lemma_meaning_ur": "آگ میں جلنا، تپش سہنا",
+      "root_meaning_en": "burning, exposure to fire, heat",
+      "root_meaning_ur": "جلنا، آگ میں پڑنا، تپش",
+      "lemma_frequency": {
+        "count": 13,
+        "grade": 5
+      },
+      "root_frequency": {
+        "count": 25,
+        "grade": 5
+      },
+      "syntactic_role_en": "Verb of the clause in يَصْلَىٰهَآ. Its expressed subject is ٱلْأَشْقَى.",
+      "qac": {
+        "location": "92:15:2:1",
+        "lemma": "yaSolaY",
+        "root": "Sly"
+      }
+    },
+    {
+      "index": 35,
+      "verse": 15,
+      "word_in_verse": 4,
+      "word_here": "ٱلْأَشْقَى",
+      "stem_here": "أَشْقَى",
+      "lemma": "أَشْقَى",
+      "root": "ش ق و",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "nominative",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "elative",
+        "pattern": "أَفْعَل",
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": true
+      },
+      "meaning_here": {
+        "en": "the most wretched",
+        "ur": "بدبخت"
+      },
+      "lemma_meaning_en": "more or most wretched",
+      "lemma_meaning_ur": "زیادہ یا سب سے بدبخت",
+      "root_meaning_en": "more or most wretched",
+      "root_meaning_ur": "زیادہ یا سب سے بدبخت",
+      "lemma_frequency": {
+        "count": 3,
+        "grade": 3
+      },
+      "root_frequency": {
+        "count": 12,
+        "grade": 3
+      },
+      "syntactic_role_en": "Expressed subject of يَصْلَىٰهَآ.",
+      "qac": {
+        "location": "92:15:4:2",
+        "lemma": ">a$oqaY",
+        "root": "$qw"
+      }
+    },
+    {
+      "index": 36,
+      "verse": 16,
+      "word_in_verse": 2,
+      "word_here": "كَذَّبَ",
+      "stem_here": "كَذَّبَ",
+      "lemma": "كَذَّبَ",
+      "root": "ك ذ ب",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "perfect",
+        "voice": "active",
+        "person": 3,
+        "number": "singular",
+        "gender": "masculine",
+        "mood": null
+      },
+      "lemma_qualities": {
+        "form": "II",
+        "root_class": "sound",
+        "weak_type": null,
+        "form_i_vowels": null,
+        "imperfect": "يُكَذِّبُ",
+        "verbal_noun": "تَكْذِيب",
+        "transitivity": "ambitransitive"
+      },
+      "meaning_here": {
+        "en": "denied",
+        "ur": "جھٹلایا"
+      },
+      "lemma_meaning_en": "to deny, declare false",
+      "lemma_meaning_ur": "جھٹلانا، تکذیب کرنا",
+      "root_meaning_en": "falsehood, lying, denial",
+      "root_meaning_ur": "جھوٹ، دروغ، تکذیب",
+      "lemma_frequency": {
+        "count": 176,
+        "grade": 9
+      },
+      "root_frequency": {
+        "count": 282,
+        "grade": 8
+      },
+      "syntactic_role_en": "Verb of the clause in كَذَّبَ. The subject is implicit or expressed by inflection (he/it).",
+      "qac": {
+        "location": "92:16:2:1",
+        "lemma": "ka*~aba",
+        "root": "k*b"
+      }
+    },
+    {
+      "index": 37,
+      "verse": 16,
+      "word_in_verse": 3,
+      "word_here": "وَتَوَلَّىٰ",
+      "stem_here": "تَوَلَّىٰ",
+      "lemma": "تَوَلَّى",
+      "root": "و ل ي",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "perfect",
+        "voice": "active",
+        "person": 3,
+        "number": "singular",
+        "gender": "masculine",
+        "mood": null
+      },
+      "lemma_qualities": {
+        "form": "V",
+        "root_class": "weak",
+        "weak_type": "double_separated",
+        "form_i_vowels": null,
+        "imperfect": "يَتَوَلَّى",
+        "verbal_noun": "تَوَلٍّ",
+        "transitivity": "ambitransitive"
+      },
+      "meaning_here": {
+        "en": "and turned away",
+        "ur": "اور منہ موڑ لیا"
+      },
+      "lemma_meaning_en": "to turn away, take charge",
+      "lemma_meaning_ur": "منہ موڑنا، ذمہ لینا",
+      "root_meaning_en": "turn away, take charge",
+      "root_meaning_ur": "منہ موڑنا، ذمہ لینا",
+      "lemma_frequency": {
+        "count": 78,
+        "grade": 8
+      },
+      "root_frequency": {
+        "count": 232,
+        "grade": 8
+      },
+      "syntactic_role_en": "Verb of the clause in وَتَوَلَّىٰ. The subject is implicit or expressed by inflection (he/it).",
+      "qac": {
+        "location": "92:16:3:2",
+        "lemma": "tawal~aY`",
+        "root": "wly"
+      }
+    },
+    {
+      "index": 38,
+      "verse": 17,
+      "word_in_verse": 1,
+      "word_here": "وَسَيُجَنَّبُهَا",
+      "stem_here": "يُجَنَّبُ",
+      "lemma": "جَنَّبَ",
+      "root": "ج ن ب",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "imperfect",
+        "voice": "passive",
+        "person": 3,
+        "number": "singular",
+        "gender": "masculine",
+        "mood": "indicative"
+      },
+      "lemma_qualities": {
+        "form": "II",
+        "root_class": "sound",
+        "weak_type": null,
+        "form_i_vowels": null,
+        "imperfect": "يُجَنِّبُ",
+        "verbal_noun": "تَجْنِيب",
+        "transitivity": "ditransitive"
+      },
+      "meaning_here": {
+        "en": "and will be kept away from it",
+        "ur": "اور اس سے بچا لیا جائے گا"
+      },
+      "lemma_meaning_en": "to keep away, avert",
+      "lemma_meaning_ur": "دور رکھنا، بچانا",
+      "root_meaning_en": "side, separation, avoidance",
+      "root_meaning_ur": "جانب، جدائی، دوری",
+      "lemma_frequency": {
+        "count": 1,
+        "grade": 1
+      },
+      "root_frequency": {
+        "count": 33,
+        "grade": 5
+      },
+      "syntactic_role_en": "Passive verb of the clause.",
+      "qac": {
+        "location": "92:17:1:3",
+        "lemma": "yujan~abu",
+        "root": "jnb"
+      }
+    },
+    {
+      "index": 39,
+      "verse": 17,
+      "word_in_verse": 2,
+      "word_here": "ٱلْأَتْقَى",
+      "stem_here": "أَتْقَى",
+      "lemma": "أَتْقَى",
+      "root": "و ق ي",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "nominative",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "elative",
+        "pattern": "أَفْعَل",
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": true
+      },
+      "meaning_here": {
+        "en": "the righteous",
+        "ur": "سب سے زیادہ پرہیزگار"
+      },
+      "lemma_meaning_en": "more or most righteous",
+      "lemma_meaning_ur": "زیادہ یا سب سے پرہیزگار",
+      "root_meaning_en": "protection, guarding, piety",
+      "root_meaning_ur": "حفاظت، بچاؤ، تقویٰ",
+      "lemma_frequency": {
+        "count": 2,
+        "grade": 2
+      },
+      "root_frequency": {
+        "count": 258,
+        "grade": 8
+      },
+      "syntactic_role_en": "Expressed subject of وَسَيُجَنَّبُهَا.",
+      "qac": {
+        "location": "92:17:2:2",
+        "lemma": ">atoqaY",
+        "root": "wqy"
+      }
+    },
+    {
+      "index": 40,
+      "verse": 18,
+      "word_in_verse": 2,
+      "word_here": "يُؤْتِى",
+      "stem_here": "يُؤْتِى",
+      "lemma": "آتَى",
+      "root": "أ ت ي",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "imperfect",
+        "voice": "active",
+        "person": 3,
+        "number": "singular",
+        "gender": "masculine",
+        "mood": "indicative"
+      },
+      "lemma_qualities": {
+        "form": "IV",
+        "root_class": "weak",
+        "weak_type": "final_y",
+        "form_i_vowels": null,
+        "imperfect": "يُؤْتِي",
+        "verbal_noun": "إِيتَاء",
+        "transitivity": "ditransitive"
+      },
+      "meaning_here": {
+        "en": "gives",
+        "ur": "دیتا ہے"
+      },
+      "lemma_meaning_en": "to give, bestow",
+      "lemma_meaning_ur": "عطا کرنا، دینا",
+      "root_meaning_en": "coming, arrival, giving",
+      "root_meaning_ur": "آنا، پہنچنا، عطا کرنا",
+      "lemma_frequency": {
+        "count": 271,
+        "grade": 10
+      },
+      "root_frequency": {
+        "count": 549,
+        "grade": 10
+      },
+      "syntactic_role_en": "Verb of the clause in يُؤْتِى. The subject is implicit or expressed by inflection (he/it). The following object is مَالَهُۥ.",
+      "qac": {
+        "location": "92:18:2:1",
+        "lemma": "A^taY",
+        "root": "Aty"
+      }
+    },
+    {
+      "index": 41,
+      "verse": 18,
+      "word_in_verse": 3,
+      "word_here": "مَالَهُۥ",
+      "stem_here": "مَالَ",
+      "lemma": "مَال",
+      "root": "م و ل",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "accusative",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": true
+      },
+      "lemma_qualities": {
+        "derivation": "lexical_noun",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [
+          "أَمْوَال"
+        ],
+        "is_diptote": false
+      },
+      "meaning_here": {
+        "en": "his wealth",
+        "ur": "مال اپنا"
+      },
+      "lemma_meaning_en": "wealth, property",
+      "lemma_meaning_ur": "مال، دولت",
+      "root_meaning_en": "wealth, property",
+      "root_meaning_ur": "مال، دولت",
+      "lemma_frequency": {
+        "count": 86,
+        "grade": 8
+      },
+      "root_frequency": {
+        "count": 86,
+        "grade": 6
+      },
+      "syntactic_role_en": "Accusative object or complement of يُؤْتِى.",
+      "qac": {
+        "location": "92:18:3:1",
+        "lemma": "maAl",
+        "root": "mwl"
+      }
+    },
+    {
+      "index": 42,
+      "verse": 18,
+      "word_in_verse": 4,
+      "word_here": "يَتَزَكَّىٰ",
+      "stem_here": "يَتَزَكَّىٰ",
+      "lemma": "تَزَكَّى",
+      "root": "ز ك و",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "imperfect",
+        "voice": "active",
+        "person": 3,
+        "number": "singular",
+        "gender": "masculine",
+        "mood": "indicative"
+      },
+      "lemma_qualities": {
+        "form": "V",
+        "root_class": "weak",
+        "weak_type": "final_w",
+        "form_i_vowels": null,
+        "imperfect": "يَتَزَكَّى",
+        "verbal_noun": "تَزَكٍّ",
+        "transitivity": "intransitive"
+      },
+      "meaning_here": {
+        "en": "(to) purify himself",
+        "ur": "کہ پاکیزگی اختیار کرے"
+      },
+      "lemma_meaning_en": "to purify oneself",
+      "lemma_meaning_ur": "اپنے آپ کو پاک کرنا",
+      "root_meaning_en": "growth, purity, righteousness",
+      "root_meaning_ur": "نشوونما، پاکیزگی، نیکی",
+      "lemma_frequency": {
+        "count": 8,
+        "grade": 4
+      },
+      "root_frequency": {
+        "count": 59,
+        "grade": 6
+      },
+      "syntactic_role_en": "Circumstantial verbal clause describing the giver as seeking self-purification.",
+      "qac": {
+        "location": "92:18:4:1",
+        "lemma": "tazak~aY`",
+        "root": "zkw"
+      }
+    },
+    {
+      "index": 43,
+      "verse": 19,
+      "word_in_verse": 2,
+      "word_here": "لِأَحَدٍ",
+      "stem_here": "أَحَدٍ",
+      "lemma": "أَحَد",
+      "root": "أ ح د",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "numeral",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": false
+      },
+      "meaning_here": {
+        "en": "for anyone",
+        "ur": "کسی ایک کے لئے"
+      },
+      "lemma_meaning_en": "one, anyone",
+      "lemma_meaning_ur": "ایک، کوئی",
+      "root_meaning_en": "one, anyone",
+      "root_meaning_ur": "ایک، کوئی",
+      "lemma_frequency": {
+        "count": 74,
+        "grade": 8
+      },
+      "root_frequency": {
+        "count": 85,
+        "grade": 6
+      },
+      "syntactic_role_en": "Complement in the prepositional expression وَمَا لِأَحَدٍ.",
+      "qac": {
+        "location": "92:19:2:2",
+        "lemma": ">aHad",
+        "root": "AHd"
+      }
+    },
+    {
+      "index": 44,
+      "verse": 19,
+      "word_in_verse": 3,
+      "word_here": "عِندَهُۥ",
+      "stem_here": "عِندَ",
+      "lemma": "عِنْد",
+      "root": "ع ن د",
+      "pos": "place_adverb",
+      "morphology_here": {
+        "case": "accusative",
+        "number": null,
+        "gender": null,
+        "construct": true
+      },
+      "lemma_qualities": {
+        "derivation": "adverb",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "with him",
+        "ur": "اس کے پاس"
+      },
+      "lemma_meaning_en": "at, with, near",
+      "lemma_meaning_ur": "پاس، نزدیک",
+      "root_meaning_en": "at, with, near",
+      "root_meaning_ur": "پاس، نزدیک",
+      "lemma_frequency": {
+        "count": 197,
+        "grade": 9
+      },
+      "root_frequency": {
+        "count": 201,
+        "grade": 8
+      },
+      "syntactic_role_en": "Temporal adjunct specifying when the action or clause involving نِّعْمَةٍ occurs.",
+      "qac": {
+        "location": "92:19:3:1",
+        "lemma": "Eind",
+        "root": "End"
+      }
+    },
+    {
+      "index": 45,
+      "verse": 19,
+      "word_in_verse": 5,
+      "word_here": "نِّعْمَةٍ",
+      "stem_here": "نِّعْمَةٍ",
+      "lemma": "نِعْمَة",
+      "root": "ن ع م",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "feminine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "lexical_noun",
+        "pattern": "فِعْلَة",
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [
+          "نِعَم"
+        ],
+        "is_diptote": false
+      },
+      "meaning_here": {
+        "en": "favor",
+        "ur": "نعمت میں (سے)"
+      },
+      "lemma_meaning_en": "favor, blessing",
+      "lemma_meaning_ur": "نعمت، احسان",
+      "root_meaning_en": "ease, comfort, favor, blessing",
+      "root_meaning_ur": "آسائش، نعمت، احسان",
+      "lemma_frequency": {
+        "count": 50,
+        "grade": 7
+      },
+      "root_frequency": {
+        "count": 140,
+        "grade": 7
+      },
+      "syntactic_role_en": "Delayed subject of the negative nominal clause, with مِنْ reinforcing negation.",
+      "qac": {
+        "location": "92:19:5:1",
+        "lemma": "niEomap",
+        "root": "nEm"
+      }
+    },
+    {
+      "index": 46,
+      "verse": 19,
+      "word_in_verse": 6,
+      "word_here": "تُجْزَىٰٓ",
+      "stem_here": "تُجْزَىٰٓ",
+      "lemma": "جَزَى",
+      "root": "ج ز ي",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "imperfect",
+        "voice": "passive",
+        "person": 3,
+        "number": "singular",
+        "gender": "feminine",
+        "mood": "indicative"
+      },
+      "lemma_qualities": {
+        "form": "I",
+        "root_class": "weak",
+        "weak_type": "final_y",
+        "form_i_vowels": "a~i",
+        "imperfect": "يَجْزِي",
+        "verbal_noun": "جَزَاء",
+        "transitivity": "transitive"
+      },
+      "meaning_here": {
+        "en": "to be recompensed",
+        "ur": "جس کا بدلہ دیا جائے گا/ اسے دینا ہو"
+      },
+      "lemma_meaning_en": "to recompense",
+      "lemma_meaning_ur": "بدلہ دینا",
+      "root_meaning_en": "requital, compensation, reward",
+      "root_meaning_ur": "بدلہ، معاوضہ، جزا",
+      "lemma_frequency": {
+        "count": 73,
+        "grade": 8
+      },
+      "root_frequency": {
+        "count": 118,
+        "grade": 7
+      },
+      "syntactic_role_en": "Passive verb of the clause.",
+      "qac": {
+        "location": "92:19:6:1",
+        "lemma": "jazaY`",
+        "root": "jzy"
+      }
+    },
+    {
+      "index": 47,
+      "verse": 20,
+      "word_in_verse": 2,
+      "word_here": "ٱبْتِغَآءَ",
+      "stem_here": "ٱبْتِغَآءَ",
+      "lemma": "اِبْتِغَاء",
+      "root": "ب غ ي",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "accusative",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": true
+      },
+      "lemma_qualities": {
+        "derivation": "verbal_noun",
+        "pattern": "اِفْتِعَال",
+        "base_verb": "اِبْتَغَى",
+        "base_verb_form": "VIII",
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "seeking",
+        "ur": "تلاش کرنے کو"
+      },
+      "lemma_meaning_en": "seeking, pursuit",
+      "lemma_meaning_ur": "طلب، تلاش",
+      "root_meaning_en": "seeking, desiring, exceeding bounds",
+      "root_meaning_ur": "طلب، خواہش، حد سے بڑھنا",
+      "lemma_frequency": {
+        "count": 14,
+        "grade": 5
+      },
+      "root_frequency": {
+        "count": 96,
+        "grade": 7
+      },
+      "syntactic_role_en": "Accusative expressing the purpose of giving; heads the construct with وَجْهِ.",
+      "qac": {
+        "location": "92:20:2:1",
+        "lemma": "{botigaA^'",
+        "root": "bgy"
+      }
+    },
+    {
+      "index": 48,
+      "verse": 20,
+      "word_in_verse": 3,
+      "word_here": "وَجْهِ",
+      "stem_here": "وَجْهِ",
+      "lemma": "وَجْه",
+      "root": "و ج ه",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": true
+      },
+      "lemma_qualities": {
+        "derivation": "lexical_noun",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [
+          "وُجُوه"
+        ],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "(the) Countenance",
+        "ur": "ذات/ رضا"
+      },
+      "lemma_meaning_en": "face, countenance, direction",
+      "lemma_meaning_ur": "چہرہ، رخ، سمت",
+      "root_meaning_en": "face, countenance, direction",
+      "root_meaning_ur": "چہرہ، رخ، سمت",
+      "lemma_frequency": {
+        "count": 72,
+        "grade": 8
+      },
+      "root_frequency": {
+        "count": 78,
+        "grade": 6
+      },
+      "syntactic_role_en": "Genitive complement of ٱبْتِغَآءَ in the construct phrase.",
+      "qac": {
+        "location": "92:20:3:1",
+        "lemma": "wajoh",
+        "root": "wjh"
+      }
+    },
+    {
+      "index": 49,
+      "verse": 20,
+      "word_in_verse": 4,
+      "word_here": "رَبِّهِ",
+      "stem_here": "رَبِّ",
+      "lemma": "رَبّ",
+      "root": "ر ب ب",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": true
+      },
+      "lemma_qualities": {
+        "derivation": "lexical_noun",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "(of) his Lord",
+        "ur": "اپنے رب"
+      },
+      "lemma_meaning_en": "lord, master, sustainer",
+      "lemma_meaning_ur": "رب، مالک، پروردگار",
+      "root_meaning_en": "lordship, mastery, nurture",
+      "root_meaning_ur": "ربوبیت، مالک ہونا، پرورش",
+      "lemma_frequency": {
+        "count": 975,
+        "grade": 10
+      },
+      "root_frequency": {
+        "count": 980,
+        "grade": 10
+      },
+      "syntactic_role_en": "Genitive complement of وَجْهِ in the construct phrase.",
+      "qac": {
+        "location": "92:20:4:1",
+        "lemma": "rab~",
+        "root": "rbb"
+      }
+    },
+    {
+      "index": 50,
+      "verse": 20,
+      "word_in_verse": 5,
+      "word_here": "ٱلْأَعْلَىٰ",
+      "stem_here": "أَعْلَىٰ",
+      "lemma": "أَعْلَى",
+      "root": "ع ل و",
+      "pos": "adjective",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "elative",
+        "pattern": "أَفْعَل",
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": true
+      },
+      "meaning_here": {
+        "en": "the Most High",
+        "ur": "اعلیٰ کی"
+      },
+      "lemma_meaning_en": "higher, highest",
+      "lemma_meaning_ur": "بلند تر، سب سے بلند",
+      "root_meaning_en": "higher, highest",
+      "root_meaning_ur": "بلند تر، سب سے بلند",
+      "lemma_frequency": {
+        "count": 9,
+        "grade": 5
+      },
+      "root_frequency": {
+        "count": 70,
+        "grade": 6
+      },
+      "syntactic_role_en": "Modifies رَبِّهِ as its attributive adjective.",
+      "qac": {
+        "location": "92:20:5:2",
+        "lemma": ">aEolaY`",
+        "root": "Elw"
+      }
+    },
+    {
+      "index": 51,
+      "verse": 21,
+      "word_in_verse": 2,
+      "word_here": "يَرْضَىٰ",
+      "stem_here": "يَرْضَىٰ",
+      "lemma": "رَضِيَ",
+      "root": "ر ض و",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "imperfect",
+        "voice": "active",
+        "person": 3,
+        "number": "singular",
+        "gender": "masculine",
+        "mood": "indicative"
+      },
+      "lemma_qualities": {
+        "form": "I",
+        "root_class": "weak",
+        "weak_type": "final_w",
+        "form_i_vowels": "i~a",
+        "imperfect": "يَرْضَى",
+        "verbal_noun": "رِضًا",
+        "transitivity": "ambitransitive"
+      },
+      "meaning_here": {
+        "en": "he will be pleased",
+        "ur": "وہ راضی ہوجائے گا"
+      },
+      "lemma_meaning_en": "to be pleased, approve",
+      "lemma_meaning_ur": "راضی ہونا، پسند کرنا",
+      "root_meaning_en": "satisfaction, approval, pleasure",
+      "root_meaning_ur": "رضا، پسندیدگی، خوشی",
+      "lemma_frequency": {
+        "count": 38,
+        "grade": 7
+      },
+      "root_frequency": {
+        "count": 73,
+        "grade": 6
+      },
+      "syntactic_role_en": "Verb of the clause in يَرْضَىٰ. The subject is implicit or expressed by inflection (he/it).",
+      "qac": {
+        "location": "92:21:2:1",
+        "lemma": "r~aDiYa",
+        "root": "rDw"
+      }
+    }
+  ],
+  "metadata": {
+    "status": "needs_review",
+    "verse_count": 21,
+    "original_word_count": 71,
+    "content_word_count": 51,
+    "unique_lemmas": 45,
+    "unique_roots": 41,
+    "conventions": {
+      "indexing": "Consecutive qualifying stems, one-based; original word positions include excluded particles and pronouns.",
+      "stem_boundaries": "Exact Tanzil substrings aligned against all QAC segments.",
+      "headwords": "Vocalized editorial citation forms; QAC keys remain unmodified.",
+      "meanings": "Contextual English and Urdu WBW glosses with selected repairs; general lemma and family senses are editorial.",
+      "transitivity": "Lexical active-construction classification, provisional where not fully verified against Lane and parallel usages.",
+      "missing_values": "Null marks inapplicability or unresolved values; [] means no verified broken plural was included. All files are needs_review for incomplete lexical and syntax verification."
+    },
+    "frequency_method": {
+      "scope": "All 114 surahs of QAC v0.4; exact LEM and ROOT keys, eligible STEM segments only.",
+      "eligible_tags": [
+        "N",
+        "ADJ",
+        "PN",
+        "V",
+        "T",
+        "LOC"
+      ],
+      "eligible_stems": 52199,
+      "lemma_types": 4767,
+      "root_types": 1642,
+      "repeated_lemma_types": 2779,
+      "repeated_root_types": 1247,
+      "grading": "Singletons grade 1; repeated types ranked by descending count, best rank among ties, cumulative 1/2/5/10/20/30/40/60 percent cutoffs.",
+      "minimum_count_by_grade": [
+        {
+          "grade": 1,
+          "lemma": 1,
+          "root": 1
+        },
+        {
+          "grade": 2,
+          "lemma": 2,
+          "root": 2
+        },
+        {
+          "grade": 3,
+          "lemma": 3,
+          "root": 5
+        },
+        {
+          "grade": 4,
+          "lemma": 6,
+          "root": 13
+        },
+        {
+          "grade": 5,
+          "lemma": 9,
+          "root": 23
+        },
+        {
+          "grade": 6,
+          "lemma": 15,
+          "root": 38
+        },
+        {
+          "grade": 7,
+          "lemma": 35,
+          "root": 89
+        },
+        {
+          "grade": 8,
+          "lemma": 65,
+          "root": 168
+        },
+        {
+          "grade": 9,
+          "lemma": 136,
+          "root": 315
+        },
+        {
+          "grade": 10,
+          "lemma": 242,
+          "root": 461
+        }
+      ]
+    },
+    "reading_notes": [
+      "Linguistic review incomplete: lexical headwords, paradigms, transitivity, semantic-family glosses and English syntax annotations are provisional editorial analyses. Lane root-heading matching and Darwīsh section consultation do not constitute full headword-by-headword or occurrence-by-occurrence verification. Unknown fields are null; unverified plurals omitted. Some WBW glosses retain source phrasing and require naturalness review.",
+      "92:17:1:3: contextual gloss revised against the verse translations and grammar.",
+      "Lemma $at~aY` (شَتَّى): pattern, is_diptote not independently settled.",
+      "Lemma *akar (ذَكَر): is_diptote not independently settled.",
+      "Lemma <i*aA (إِذَا): pattern, is_diptote not independently settled.",
+      "Lemma >aHad (أَحَد): pattern not independently settled.",
+      "Lemma >unvaY` (أُنْثَى): pattern, is_diptote not independently settled.",
+      "Lemma A^xir (آخِرَة): pattern, is_diptote not independently settled.",
+      "Lemma Eind (عِنْد): pattern, is_diptote not independently settled.",
+      "Lemma hudFY (هُدًى): pattern, is_diptote not independently settled.",
+      "Lemma maAl (مَال): pattern not independently settled.",
+      "Lemma naAr (نَار): pattern not independently settled.",
+      "Lemma nahaAr (نَهَار): is_diptote not independently settled.",
+      "Lemma rab~ (رَبّ): pattern, is_diptote not independently settled.",
+      "Lemma saEoy (سَعْي): is_diptote not independently settled.",
+      "Lemma wajoh (وَجْه): pattern, is_diptote not independently settled.",
+      "Lemma {botigaA^' (اِبْتِغَاء): is_diptote not independently settled."
+    ],
+    "sources": [
+      {
+        "file": "quran-uthmani.txt",
+        "source": "Tanzil Quran Text, Uthmani 1.1. # PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================",
+        "use": "Exact word and stem display text; numbered verse alignment.",
+        "url": "https://tanzil.net/"
+      },
+      {
+        "file": "quranic-corpus-morphology-0.4.txt",
+        "source": "Quranic Arabic Corpus morphology 0.4, Kais Dukes. # PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Quranic Arabic Corpus (morphology, version 0.4)\n#  Copyright (C) 2011 Kais Dukes\n#  License: GNU General Public License\n#\n#  The Quranic Arabic Corpus includes syntactic and morphological\n#  annotation of the Quran, and builds on the verified Arabic text\n#  distributed by the Tanzil project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies\n#    of this file, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This annotation can be used in any website or application,\n#    provided its source (the Quranic Arabic Corpus) is clearly\n#    indicated, and a link is made to http://corpus.quran.com to enable\n#    users to keep track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies\n#    of the text, and shall be reproduced appropriately in all works\n#    derived from or containing substantial portion of this file.\n#\n#  Please check updates at: http://corpus.quran.com/download\n\n# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, version 1.0.2)\n#  Copyright (C) 2008-2009 Tanzil.info\n#  License: Creative Commons BY-ND 3.0 Unported\n#\n#  This copy of quran text is carefully produced, highly\n#  verified and continuously monitored by a group of specialists\n#  at Tanzil project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies\n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This quran text can be used in any website or application,\n#    provided its source (Tanzil.info) is clearly indicated, and\n#    a link is made to http://tanzil.info to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies\n#    of the text, and shall be reproduced appropriately in all files\n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.info/updates/\n#\n#====================================================================",
+        "use": "Locations, features, raw keys, eligible stems and all-Quran frequencies.",
+        "url": "http://corpus.quran.com/"
+      },
+      {
+        "file": "wbw.en.json",
+        "source": "Supplied English Quran word-by-word translation data.",
+        "use": "English contextual glosses by verse key and original position.",
+        "url": null
+      },
+      {
+        "file": "wbw.ur.json",
+        "source": "Supplied Urdu Quran word-by-word translation data.",
+        "use": "Urdu contextual glosses by verse key and original position.",
+        "url": null
+      },
+      {
+        "file": "en.sahih.txt",
+        "source": "Saheeh International English Quran translation.",
+        "use": "Verse-level context and selected repairs.",
+        "url": null
+      },
+      {
+        "file": "ur.jalandhry.txt",
+        "source": "Fateh Muhammad Jalandhry Urdu Quran translation.",
+        "use": "Verse-level context and selected repairs.",
+        "url": null
+      },
+      {
+        "file": "Lane's Lexicon.txt",
+        "source": "Edward William Lane, An Arabic-English Lexicon, text conversion by Naveed Ul Islam; CC BY-SA 3.0 US.",
+        "use": "Root heading and headword/plural evidence lookup; full lexical verification remains incomplete.",
+        "url": "http://www.perseus.tufts.edu/hopper/collection?collection=Perseus:corpus:perseus,work,Lane,%20An%20Arabic-English%20Lexicon"
+      },
+      {
+        "file": "I'rab al-Qur'an wa Bayanuhu.epub",
+        "source": "Muḥyī al-Dīn Darwīsh, إعراب القرآن وبيانه, vol. 10; XHTML xhtml/P5659.xhtml–xhtml/P5663.xhtml; printed pages 501–505.",
+        "use": "Surah heading, syntax passages and selected alternative analyses; provisional English role summaries.",
+        "url": null
+      }
+    ]
+  }
+}
