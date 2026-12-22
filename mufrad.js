@@ -235,7 +235,14 @@ function loadCard(surah, word) {
 
     if (word.pos === "verb") {
         document.getElementById("qualities-line").innerHTML = verbLine(word.lemma_qualities);
-        document.getElementById("qualities-table").innerHTML = `<div><span class="dim">Imperfect</span><span class="arabic">${word.lemma_qualities.imperfect}</span></div><div><span class="dim">Verbal Noun</span><span class="arabic">${word.lemma_qualities.verbal_noun}</span></div>`
+        if (word.lemma_qualities.imperfect && word.lemma_qualities.verbal_noun) {
+            document.getElementById("qualities-table").style.display = "grid";
+            document.getElementById("qualities-table").innerHTML = "";
+            if (word.lemma_qualities.imperfect) document.getElementById("qualities-table").innerHTML += `<div><span class="dim">Imperfect</span><span class="arabic">${word.lemma_qualities.imperfect}</span></div>`
+            if (word.lemma_qualities.verbal_noun) document.getElementById("qualities-table").innerHTML += `<div><span class="dim">Verbal Noun</span><span class="arabic">${word.lemma_qualities.verbal_noun}</span></div>`
+        }
+        else document.getElementById("qualities-table").style.display = "none";
+        
     }
     else {
         document.getElementById("qualities-line").innerHTML = nounLine(word.lemma_qualities);
@@ -260,7 +267,6 @@ function loadCard(surah, word) {
 }
 
 async function goTo(surah, ayah = 1){
-    wheel.style.display = "none";
     const file = String(surah).padStart(3, "0") + ".json";
     const surahResponse = await fetch("/quran/" + file);
     const surahWords = await surahResponse.json();
@@ -277,6 +283,7 @@ async function goTo(surah, ayah = 1){
     }
     while (g.index < 0)
     loadCard(g.surah, g.words[g.index]);
+    wheel.style.display = "none";
     card.style.display = "grid";
 }
 
