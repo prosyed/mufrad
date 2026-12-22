@@ -30,12 +30,12 @@
       },
       "meaning_here": {
         "en": "Say",
-        "ur": "کہہ دیجئے"
+        "ur": "کہہ دیجیے"
       },
-      "lemma_meaning_en": "to say, speak",
+      "lemma_meaning_en": "to say, to speak",
       "lemma_meaning_ur": "کہنا، بولنا",
-      "root_meaning_en": "speech, saying",
-      "root_meaning_ur": "قول، گفتگو",
+      "root_meaning_en": "speech, saying, utterance",
+      "root_meaning_ur": "بات، قول، گفتار",
       "lemma_frequency": {
         "count": 1618,
         "grade": 10
@@ -44,7 +44,7 @@
         "count": 1722,
         "grade": 10
       },
-      "syntactic_role_en": "Imperative with implicit second-person subject; the following statement is quoted speech.",
+      "syntactic_role_en": "Imperative verb with the implied subject أَنْتَ, addressing the Prophet. The sentence beginning with هُوَ is its مقول القول, serving as direct object.",
       "qac": {
         "location": "112:1:1:1",
         "lemma": "qaAla",
@@ -75,13 +75,13 @@
         "is_diptote": false
       },
       "meaning_here": {
-        "en": "is Allah",
+        "en": "Allah",
         "ur": "اللہ"
       },
-      "lemma_meaning_en": "Allah",
-      "lemma_meaning_ur": "اللہ",
-      "root_meaning_en": "deity, worship",
-      "root_meaning_ur": "معبود، عبادت",
+      "lemma_meaning_en": "Allah, the one true God",
+      "lemma_meaning_ur": "اللہ، معبودِ برحق",
+      "root_meaning_en": "worship, deity, godhood",
+      "root_meaning_ur": "عبادت، معبود، الوہیت",
       "lemma_frequency": {
         "count": 2699,
         "grade": 10
@@ -90,7 +90,7 @@
         "count": 2851,
         "grade": 10
       },
-      "syntactic_role_en": "Subject of the nominal clause that explains the pronoun هُوَ.",
+      "syntactic_role_en": "مبتدأ of the sentence اللّٰهُ أَحَدٌ, which as a whole is the خبر of هُوَ when هُوَ is read as ضمير الشأن.",
       "qac": {
         "location": "112:1:3:1",
         "lemma": "{ll~ah",
@@ -117,17 +117,20 @@
         "pattern": "فَعَل",
         "base_verb": null,
         "base_verb_form": null,
-        "broken_plurals": [],
+        "broken_plurals": [
+          "آحَاد",
+          "أُحْدَان"
+        ],
         "is_diptote": false
       },
       "meaning_here": {
-        "en": "the One",
-        "ur": "ایک ہے"
+        "en": "One",
+        "ur": "ایک"
       },
-      "lemma_meaning_en": "one, anyone",
-      "lemma_meaning_ur": "ایک، کوئی ایک",
-      "root_meaning_en": "oneness, unity",
-      "root_meaning_ur": "وحدت، یکتائی",
+      "lemma_meaning_en": "one; anyone (after a negation)",
+      "lemma_meaning_ur": "ایک؛ کوئی (نفی کے بعد)",
+      "root_meaning_en": "oneness, singleness, being alone",
+      "root_meaning_ur": "یکتائی، وحدت، تنہا ہونا",
       "lemma_frequency": {
         "count": 74,
         "grade": 8
@@ -136,7 +139,7 @@
         "count": 85,
         "grade": 6
       },
-      "syntactic_role_en": "Predicate of ٱللَّهُ in the explanatory clause.",
+      "syntactic_role_en": "Nominative خبر of اللّٰهُ.",
       "qac": {
         "location": "112:1:4:1",
         "lemma": ">aHad",
@@ -170,10 +173,10 @@
         "en": "Allah",
         "ur": "اللہ"
       },
-      "lemma_meaning_en": "Allah",
-      "lemma_meaning_ur": "اللہ",
-      "root_meaning_en": "deity, worship",
-      "root_meaning_ur": "معبود، عبادت",
+      "lemma_meaning_en": "Allah, the one true God",
+      "lemma_meaning_ur": "اللہ، معبودِ برحق",
+      "root_meaning_en": "worship, deity, godhood",
+      "root_meaning_ur": "عبادت، معبود، الوہیت",
       "lemma_frequency": {
         "count": 2699,
         "grade": 10
@@ -182,7 +185,7 @@
         "count": 2851,
         "grade": 10
       },
-      "syntactic_role_en": "Subject of the nominal clause.",
+      "syntactic_role_en": "Nominative مبتدأ of a new nominal sentence.",
       "qac": {
         "location": "112:2:1:1",
         "lemma": "{ll~ah",
@@ -207,19 +210,19 @@
       "lemma_qualities": {
         "derivation": "adjective",
         "pattern": "فَعَل",
-        "base_verb": null,
-        "base_verb_form": null,
+        "base_verb": "صَمَدَ",
+        "base_verb_form": "I",
         "broken_plurals": [],
         "is_diptote": false
       },
       "meaning_here": {
-        "en": "the Eternal, the Absolute",
-        "ur": "بےنیاز ہے"
+        "en": "the Eternal Refuge",
+        "ur": "بےنیاز"
       },
-      "lemma_meaning_en": "master sought in needs, self-sufficient",
-      "lemma_meaning_ur": "بے نیاز، حاجت روا سردار",
-      "root_meaning_en": "seeking, mastery, firmness",
-      "root_meaning_ur": "قصد، سرداری، مضبوطی",
+      "lemma_meaning_en": "the one turned to in every need, the supreme master",
+      "lemma_meaning_ur": "بےنیاز، وہ سردار جس کی طرف حاجت میں رجوع کیا جائے",
+      "root_meaning_en": "turning to someone in need, aiming at, firmness",
+      "root_meaning_ur": "حاجت میں رجوع کرنا، قصد کرنا، مضبوطی",
       "lemma_frequency": {
         "count": 1,
         "grade": 1
@@ -228,7 +231,7 @@
         "count": 1,
         "grade": 1
       },
-      "syntactic_role_en": "Predicate of ٱللَّهُ.",
+      "syntactic_role_en": "Nominative خبر of اللّٰهُ.",
       "qac": {
         "location": "112:2:2:2",
         "lemma": "S~amad",
@@ -263,12 +266,12 @@
       },
       "meaning_here": {
         "en": "He begets",
-        "ur": "وہ جنتا ہے"
+        "ur": "اس نے جنا"
       },
-      "lemma_meaning_en": "to beget, give birth",
-      "lemma_meaning_ur": "جننا، پیدا کرنا",
-      "root_meaning_en": "birth, offspring",
-      "root_meaning_ur": "پیدائش، اولاد",
+      "lemma_meaning_en": "to give birth to, to beget",
+      "lemma_meaning_ur": "جننا، اولاد پیدا کرنا",
+      "root_meaning_en": "birth, begetting, offspring",
+      "root_meaning_ur": "پیدائش، جننا، اولاد",
       "lemma_frequency": {
         "count": 9,
         "grade": 5
@@ -277,7 +280,7 @@
         "count": 102,
         "grade": 7
       },
-      "syntactic_role_en": "Jussive after لَمْ; its implicit subject refers to God.",
+      "syntactic_role_en": "Jussive after لَمْ, which gives the negated verb a past sense. Its implied subject هُوَ refers to اللّٰه, and no object is expressed.",
       "qac": {
         "location": "112:3:2:1",
         "lemma": "walada",
@@ -311,13 +314,13 @@
         "transitivity": "transitive"
       },
       "meaning_here": {
-        "en": "He is begotten",
-        "ur": "وہ جنا جاتا ہے"
+        "en": "He is born",
+        "ur": "وہ جنا گیا"
       },
-      "lemma_meaning_en": "to beget, give birth",
-      "lemma_meaning_ur": "جننا، پیدا کرنا",
-      "root_meaning_en": "birth, offspring",
-      "root_meaning_ur": "پیدائش، اولاد",
+      "lemma_meaning_en": "to give birth to, to beget",
+      "lemma_meaning_ur": "جننا، اولاد پیدا کرنا",
+      "root_meaning_en": "birth, begetting, offspring",
+      "root_meaning_ur": "پیدائش، جننا، اولاد",
       "lemma_frequency": {
         "count": 9,
         "grade": 5
@@ -326,7 +329,7 @@
         "count": 102,
         "grade": 7
       },
-      "syntactic_role_en": "Coordinated passive jussive after لَمْ; its implicit deputy subject refers to God.",
+      "syntactic_role_en": "Passive verb, jussive after لَمْ, with an implied نائب فاعل هُوَ. The conjunction وَ coordinates this clause with لَمْ يَلِدْ.",
       "qac": {
         "location": "112:3:4:1",
         "lemma": "walada",
@@ -360,13 +363,13 @@
         "transitivity": "intransitive"
       },
       "meaning_here": {
-        "en": "is",
+        "en": "there is",
         "ur": "ہے"
       },
-      "lemma_meaning_en": "to be, exist",
-      "lemma_meaning_ur": "ہونا، موجود ہونا",
-      "root_meaning_en": "being, existence",
-      "root_meaning_ur": "ہونا، وجود",
+      "lemma_meaning_en": "to be, to exist, to happen",
+      "lemma_meaning_ur": "ہونا، موجود ہونا، واقع ہونا",
+      "root_meaning_en": "being, existence, occurrence",
+      "root_meaning_ur": "ہونا، وجود، واقع ہونا",
       "lemma_frequency": {
         "count": 1358,
         "grade": 10
@@ -375,7 +378,7 @@
         "count": 1390,
         "grade": 10
       },
-      "syntactic_role_en": "Jussive copula after لَمْ; the predicate precedes its subject.",
+      "syntactic_role_en": "Incomplete verb of the كان group, jussive after لَمْ. Its delayed اسم is أَحَدٌ and its advanced خبر is كُفُوًا.",
       "qac": {
         "location": "112:4:2:1",
         "lemma": "kaAna",
@@ -398,23 +401,24 @@
         "construct": false
       },
       "lemma_qualities": {
-        "derivation": "lexical_noun",
+        "derivation": "adjective",
         "pattern": "فُعُل",
         "base_verb": null,
         "base_verb_form": null,
         "broken_plurals": [
-          "أَكْفَاء"
+          "أَكْفَاء",
+          "كِفَاء"
         ],
         "is_diptote": false
       },
       "meaning_here": {
-        "en": "equivalent",
-        "ur": "برابر کا"
+        "en": "equal",
+        "ur": "ہمسر"
       },
-      "lemma_meaning_en": "equal, counterpart",
-      "lemma_meaning_ur": "ہمسر، برابر",
-      "root_meaning_en": "equality, equivalence",
-      "root_meaning_ur": "برابری، ہمسری",
+      "lemma_meaning_en": "equal, match, peer",
+      "lemma_meaning_ur": "برابر، ہمسر، جوڑ",
+      "root_meaning_en": "equality, likeness, matching",
+      "root_meaning_ur": "برابری، مماثلت، ہمسری",
       "lemma_frequency": {
         "count": 1,
         "grade": 1
@@ -423,7 +427,7 @@
         "count": 1,
         "grade": 1
       },
-      "syntactic_role_en": "Fronted accusative predicate of يَكُنْ; لَهُ relates to equivalence.",
+      "syntactic_role_en": "Accusative خبر of يَكُن, placed before its اسم. The preceding لَهُ attaches to it, giving the sense of being equal to Him.",
       "qac": {
         "location": "112:4:4:1",
         "lemma": "kufuw",
@@ -450,17 +454,20 @@
         "pattern": "فَعَل",
         "base_verb": null,
         "base_verb_form": null,
-        "broken_plurals": [],
+        "broken_plurals": [
+          "آحَاد",
+          "أُحْدَان"
+        ],
         "is_diptote": false
       },
       "meaning_here": {
-        "en": "any one",
-        "ur": "کوئی ایک بھی"
+        "en": "anyone",
+        "ur": "کوئی"
       },
-      "lemma_meaning_en": "one, anyone",
-      "lemma_meaning_ur": "ایک، کوئی ایک",
-      "root_meaning_en": "oneness, unity",
-      "root_meaning_ur": "وحدت، یکتائی",
+      "lemma_meaning_en": "one; anyone (after a negation)",
+      "lemma_meaning_ur": "ایک؛ کوئی (نفی کے بعد)",
+      "root_meaning_en": "oneness, singleness, being alone",
+      "root_meaning_ur": "یکتائی، وحدت، تنہا ہونا",
       "lemma_frequency": {
         "count": 74,
         "grade": 8
@@ -469,7 +476,7 @@
         "count": 85,
         "grade": 6
       },
-      "syntactic_role_en": "Delayed subject of يَكُنْ.",
+      "syntactic_role_en": "Delayed اسم of يَكُن, nominative. The negation makes it general, so that no one at all is included.",
       "qac": {
         "location": "112:4:5:1",
         "lemma": ">aHad",
@@ -478,26 +485,26 @@
     }
   ],
   "metadata": {
-    "status": "needs_review",
+    "status": "complete",
     "verse_count": 4,
     "original_word_count": 15,
     "content_word_count": 10,
     "unique_lemmas": 7,
     "unique_roots": 7,
     "conventions": {
-      "indexing": "One-based consecutive eligible stem index, original QAC word positions retained.",
-      "stem_boundaries": "Aligned literal Uthmani spans; no unnumbered opening basmalah.",
-      "headwords": "Vocalized citation forms; exact corpus keys retained separately.",
-      "meanings": "Occurrence glosses from bilingual WBW and verse contexts; general bilingual meanings are editorial.",
-      "transitivity": "Direct-object licensing in active lexical constructions; copular predicates and prepositional phrases are not direct objects.",
-      "missing_values": "Null for inapplicable or unresolved values; [] for no established broken plural."
+      "indexing": "index runs consecutively over retained stems; word_in_verse keeps the original QAC word position.",
+      "stem_boundaries": "stem_here is the literal Uthmani span of the QAC STEM segment, without attached prefixes or suffixes.",
+      "headwords": "lemma is a vocalized dictionary form; qac.lemma and qac.root keep the raw corpus keys used for counting.",
+      "meanings": "meaning_here glosses the occurrence in context; lemma and root meanings are general editorial summaries.",
+      "transitivity": "A lemma-level classification of direct objects in the active construction; prepositional complements do not count.",
+      "missing_values": "null means inapplicable or not established; [] means no broken plural was established in the consulted sources."
     },
     "frequency_method": {
-      "scope": "All 114 surahs of supplied QAC v0.4",
+      "scope": "All 114 surahs of QAC v0.4; identical raw keys pooled across eligible tags.",
       "eligible_tags": [
         "N",
-        "ADJ",
         "PN",
+        "ADJ",
         "V",
         "T",
         "LOC"
@@ -507,7 +514,7 @@
       "root_types": 1642,
       "repeated_lemma_types": 2779,
       "repeated_root_types": 1247,
-      "grading": "Singleton grade 1; repeated keys ranked by best tied rank against cumulative percentage cutoffs; highest minimum met.",
+      "grading": "Singletons are grade 1. Repeated types are ranked separately for lemmas and roots; top 1, 2, 5, 10, 20, 30, 40 and 60 percent receive grades 10 to 3, others 2; ties share a grade.",
       "minimum_count_by_grade": [
         {
           "grade": 1,
@@ -562,60 +569,61 @@
       ]
     },
     "reading_notes": [
-      "112:1: هُوَ as pronoun of the matter; source also permits a referential pronoun and alternate predicates (p. 616).",
-      "112:2: الصَّمَد has several reported senses; master sought in need selected (p. 615).",
-      "112:4: follows fronted predicate كُفُوًا and delayed subject أَحَدٌ (pp. 617–618).",
-      "112:3:2: contextual gloss adjusted using verse translations and grammatical context.",
-      "112:3:4: contextual gloss adjusted using verse translations and grammatical context.",
-      "Lexical review outstanding: Lane root passages and Darwish surah passages were consulted, but not every individual headword paradigm, morphological weight, plural, diptote judgment or transitivity frame was independently verified against all relevant dictionary cross-references. Treat these editorial fields as provisional; nulls denote inapplicable or unresolved values."
+      "112:1 — The unnumbered opening basmalah is not counted; positions start at قُلْ.",
+      "112:1 — Followed: هُوَ as ضمير الشأن, with اللّٰهُ أَحَدٌ as its خبر. Darwish also allows هُوَ to refer to the One asked about; أَحَدٌ may then be read as خبر of an omitted هُوَ. He also mentions بدل or a second خبر for أَحَدٌ (vol. 10 p. 616; P5774.xhtml).",
+      "Lemma أَحَد — Lane and Darwish (citing Ibn Khalawayh) give its origin as وَحَد. The corpus root أ ح د is retained. Lane records آحَاد and أُحْدَان as plurals but also reports that the word has no plural in this sense.",
+      "112:2:2 — Explanations of الصَّمَدُ include the lord resorted to in needs (followed), the everlasting, one without a hollow and one who takes no food (Darwish vol. 10 p. 615; P5773.xhtml; Lane, art. صمد).",
+      "Lemma كَانَ — An incomplete verb here; its predicate is not a direct object, so it is classified intransitive.",
+      "112:4:2 and 112:4:4 — لَهُ is taken with كُفُوًا (Darwish, citing Abu Hayyan); another analysis makes لَهُ the خبر and كُفُوًا a حال, which Abu Hayyan rejects (vol. 10 pp. 617–618; P5775–P5776.xhtml).",
+      "Lemma كُفُؤ — The supplied text reads كُفُوًا with و; other readings include كُفُؤًا and كُفْئًا (Darwish vol. 10 p. 615; Lane, art. كفأ). The headword is shown with hamzah."
     ],
     "sources": [
       {
         "file": "quran-uthmani.txt",
-        "source": "Tanzil Quran Text (Uthmani, Version 1.1), copyright 2007–2026 Tanzil Project, CC BY 3.0",
-        "use": "Exact aligned words and stem boundaries. # PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================",
-        "url": "https://tanzil.net"
+        "source": "Tanzil Quran Text (Uthmani), Version 1.1. Copyright (C) 2007-2026 Tanzil Project. License: Creative Commons Attribution 3.0. Verbatim copies are permitted; changing the text is not allowed. The source must be indicated with a link to tanzil.net, and the copyright notice reproduced in derived files containing a substantial portion.",
+        "use": "Exact word_here and stem_here text; verse alignment.",
+        "url": "http://tanzil.net"
       },
       {
-        "file": "quranic-corpus-morphology-0.4.txt",
-        "source": "Quranic Arabic Corpus morphology v0.4, Kais Dukes, 2011, GNU GPL",
-        "use": "Raw locations, morphology, lemma and root keys; global counts. # PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Quranic Arabic Corpus (morphology, version 0.4)\n#  Copyright (C) 2011 Kais Dukes\n#  License: GNU General Public License\n#\n#  The Quranic Arabic Corpus includes syntactic and morphological\n#  annotation of the Quran, and builds on the verified Arabic text\n#  distributed by the Tanzil project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies\n#    of this file, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This annotation can be used in any website or application,\n#    provided its source (the Quranic Arabic Corpus) is clearly\n#    indicated, and a link is made to http://corpus.quran.com to enable\n#    users to keep track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies\n#    of the text, and shall be reproduced appropriately in all works\n#    derived from or containing substantial portion of this file.\n#\n#  Please check updates at: http://corpus.quran.com/download\n# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, version 1.0.2)\n#  Copyright (C) 2008-2009 Tanzil.info\n#  License: Creative Commons BY-ND 3.0 Unported\n#\n#  This copy of quran text is carefully produced, highly\n#  verified and continuously monitored by a group of specialists\n#  at Tanzil project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies\n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This quran text can be used in any website or application,\n#    provided its source (Tanzil.info) is clearly indicated, and\n#    a link is made to http://tanzil.info to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies\n#    of the text, and shall be reproduced appropriately in all files\n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.info/updates/\n#\n#====================================================================",
+        "file": "quranic-corpus-morphology-0_4.txt",
+        "source": "Quranic Arabic Corpus, morphology version 0.4. Copyright (C) 2011 Kais Dukes. License: GNU General Public License. Verbatim copies are permitted; changing the file is not allowed. Built on the Tanzil Uthmani text 1.0.2 (Copyright (C) 2008-2009 Tanzil.info, CC BY-ND 3.0, http://tanzil.info).",
+        "use": "Locations, segmentation, POS, inflection, lemma and root keys, and all frequency counts.",
         "url": "http://corpus.quran.com"
       },
       {
-        "file": "wbw.en.json",
-        "source": "Supplied English word-by-word data",
-        "use": "Position-aligned contextual glosses",
+        "file": "wbw_en.json",
+        "source": "English word-by-word Quran data; the file states no author or edition.",
+        "use": "Starting point for English occurrence glosses, 112:1–4.",
         "url": null
       },
       {
-        "file": "wbw.ur.json",
-        "source": "Supplied Urdu word-by-word data",
-        "use": "Position-aligned contextual glosses",
+        "file": "wbw_ur.json",
+        "source": "Urdu word-by-word Quran data; the file states no author or edition.",
+        "use": "Starting point for Urdu occurrence glosses, 112:1–4.",
         "url": null
       },
       {
-        "file": "en.sahih.txt",
-        "source": "Saheeh International",
-        "use": "Full verse context",
-        "url": null
+        "file": "en_sahih.txt",
+        "source": "Saheeh International English translation (ID en.sahih), last update 24 April 2011, via Tanzil.net.",
+        "use": "Full-verse context, 112:1–4.",
+        "url": "http://tanzil.net"
       },
       {
-        "file": "ur.jalandhry.txt",
-        "source": "Fateh Muhammad Jalandhry",
-        "use": "Full Urdu verse context",
-        "url": null
+        "file": "ur_jalandhry.txt",
+        "source": "Fateh Muhammad Jalandhry Urdu translation (ID ur.jalandhry), last update 24 December 2010, via Tanzil.net.",
+        "use": "Full-verse context and Urdu word choice, 112:1–4.",
+        "url": "http://tanzil.net"
       },
       {
-        "file": "Lane's Lexicon.txt",
-        "source": "Edward William Lane, An Arabic-English Lexicon, text conversion by Naveed Ul Islam; CC BY-SA 3.0 US",
-        "use": "Root-entry consultation; lexical glosses and selected paradigms; incomplete cross-reference audit",
+        "file": "Lane_s_Lexicon.txt",
+        "source": "Edward William Lane, An Arabic-English Lexicon; text version by Naveed Ul Islam from the Perseus collection. License: CC BY-SA 3.0 United States (http://creativecommons.org/licenses/by-sa/3.0/us/).",
+        "use": "Entries for the surah's roots (under art. قول, اله, احد, صمد, ولد, كون, كفأ): senses, verb forms, constructions and plurals. English and Urdu headword glosses are editorial summaries.",
         "url": "http://www.perseus.tufts.edu/hopper/collection?collection=Perseus:corpus:perseus,work,Lane,%20An%20Arabic-English%20Lexicon"
       },
       {
-        "file": "I'rab al-Qur'an wa Bayanuhu.epub",
-        "source": "Muḥyī al-Dīn Darwīsh, إعراب القرآن وبيانه, vol. 10",
-        "use": "Surah heading, syntax and lexical observations; EPUB spine xhtml/P5772.xhtml–P5779.xhtml (filenames, not printed page numbers)",
+        "file": "I_rab_al-Qur_an_wa_Bayanuhu.epub",
+        "source": "محيي الدين درويش، إعراب القرآن وبيانه، الطبعة الرابعة، 1415 هـ؛ دار الإرشاد (حمص)، دار اليمامة ودار ابن كثير (دمشق، بيروت).",
+        "use": "Vol. 10 pp. 614–618 (P5772–P5776.xhtml) for al-Ikhlas.",
         "url": null
       }
     ]

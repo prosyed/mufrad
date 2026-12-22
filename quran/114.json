@@ -30,12 +30,12 @@
       },
       "meaning_here": {
         "en": "Say",
-        "ur": "کہہ دیجئے"
+        "ur": "کہہ دیجیے"
       },
-      "lemma_meaning_en": "to say, speak",
+      "lemma_meaning_en": "to say, to speak",
       "lemma_meaning_ur": "کہنا، بولنا",
-      "root_meaning_en": "speech, saying",
-      "root_meaning_ur": "قول، گفتگو",
+      "root_meaning_en": "speech, saying, utterance",
+      "root_meaning_ur": "بات، قول، گفتار",
       "lemma_frequency": {
         "count": 1618,
         "grade": 10
@@ -44,7 +44,7 @@
         "count": 1722,
         "grade": 10
       },
-      "syntactic_role_en": "Imperative with implicit second-person subject, introducing the quoted supplication.",
+      "syntactic_role_en": "Imperative verb with the implied subject أَنْتَ. The clause beginning with أَعُوذُ is its مقول القول, serving as direct object.",
       "qac": {
         "location": "114:1:1:1",
         "lemma": "qaAla",
@@ -74,17 +74,17 @@
         "weak_type": "hollow_w",
         "form_i_vowels": "a~u",
         "imperfect": "يَعُوذُ",
-        "verbal_noun": "عِيَاذ",
+        "verbal_noun": "عَوْذ",
         "transitivity": "intransitive"
       },
       "meaning_here": {
         "en": "I seek refuge",
-        "ur": "میں پناہ چاہتا ہوں"
+        "ur": "میں پناہ مانگتا ہوں"
       },
-      "lemma_meaning_en": "to seek refuge",
-      "lemma_meaning_ur": "پناہ مانگنا",
-      "root_meaning_en": "refuge, protection",
-      "root_meaning_ur": "پناہ، حفاظت",
+      "lemma_meaning_en": "to seek refuge, to seek protection",
+      "lemma_meaning_ur": "پناہ مانگنا، پناہ لینا",
+      "root_meaning_en": "refuge, protection, seeking shelter",
+      "root_meaning_ur": "پناہ، حفاظت، التجا",
       "lemma_frequency": {
         "count": 10,
         "grade": 5
@@ -93,7 +93,7 @@
         "count": 17,
         "grade": 4
       },
-      "syntactic_role_en": "Verb of the quoted speech, with implicit first-person subject.",
+      "syntactic_role_en": "Indicative verb with the implied subject أَنَا, opening the clause quoted after قُلْ. Both بِرَبِّ and مِنْ شَرِّ attach to it.",
       "qac": {
         "location": "114:1:2:1",
         "lemma": "Eu*o",
@@ -118,10 +118,12 @@
       "lemma_qualities": {
         "derivation": "lexical_noun",
         "pattern": "فَعْل",
-        "base_verb": null,
-        "base_verb_form": null,
+        "base_verb": "رَبَّ",
+        "base_verb_form": "I",
         "broken_plurals": [
-          "أَرْبَاب"
+          "أَرْبَاب",
+          "رُبُوب",
+          "رِبَاب"
         ],
         "is_diptote": false
       },
@@ -129,10 +131,10 @@
         "en": "in the Lord",
         "ur": "رب کی"
       },
-      "lemma_meaning_en": "lord, master, sustainer",
+      "lemma_meaning_en": "lord, owner, sustainer",
       "lemma_meaning_ur": "رب، مالک، پروردگار",
-      "root_meaning_en": "lordship, nurture",
-      "root_meaning_ur": "ربوبیت، پرورش",
+      "root_meaning_en": "lordship, ownership, nurturing",
+      "root_meaning_ur": "ربوبیت، ملکیت، پرورش",
       "lemma_frequency": {
         "count": 975,
         "grade": 10
@@ -141,7 +143,7 @@
         "count": 980,
         "grade": 10
       },
-      "syntactic_role_en": "Genitive after بِ, governed by أَعُوذُ and governing ٱلنَّاسِ.",
+      "syntactic_role_en": "Genitive after the attached preposition بِ, with the phrase attaching to أَعُوذُ. It heads an إضافة with النَّاسِ.",
       "qac": {
         "location": "114:1:3:2",
         "lemma": "rab~",
@@ -173,12 +175,12 @@
       },
       "meaning_here": {
         "en": "of mankind",
-        "ur": "انسانوں کے"
+        "ur": "لوگوں کے"
       },
       "lemma_meaning_en": "people, mankind",
       "lemma_meaning_ur": "لوگ، انسان",
-      "root_meaning_en": "humanity, companionship",
-      "root_meaning_ur": "انسانیت، انس",
+      "root_meaning_en": "people; swaying, moving to and fro",
+      "root_meaning_ur": "لوگ؛ ہلنا، جھولنا",
       "lemma_frequency": {
         "count": 241,
         "grade": 9
@@ -187,7 +189,7 @@
         "count": 241,
         "grade": 8
       },
-      "syntactic_role_en": "Genitive complement of رَبِّ.",
+      "syntactic_role_en": "مضاف إليه after رَبِّ.",
       "qac": {
         "location": "114:1:4:2",
         "lemma": "n~aAs",
@@ -212,21 +214,22 @@
       "lemma_qualities": {
         "derivation": "lexical_noun",
         "pattern": "فَعِل",
-        "base_verb": null,
-        "base_verb_form": null,
+        "base_verb": "مَلَكَ",
+        "base_verb_form": "I",
         "broken_plurals": [
-          "مُلُوك"
+          "مُلُوك",
+          "أَمْلَاك"
         ],
         "is_diptote": false
       },
       "meaning_here": {
-        "en": "The King",
+        "en": "the King",
         "ur": "بادشاہ"
       },
-      "lemma_meaning_en": "king, sovereign",
+      "lemma_meaning_en": "king, sovereign, ruler",
       "lemma_meaning_ur": "بادشاہ، فرمانروا",
-      "root_meaning_en": "ownership, sovereignty",
-      "root_meaning_ur": "ملکیت، بادشاہی",
+      "root_meaning_en": "possession, authority, sovereignty",
+      "root_meaning_ur": "ملکیت، اختیار، اقتدار",
       "lemma_frequency": {
         "count": 15,
         "grade": 6
@@ -235,7 +238,7 @@
         "count": 206,
         "grade": 8
       },
-      "syntactic_role_en": "Genitive apposition to رَبِّ, governing ٱلنَّاسِ.",
+      "syntactic_role_en": "Genitive in apposition to رَبِّ, analysed as a بدل, صفة or عطف بيان. It heads an إضافة with النَّاسِ.",
       "qac": {
         "location": "114:2:1:1",
         "lemma": "malik",
@@ -267,12 +270,12 @@
       },
       "meaning_here": {
         "en": "of mankind",
-        "ur": "انسانوں کے"
+        "ur": "لوگوں کے"
       },
       "lemma_meaning_en": "people, mankind",
       "lemma_meaning_ur": "لوگ، انسان",
-      "root_meaning_en": "humanity, companionship",
-      "root_meaning_ur": "انسانیت، انس",
+      "root_meaning_en": "people; swaying, moving to and fro",
+      "root_meaning_ur": "لوگ؛ ہلنا، جھولنا",
       "lemma_frequency": {
         "count": 241,
         "grade": 9
@@ -281,7 +284,7 @@
         "count": 241,
         "grade": 8
       },
-      "syntactic_role_en": "Genitive complement of مَلِكِ.",
+      "syntactic_role_en": "مضاف إليه after مَلِكِ. The noun is repeated instead of being replaced by a pronoun, which adds clarity.",
       "qac": {
         "location": "114:2:2:2",
         "lemma": "n~aAs",
@@ -294,7 +297,7 @@
       "word_in_verse": 1,
       "word_here": "إِلَـٰهِ",
       "stem_here": "إِلَـٰهِ",
-      "lemma": "إِلٰه",
+      "lemma": "إِلَٰه",
       "root": "أ ل ه",
       "pos": "noun",
       "morphology_here": {
@@ -306,21 +309,21 @@
       "lemma_qualities": {
         "derivation": "lexical_noun",
         "pattern": "فِعَال",
-        "base_verb": null,
-        "base_verb_form": null,
+        "base_verb": "أَلَهَ",
+        "base_verb_form": "I",
         "broken_plurals": [
           "آلِهَة"
         ],
         "is_diptote": false
       },
       "meaning_here": {
-        "en": "The God",
-        "ur": "الٰہ کی"
+        "en": "the God",
+        "ur": "معبود"
       },
-      "lemma_meaning_en": "god, deity",
+      "lemma_meaning_en": "god, deity, object of worship",
       "lemma_meaning_ur": "معبود، خدا",
-      "root_meaning_en": "deity, worship",
-      "root_meaning_ur": "معبود، عبادت",
+      "root_meaning_en": "worship, deity, godhood",
+      "root_meaning_ur": "عبادت، معبود، الوہیت",
       "lemma_frequency": {
         "count": 147,
         "grade": 9
@@ -329,7 +332,7 @@
         "count": 2851,
         "grade": 10
       },
-      "syntactic_role_en": "Genitive apposition to رَبِّ, governing ٱلنَّاسِ.",
+      "syntactic_role_en": "Genitive, parallel to مَلِكِ as a further بدل, صفة or عطف بيان of رَبِّ. It heads an إضافة with النَّاسِ.",
       "qac": {
         "location": "114:3:1:1",
         "lemma": "<ila`h",
@@ -361,12 +364,12 @@
       },
       "meaning_here": {
         "en": "of mankind",
-        "ur": "انسانوں کے"
+        "ur": "لوگوں کے"
       },
       "lemma_meaning_en": "people, mankind",
       "lemma_meaning_ur": "لوگ، انسان",
-      "root_meaning_en": "humanity, companionship",
-      "root_meaning_ur": "انسانیت، انس",
+      "root_meaning_en": "people; swaying, moving to and fro",
+      "root_meaning_ur": "لوگ؛ ہلنا، جھولنا",
       "lemma_frequency": {
         "count": 241,
         "grade": 9
@@ -375,7 +378,7 @@
         "count": 241,
         "grade": 8
       },
-      "syntactic_role_en": "Genitive complement of إِلَٰهِ.",
+      "syntactic_role_en": "مضاف إليه after إِلَٰهِ, again naming the people explicitly.",
       "qac": {
         "location": "114:3:2:2",
         "lemma": "n~aAs",
@@ -398,23 +401,25 @@
         "construct": true
       },
       "lemma_qualities": {
-        "derivation": "lexical_noun",
+        "derivation": "verbal_noun",
         "pattern": "فَعْل",
-        "base_verb": null,
-        "base_verb_form": null,
+        "base_verb": "شَرَّ",
+        "base_verb_form": "I",
         "broken_plurals": [
-          "شُرُور"
+          "شُرُور",
+          "أَشْرَار",
+          "شِرَار"
         ],
         "is_diptote": false
       },
       "meaning_here": {
         "en": "the evil",
-        "ur": "شر"
+        "ur": "برائی"
       },
-      "lemma_meaning_en": "evil, harm",
-      "lemma_meaning_ur": "شر، برائی",
-      "root_meaning_en": "evil, harm",
-      "root_meaning_ur": "شر، نقصان",
+      "lemma_meaning_en": "evil, harm, wickedness",
+      "lemma_meaning_ur": "برائی، شر، بدی",
+      "root_meaning_en": "evil, wickedness, flying sparks",
+      "root_meaning_ur": "برائی، شرارت، چنگاریاں",
       "lemma_frequency": {
         "count": 30,
         "grade": 6
@@ -423,7 +428,7 @@
         "count": 31,
         "grade": 5
       },
-      "syntactic_role_en": "Genitive after مِنْ, governed by أَعُوذُ; construct head.",
+      "syntactic_role_en": "Genitive after مِنْ; the phrase attaches to أَعُوذُ in 114:1. It heads an إضافة with الْوَسْوَاسِ.",
       "qac": {
         "location": "114:4:2:1",
         "lemma": "$ar~",
@@ -455,12 +460,12 @@
       },
       "meaning_here": {
         "en": "of the whisperer",
-        "ur": "وسوسہ ڈالنے والے"
+        "ur": "وسوسہ ڈالنے والے کی"
       },
-      "lemma_meaning_en": "whisperer, insinuation",
-      "lemma_meaning_ur": "وسوسہ ڈالنے والا، وسوسہ",
-      "root_meaning_en": "whispering, insinuation",
-      "root_meaning_ur": "وسوسہ، سرگوشی",
+      "lemma_meaning_en": "whispering of evil, evil suggestion; the whisperer",
+      "lemma_meaning_ur": "وسوسہ، وسوسہ ڈالنے والا",
+      "root_meaning_en": "whispering, faint sound, evil suggestion",
+      "root_meaning_ur": "سرگوشی، دھیمی آواز، وسوسہ",
       "lemma_frequency": {
         "count": 1,
         "grade": 1
@@ -469,7 +474,7 @@
         "count": 5,
         "grade": 3
       },
-      "syntactic_role_en": "Genitive complement of شَرِّ.",
+      "syntactic_role_en": "مضاف إليه after شَرِّ. The noun for evil whispering here denotes the whisperer, and الْخَنَّاسِ describes it.",
       "qac": {
         "location": "114:4:3:2",
         "lemma": "wasowaAs",
@@ -482,7 +487,7 @@
       "word_in_verse": 4,
       "word_here": "ٱلْخَنَّاسِ",
       "stem_here": "خَنَّاسِ",
-      "lemma": "خَنَّاس",
+      "lemma": "خَنَّاس",
       "root": "خ ن س",
       "pos": "adjective",
       "morphology_here": {
@@ -493,20 +498,20 @@
       },
       "lemma_qualities": {
         "derivation": "intensive_adjective",
-        "pattern": "فَعَّال",
+        "pattern": "فَعَّال",
         "base_verb": "خَنَسَ",
         "base_verb_form": "I",
         "broken_plurals": [],
         "is_diptote": false
       },
       "meaning_here": {
-        "en": "the retreating one",
-        "ur": "بار بار پیچھے ہٹنے والا"
+        "en": "who draws back",
+        "ur": "پیچھے ہٹ جانے والے کی"
       },
-      "lemma_meaning_en": "one who repeatedly withdraws",
-      "lemma_meaning_ur": "بار بار پیچھے ہٹنے والا",
-      "root_meaning_en": "receding, hiding",
-      "root_meaning_ur": "پیچھے ہٹنا، چھپنا",
+      "lemma_meaning_en": "one who repeatedly draws back or hides",
+      "lemma_meaning_ur": "بار بار پیچھے ہٹنے اور چھپنے والا",
+      "root_meaning_en": "drawing back, retreating, hiding",
+      "root_meaning_ur": "پیچھے ہٹنا، سمٹنا، چھپنا",
       "lemma_frequency": {
         "count": 1,
         "grade": 1
@@ -515,7 +520,7 @@
         "count": 2,
         "grade": 2
       },
-      "syntactic_role_en": "Adjective of ٱلْوَسْوَاسِ.",
+      "syntactic_role_en": "صفة of الْوَسْوَاسِ, agreeing with it in the genitive and in definiteness.",
       "qac": {
         "location": "114:4:4:2",
         "lemma": "xan~aAs",
@@ -542,20 +547,20 @@
       "lemma_qualities": {
         "form": "QI",
         "root_class": "weak",
-        "weak_type": null,
+        "weak_type": "double_separated",
         "form_i_vowels": null,
         "imperfect": "يُوَسْوِسُ",
         "verbal_noun": "وَسْوَسَة",
-        "transitivity": "intransitive"
+        "transitivity": "ambitransitive"
       },
       "meaning_here": {
         "en": "whispers",
         "ur": "وسوسہ ڈالتا ہے"
       },
-      "lemma_meaning_en": "to whisper, insinuate",
-      "lemma_meaning_ur": "وسوسہ ڈالنا",
-      "root_meaning_en": "whispering, insinuation",
-      "root_meaning_ur": "وسوسہ، سرگوشی",
+      "lemma_meaning_en": "to whisper, to suggest evil",
+      "lemma_meaning_ur": "وسوسہ ڈالنا، سرگوشی کرنا",
+      "root_meaning_en": "whispering, faint sound, evil suggestion",
+      "root_meaning_ur": "سرگوشی، دھیمی آواز، وسوسہ",
       "lemma_frequency": {
         "count": 4,
         "grade": 3
@@ -564,7 +569,7 @@
         "count": 5,
         "grade": 3
       },
-      "syntactic_role_en": "Verb in the relative clause describing ٱلْوَسْوَاسِ; فِي صُدُورِ specifies where the whispering occurs.",
+      "syntactic_role_en": "Indicative verb of the صلة clause after الَّذِي, a نعت of الْوَسْوَاسِ. Its implied subject هُوَ refers back to الَّذِي, and فِي صُدُورِ attaches to it.",
       "qac": {
         "location": "114:5:2:1",
         "lemma": "wasowasa",
@@ -600,10 +605,10 @@
         "en": "the breasts",
         "ur": "سینوں"
       },
-      "lemma_meaning_en": "breast, forefront",
+      "lemma_meaning_en": "breast, chest; front part",
       "lemma_meaning_ur": "سینہ، اگلا حصہ",
-      "root_meaning_en": "breast, front, going forth",
-      "root_meaning_ur": "سینہ، سامنے، روانگی",
+      "root_meaning_en": "chest, front part, issuing forth",
+      "root_meaning_ur": "سینہ، اگلا حصہ، صادر ہونا",
       "lemma_frequency": {
         "count": 44,
         "grade": 7
@@ -612,7 +617,7 @@
         "count": 46,
         "grade": 6
       },
-      "syntactic_role_en": "Genitive after فِي, dependent on يُوَسْوِسُ and governing ٱلنَّاسِ.",
+      "syntactic_role_en": "Genitive after فِي, with the phrase attaching to يُوَسْوِسُ. It heads an إضافة with النَّاسِ.",
       "qac": {
         "location": "114:5:4:1",
         "lemma": "Sador",
@@ -644,12 +649,12 @@
       },
       "meaning_here": {
         "en": "of mankind",
-        "ur": "انسانوں کے"
+        "ur": "لوگوں کے"
       },
       "lemma_meaning_en": "people, mankind",
       "lemma_meaning_ur": "لوگ، انسان",
-      "root_meaning_en": "humanity, companionship",
-      "root_meaning_ur": "انسانیت، انس",
+      "root_meaning_en": "people; swaying, moving to and fro",
+      "root_meaning_ur": "لوگ؛ ہلنا، جھولنا",
       "lemma_frequency": {
         "count": 241,
         "grade": 9
@@ -658,7 +663,7 @@
         "count": 241,
         "grade": 8
       },
-      "syntactic_role_en": "Genitive complement of صُدُورِ.",
+      "syntactic_role_en": "مضاف إليه after صُدُورِ.",
       "qac": {
         "location": "114:5:5:2",
         "lemma": "n~aAs",
@@ -671,7 +676,7 @@
       "word_in_verse": 2,
       "word_here": "ٱلْجِنَّةِ",
       "stem_here": "جِنَّةِ",
-      "lemma": "جِنَّة",
+      "lemma": "جِنَّة",
       "root": "ج ن ن",
       "pos": "noun",
       "morphology_here": {
@@ -690,12 +695,12 @@
       },
       "meaning_here": {
         "en": "the jinn",
-        "ur": "جنوں میں"
+        "ur": "جنّات"
       },
-      "lemma_meaning_en": "jinn",
-      "lemma_meaning_ur": "جن",
-      "root_meaning_en": "concealment, covering",
-      "root_meaning_ur": "چھپانا، پردہ",
+      "lemma_meaning_en": "the jinn; madness",
+      "lemma_meaning_ur": "جنّات، دیوانگی",
+      "root_meaning_en": "concealment, covering, the unseen",
+      "root_meaning_ur": "چھپانا، ڈھانپنا، پوشیدگی",
       "lemma_frequency": {
         "count": 10,
         "grade": 5
@@ -704,7 +709,7 @@
         "count": 201,
         "grade": 8
       },
-      "syntactic_role_en": "Genitive after مِنْ, explaining the kinds of whisperer.",
+      "syntactic_role_en": "Genitive after مِنَ. The phrase explains who the one referred to by الَّذِي يُوَسْوِسُ may be; it can also be read as attaching to يُوَسْوِسُ to mark the source.",
       "qac": {
         "location": "114:6:2:2",
         "lemma": "jin~ap",
@@ -735,13 +740,13 @@
         "is_diptote": false
       },
       "meaning_here": {
-        "en": "and men",
-        "ur": "اور انسانوں میں"
+        "en": "and mankind",
+        "ur": "اور انسان"
       },
       "lemma_meaning_en": "people, mankind",
       "lemma_meaning_ur": "لوگ، انسان",
-      "root_meaning_en": "humanity, companionship",
-      "root_meaning_ur": "انسانیت، انس",
+      "root_meaning_en": "people; swaying, moving to and fro",
+      "root_meaning_ur": "لوگ؛ ہلنا، جھولنا",
       "lemma_frequency": {
         "count": 241,
         "grade": 9
@@ -750,7 +755,7 @@
         "count": 241,
         "grade": 8
       },
-      "syntactic_role_en": "Coordinated genitive with ٱلْجِنَّةِ, the other kind of whisperer.",
+      "syntactic_role_en": "Coordinated by the attached وَ with الْجِنَّةِ, so it is genitive.",
       "qac": {
         "location": "114:6:3:3",
         "lemma": "n~aAs",
@@ -759,26 +764,26 @@
     }
   ],
   "metadata": {
-    "status": "needs_review",
+    "status": "complete",
     "verse_count": 6,
     "original_word_count": 20,
     "content_word_count": 16,
     "unique_lemmas": 12,
     "unique_roots": 11,
     "conventions": {
-      "indexing": "One-based consecutive eligible stem index, original QAC word positions retained.",
-      "stem_boundaries": "Aligned literal Uthmani spans; no unnumbered opening basmalah.",
-      "headwords": "Vocalized citation forms; exact corpus keys retained separately.",
-      "meanings": "Occurrence glosses from bilingual WBW and verse contexts; general bilingual meanings are editorial.",
-      "transitivity": "Direct-object licensing in active lexical constructions; copular predicates and prepositional phrases are not direct objects.",
-      "missing_values": "Null for inapplicable or unresolved values; [] for no established broken plural."
+      "indexing": "index runs consecutively over retained stems; word_in_verse keeps the original QAC word position.",
+      "stem_boundaries": "stem_here is the literal Uthmani span of the QAC STEM segment, without attached prefixes or suffixes.",
+      "headwords": "lemma is a vocalized dictionary form; qac.lemma and qac.root keep the raw corpus keys used for counting.",
+      "meanings": "meaning_here glosses the occurrence in context; lemma and root meanings are general editorial summaries.",
+      "transitivity": "A lemma-level classification of direct objects in the active construction; prepositional complements do not count.",
+      "missing_values": "null means inapplicable or not established; [] means no broken plural was established in the consulted sources."
     },
     "frequency_method": {
-      "scope": "All 114 surahs of supplied QAC v0.4",
+      "scope": "All 114 surahs of QAC v0.4; identical raw keys pooled across eligible tags.",
       "eligible_tags": [
         "N",
-        "ADJ",
         "PN",
+        "ADJ",
         "V",
         "T",
         "LOC"
@@ -788,7 +793,7 @@
       "root_types": 1642,
       "repeated_lemma_types": 2779,
       "repeated_root_types": 1247,
-      "grading": "Singleton grade 1; repeated keys ranked by best tied rank against cumulative percentage cutoffs; highest minimum met.",
+      "grading": "Singletons are grade 1. Repeated types are ranked separately for lemmas and roots; top 1, 2, 5, 10, 20, 30, 40 and 60 percent receive grades 10 to 3, others 2; ties share a grade.",
       "minimum_count_by_grade": [
         {
           "grade": 1,
@@ -843,58 +848,62 @@
       ]
     },
     "reading_notes": [
-      "114:2–3: apposition selected; adjective and explanatory apposition are also possible (p. 625).",
-      "114:6: explanatory مِنْ selected; source gives other attachments and partitive reading (p. 625).",
-      "114:4:4: contextual gloss adjusted using verse translations and grammatical context.",
-      "Lexical review outstanding: Lane root passages and Darwish surah passages were consulted, but not every individual headword paradigm, morphological weight, plural, diptote judgment or transitivity frame was independently verified against all relevant dictionary cross-references. Treat these editorial fields as provisional; nulls denote inapplicable or unresolved values."
+      "114:1 — The unnumbered opening basmalah is not counted; positions start at قُلْ.",
+      "Lemma نَاس — Sibawayh and al-Farra’ derive it from أ ن س (original أُنَاس), al-Kisa’i from ن و س (Darwish vol. 1 p. 30; P27.xhtml). The corpus root ن و س is retained and used for counting; pattern and base_verb are null.",
+      "114:2–3 — مَلِكِ and إِلَٰهِ may each be a بدل, صفة or عطف بيان (Darwish vol. 10 p. 625; P5783.xhtml).",
+      "114:4:3 — Darwish reads الْوَسْوَاسِ as a noun meaning وَسْوَسَة applied to the whisperer, or with ذُو understood (vol. 10 p. 624; P5782.xhtml). Lane also records the sense of the devil.",
+      "114:4:4 — The Urdu word gloss “بار بار پلٹ کر آنے والے کے” stresses returning; it was replaced with a gloss for drawing back, following Lane and Darwish (vol. 10 pp. 624–625).",
+      "114:5 — الَّذِي is followed as a genitive نعت; it may also be read as nominative or accusative of censure, which would change its link to الْوَسْوَاسِ (Darwish vol. 10 p. 625, citing al-Kashshaf).",
+      "Lemma وَسْوَسَ — Usually intransitive with a preposition (7:20, 20:120), but Lane also records a direct object; classified ambitransitive. Its two radical wāws make it weak; double_separated is a schema choice, since grammarians usually call the verb a reduplicated quadriliteral.",
+      "114:6 — مِنْ may explain الَّذِي يُوَسْوِسُ, mark the source and attach to يُوَسْوِسُ, or be partitive; some take the phrase as explaining النَّاسِ in 114:5 (Darwish vol. 10 p. 625; Lane, art. نوس)."
     ],
     "sources": [
       {
         "file": "quran-uthmani.txt",
-        "source": "Tanzil Quran Text (Uthmani, Version 1.1), copyright 2007–2026 Tanzil Project, CC BY 3.0",
-        "use": "Exact aligned words and stem boundaries. # PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================",
-        "url": "https://tanzil.net"
+        "source": "Tanzil Quran Text (Uthmani), Version 1.1. Copyright (C) 2007-2026 Tanzil Project. License: Creative Commons Attribution 3.0. Verbatim copies are permitted; changing the text is not allowed. The source must be indicated with a link to tanzil.net, and the copyright notice reproduced in derived files containing a substantial portion.",
+        "use": "Exact word_here and stem_here text; verse alignment.",
+        "url": "http://tanzil.net"
       },
       {
-        "file": "quranic-corpus-morphology-0.4.txt",
-        "source": "Quranic Arabic Corpus morphology v0.4, Kais Dukes, 2011, GNU GPL",
-        "use": "Raw locations, morphology, lemma and root keys; global counts. # PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Quranic Arabic Corpus (morphology, version 0.4)\n#  Copyright (C) 2011 Kais Dukes\n#  License: GNU General Public License\n#\n#  The Quranic Arabic Corpus includes syntactic and morphological\n#  annotation of the Quran, and builds on the verified Arabic text\n#  distributed by the Tanzil project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies\n#    of this file, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This annotation can be used in any website or application,\n#    provided its source (the Quranic Arabic Corpus) is clearly\n#    indicated, and a link is made to http://corpus.quran.com to enable\n#    users to keep track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies\n#    of the text, and shall be reproduced appropriately in all works\n#    derived from or containing substantial portion of this file.\n#\n#  Please check updates at: http://corpus.quran.com/download\n# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, version 1.0.2)\n#  Copyright (C) 2008-2009 Tanzil.info\n#  License: Creative Commons BY-ND 3.0 Unported\n#\n#  This copy of quran text is carefully produced, highly\n#  verified and continuously monitored by a group of specialists\n#  at Tanzil project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies\n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This quran text can be used in any website or application,\n#    provided its source (Tanzil.info) is clearly indicated, and\n#    a link is made to http://tanzil.info to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies\n#    of the text, and shall be reproduced appropriately in all files\n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.info/updates/\n#\n#====================================================================",
+        "file": "quranic-corpus-morphology-0_4.txt",
+        "source": "Quranic Arabic Corpus, morphology version 0.4. Copyright (C) 2011 Kais Dukes. License: GNU General Public License. Verbatim copies are permitted; changing the file is not allowed. Built on the Tanzil Uthmani text 1.0.2 (Copyright (C) 2008-2009 Tanzil.info, CC BY-ND 3.0, http://tanzil.info).",
+        "use": "Locations, segmentation, POS, inflection, lemma and root keys, and all frequency counts.",
         "url": "http://corpus.quran.com"
       },
       {
-        "file": "wbw.en.json",
-        "source": "Supplied English word-by-word data",
-        "use": "Position-aligned contextual glosses",
+        "file": "wbw_en.json",
+        "source": "English word-by-word Quran data; the file states no author or edition.",
+        "use": "Starting point for English occurrence glosses, 114:1–6.",
         "url": null
       },
       {
-        "file": "wbw.ur.json",
-        "source": "Supplied Urdu word-by-word data",
-        "use": "Position-aligned contextual glosses",
+        "file": "wbw_ur.json",
+        "source": "Urdu word-by-word Quran data; the file states no author or edition.",
+        "use": "Starting point for Urdu occurrence glosses, 114:1–6.",
         "url": null
       },
       {
-        "file": "en.sahih.txt",
-        "source": "Saheeh International",
-        "use": "Full verse context",
-        "url": null
+        "file": "en_sahih.txt",
+        "source": "Saheeh International English translation (ID en.sahih), last update 24 April 2011, via Tanzil.net.",
+        "use": "Full-verse context, 114:1–6.",
+        "url": "http://tanzil.net"
       },
       {
-        "file": "ur.jalandhry.txt",
-        "source": "Fateh Muhammad Jalandhry",
-        "use": "Full Urdu verse context",
-        "url": null
+        "file": "ur_jalandhry.txt",
+        "source": "Fateh Muhammad Jalandhry Urdu translation (ID ur.jalandhry), last update 24 December 2010, via Tanzil.net.",
+        "use": "Full-verse context and Urdu word choice, 114:1–6.",
+        "url": "http://tanzil.net"
       },
       {
-        "file": "Lane's Lexicon.txt",
-        "source": "Edward William Lane, An Arabic-English Lexicon, text conversion by Naveed Ul Islam; CC BY-SA 3.0 US",
-        "use": "Root-entry consultation; lexical glosses and selected paradigms; incomplete cross-reference audit",
+        "file": "Lane_s_Lexicon.txt",
+        "source": "Edward William Lane, An Arabic-English Lexicon; text version by Naveed Ul Islam from the Perseus collection. License: CC BY-SA 3.0 United States (http://creativecommons.org/licenses/by-sa/3.0/us/).",
+        "use": "Entries for the surah's roots (under art. قول, عوذ, رب, نوس, انس, ملك, اله, شر, وس, خنس, صدر, جن): senses, verb forms, constructions and plurals. English and Urdu headword glosses are editorial summaries.",
         "url": "http://www.perseus.tufts.edu/hopper/collection?collection=Perseus:corpus:perseus,work,Lane,%20An%20Arabic-English%20Lexicon"
       },
       {
-        "file": "I'rab al-Qur'an wa Bayanuhu.epub",
-        "source": "Muḥyī al-Dīn Darwīsh, إعراب القرآن وبيانه, vol. 10",
-        "use": "Surah heading, syntax and lexical observations; EPUB spine xhtml/P5782.xhtml–P5784.xhtml (filenames, not printed page numbers)",
+        "file": "I_rab_al-Qur_an_wa_Bayanuhu.epub",
+        "source": "محيي الدين درويش، إعراب القرآن وبيانه، الطبعة الرابعة، 1415 هـ؛ دار الإرشاد (حمص)، دار اليمامة ودار ابن كثير (دمشق، بيروت).",
+        "use": "Vol. 10 pp. 624–625 (P5782–P5783.xhtml) for al-Nas; vol. 1 p. 7 (P4.xhtml) for أعوذ; vol. 1 p. 30 (P27.xhtml) for الناس; vol. 1 pp. 13–14 (P10–P11.xhtml) for رب and the plurals of ملك.",
         "url": null
       }
     ]

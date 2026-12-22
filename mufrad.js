@@ -1,4 +1,4 @@
-const wheelSurahs = [ "1. Al Fatihah", "2. Al Baqarah", "3. Ali 'Imran", "4. An Nisa", "5. Al Ma'idah", "6. Al An'am", "7. Al A'raf", "8. Al Anfal", "9. At Tawbah", "10. Yunus", "11. Hud", "12. Yusuf", "13. Ar Ra'd", "14. Ibrahim", "15. Al Hijr", "16. An Nahl", "17. Al Isra", "18. Al Kahf", "19. Maryam", "20. Ta Ha", "21. Al Anbiya", "22. Al Hajj", "23. Al Mu'minun", "24. An Nur", "25. Al Furqan", "26. Ash Shu'ara", "27. An Naml", "28. Al Qasas", "29. Al 'Ankabut", "30. Ar Rum", "31. Luqman", "32. As Sajdah", "33. Al Ahzab", "34. Saba", "35. Fatir", "36. Ya Sin", "37. As Saffat", "38. Sad", "39. Az Zumar", "40. Ghafir", "41. Fussilat", "42. Ash Shura", "43. Az Zukhruf", "44. Ad Dukhan", "45. Al Jathiyah", "46. Al Ahqaf", "47. Muhammad", "48. Al Fath", "49. Al Hujurat", "50. Qaf", "51. Adh Dhariyat", "52. At Tur", "53. An Najm", "54. Al Qamar", "55. Ar Rahman", "56. Al Waqi'ah", "57. Al Hadid", "58. Al Mujadilah", "59. Al Hashr", "60. Al Mumtahanah", "61. As Saff", "62. Al Jumu'ah", "63. Al Munafiqun", "64. At Taghabun", "65. At Talaq", "66. At Tahrim", "67. Al Mulk", "68. Al Qalam", "69. Al Haqqah", "70. Al Ma'arij", "71. Nuh", "72. Al Jinn", "73. Al Muzzammil", "74. Al Muddaththir", "75. Al Qiyamah", "76. Al Insan", "77. Al Mursalat", "78. An Naba", "79. An Nazi'at", "80. 'Abasa", "81. At Takwir", "82. Al Infitar", "83. Al Mutaffifin", "84. Al Inshiqaq", "85. Al Buruj", "86. At Tariq", "87. Al A'la", "88. Al Ghashiyah", "89. Al Fajr", "90. Al Balad", "91. Ash Shams", "92. Al Layl", "93. Ad Duha", "94. Ash Sharh", "95. At Tin", "96. Al 'Alaq", "97. Al Qadr", "98. Al Bayyinah", "99. Az Zalzalah", "100. Al 'Adiyat", "101. Al Qari'ah", "102. At Takathur", "103. Al 'Asr", "104. Al Humazah", "105. Al Fil", "106. Quraysh", "107. Al Ma'un", "108. Al Kawthar", "109. Al Kafirun", "110. An Nasr", "111. Al Masad", "112. Al Ikhlas", "113. Al Falaq", "114. An Nas" ];
+const allSurahs = [ "1. Al Fatihah", "2. Al Baqarah", "3. Ali 'Imran", "4. An Nisa", "5. Al Ma'idah", "6. Al An'am", "7. Al A'raf", "8. Al Anfal", "9. At Tawbah", "10. Yunus", "11. Hud", "12. Yusuf", "13. Ar Ra'd", "14. Ibrahim", "15. Al Hijr", "16. An Nahl", "17. Al Isra", "18. Al Kahf", "19. Maryam", "20. Ta Ha", "21. Al Anbiya", "22. Al Hajj", "23. Al Mu'minun", "24. An Nur", "25. Al Furqan", "26. Ash Shu'ara", "27. An Naml", "28. Al Qasas", "29. Al 'Ankabut", "30. Ar Rum", "31. Luqman", "32. As Sajdah", "33. Al Ahzab", "34. Saba", "35. Fatir", "36. Ya Sin", "37. As Saffat", "38. Sad", "39. Az Zumar", "40. Ghafir", "41. Fussilat", "42. Ash Shura", "43. Az Zukhruf", "44. Ad Dukhan", "45. Al Jathiyah", "46. Al Ahqaf", "47. Muhammad", "48. Al Fath", "49. Al Hujurat", "50. Qaf", "51. Adh Dhariyat", "52. At Tur", "53. An Najm", "54. Al Qamar", "55. Ar Rahman", "56. Al Waqi'ah", "57. Al Hadid", "58. Al Mujadilah", "59. Al Hashr", "60. Al Mumtahanah", "61. As Saff", "62. Al Jumu'ah", "63. Al Munafiqun", "64. At Taghabun", "65. At Talaq", "66. At Tahrim", "67. Al Mulk", "68. Al Qalam", "69. Al Haqqah", "70. Al Ma'arij", "71. Nuh", "72. Al Jinn", "73. Al Muzzammil", "74. Al Muddaththir", "75. Al Qiyamah", "76. Al Insan", "77. Al Mursalat", "78. An Naba", "79. An Nazi'at", "80. 'Abasa", "81. At Takwir", "82. Al Infitar", "83. Al Mutaffifin", "84. Al Inshiqaq", "85. Al Buruj", "86. At Tariq", "87. Al A'la", "88. Al Ghashiyah", "89. Al Fajr", "90. Al Balad", "91. Ash Shams", "92. Al Layl", "93. Ad Duha", "94. Ash Sharh", "95. At Tin", "96. Al 'Alaq", "97. Al Qadr", "98. Al Bayyinah", "99. Az Zalzalah", "100. Al 'Adiyat", "101. Al Qari'ah", "102. At Takathur", "103. Al 'Asr", "104. Al Humazah", "105. Al Fil", "106. Quraysh", "107. Al Ma'un", "108. Al Kawthar", "109. Al Kafirun", "110. An Nasr", "111. Al Masad", "112. Al Ikhlas", "113. Al Falaq", "114. An Nas" ];
 
 let g = {};
 
@@ -7,11 +7,62 @@ const card = document.getElementById("card");
 const prev = document.getElementById("prev");
 const next = document.getElementById("next");
 
+let viewId = 0;
+let listingPromise;
+let items = [];
+let current = 0, queued = false;
 const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
-wheel.innerHTML='<div class="pad"></div>' + wheelSurahs.map((o,i)=>`<div class="item" role="option" id="o${i}"><span>${o}</span></div>`).join("") + '<div class="pad"></div>';
-const items=[...wheel.querySelectorAll(".item")];
-let current = 0,queued=false;
 const row = () => items[0].offsetHeight;
+
+async function loadSurahNumbers() {
+    const response = await fetch("/quran/listing.txt");
+    if (!response.ok) throw new Error(`Could not load surah listing (HTTP ${response.status})`);
+
+    return (await response.text())
+        .trim()
+        .split(/\s+/)
+        .map(Number)
+        .filter(n => Number.isInteger(n) && n >= 1 && n <= allSurahs.length);
+}
+
+function initWheel(surahNumbers) {
+    const wheelSurahs = surahNumbers.map(n => allSurahs[n - 1]);
+    wheel.innerHTML = '<div class="pad"></div>' + wheelSurahs.map((name, i) =>
+        `<div class="item" role="option" id="o${i}"><span>${name}</span></div>`
+    ).join("") + '<div class="pad"></div>';
+    items = [...wheel.querySelectorAll(".item")];
+
+    function onSelect(i) {
+        const surah = surahNumbers[i];
+        history.pushState(null, "", "?surah=" + surah);
+        goTo(surah);
+    }
+
+    wheel.addEventListener("scroll", () => {
+        if (!queued) {
+            queued = true;
+            requestAnimationFrame(paint);
+        }
+    }, { passive: true });
+
+    items.forEach((el, i) => el.addEventListener("click", () => {
+        if (i === current) onSelect(i);
+        else go(i);
+    }));
+
+    wheel.addEventListener("keydown", e => {
+        const to = { ArrowUp: current - 1, ArrowDown: current + 1, Home: 0, End: items.length - 1 }[e.key];
+        if (to !== undefined) {
+            e.preventDefault();
+            go(to);
+        }
+        if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            onSelect(current);
+        }
+    });
+    addEventListener("resize", paint);
+}
 
 function paint(){
     queued=false;
@@ -218,7 +269,7 @@ function loadCard(surah, word) {
     else next.style.display = 'grid';
     const fullVerse = g.verses[word.verse - 1];
     
-    document.getElementById("surah").innerHTML = wheelSurahs[surah - 1];
+    document.getElementById("surah").innerHTML = allSurahs[surah - 1];
     document.getElementById("reference").innerHTML = "Ayah " + word.verse;
     document.getElementById("verse").innerHTML = highlightVerse(fullVerse, word.word_here, word.stem_here, word.word_in_verse);
     document.getElementById("meaning-en").innerHTML = word.meaning_here.en;
@@ -267,11 +318,15 @@ function loadCard(surah, word) {
 }
 
 async function goTo(surah, ayah = 1){
+    const id = ++viewId;
+    wheel.style.display = "none";
     const file = String(surah).padStart(3, "0") + ".json";
     const surahResponse = await fetch("/quran/" + file);
     const surahWords = await surahResponse.json();
     const verseResponse = await fetch("/quran/uthmani.txt");
     const verseText = await verseResponse.text();
+    if (id !== viewId) return;
+
     g.surah = surah;
     g.verses = verseText.split(/\r?\n/).filter(line => line.startsWith(`${Number(surah)}|`)).map(line => line.split("|")[2]);
     g.words = surahWords.words;
@@ -283,13 +338,36 @@ async function goTo(surah, ayah = 1){
     }
     while (g.index < 0)
     loadCard(g.surah, g.words[g.index]);
-    wheel.style.display = "none";
     card.style.display = "grid";
 }
 
-function showHome(){
+async function showHome() {
+    const id = ++viewId;
     card.style.display = "none";
     wheel.style.display = "";
+
+    if (!items.length) {
+        wheel.textContent = "Loading surahs…";
+        try {
+            listingPromise ??= loadSurahNumbers();
+            const surahNumbers = await listingPromise;
+            if (id !== viewId) return;
+
+            if (!surahNumbers.length) {
+                listingPromise = null;
+                wheel.textContent = "No surahs available.";
+                return;
+            }
+            initWheel(surahNumbers);
+        } catch (error) {
+            listingPromise = null;
+            if (id !== viewId) return;
+            console.error(error);
+            wheel.textContent = "Could not load the surah list. Refresh to retry.";
+            return;
+        }
+    }
+
     wheel.scrollTop = current * row();
     paint();
     wheel.focus();
@@ -305,29 +383,14 @@ function route(){
     else showHome();
 }
 
-function onSelect(i){
-    history.pushState(null,"","?surah="+(i + 1));
-    goTo(i + 1);
-}
-
 /* ---------- Events ---------- */
 
-wheel.addEventListener("scroll",()=>{if(!queued){queued=true;requestAnimationFrame(paint)}},{passive:true});
-items.forEach((el,i)=>el.addEventListener("click",()=>{
-    if(i===current) onSelect(i); else go(i);
-}));
-wheel.addEventListener("keydown",e=>{
-    const to={ArrowUp:current-1,ArrowDown:current+1,Home:0,End:items.length-1}[e.key];
-    if (to!==undefined){e.preventDefault();go(to)}
-    if (e.key==="Enter"||e.key===" "){e.preventDefault();onSelect(current)}
-});
 document.addEventListener("keydown",e=>{
     if (card.style.display != "none"){
         if (e.key==="ArrowLeft"){ e.preventDefault(); if (prev.style.display == "grid") navigate(-1)}
         if (e.key==="ArrowRight"){ e.preventDefault(); if (next.style.display == "grid") navigate(1)}   
     }
 });
-addEventListener("resize",paint);
 addEventListener("popstate",route);
 
 route();
