@@ -13,7 +13,7 @@
         <link rel="manifest" href="favicon/site.webmanifest" />
         <link rel="canonical" href="https://mufrad.syedaliraza.com/">
         <link rel="stylesheet" href="style.css">
-        <title>Mufrad مفرد • Quran through lemmas</title>
+        <title>Mufrad مفرد - Quran through lemmas</title>
     </head>
     <body>
         <div id="header">
@@ -42,16 +42,35 @@
                 </div>
             </div>
             <div id="right">
-                <span id="label"></span>
-                <span id="root"></span>
-                <span id="root-count"></span>
-                <span id="label"></span>
-                <div id="lemmax">
-                    <div id="lemma"></div>
-                    <div id="lemma-meaning"></div>
+                <div id="right-lemma-box">
+                    <span class="dim">Lemma</span>
+                    <span class="arabic" id="lemma"></span>
+                    <div id="right-frequency">
+                        <span id="lemma-boxes">
+                            <span class="dim" id="lemma-count"></span>
+                        </span>
+                    </div>
+                    <div id="right-lemma-meanings">
+                        <span id="lemma-meaning-en"></span>
+                        <span id="lemma-meaning-ur" class="urdu"></span>
+                    </div>
+                    <span id="qualities-line"></span>
+                    <div id="qualities-table">
+                    </div>
                 </div>
-                <span id="lemma-count"></span>
-                <span id="lemma-qualities"></span>
+                <div id="right-root-box">
+                    <span class="dim">Root</span>
+                    <span class="arabic" id="root"></span>
+                    <div id="right-frequency">
+                        <span id="root-boxes">
+                            <span class="dim" id="root-count"></span>
+                        </span>
+                    </div>
+                    <div id="right-root-meanings">
+                        <span id="root-meaning-en"></span>
+                        <span id="root-meaning-ur" class="urdu"></span>
+                    </div>
+                </div>
             </div>
         </div>
         <div id="footer">

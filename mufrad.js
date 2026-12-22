@@ -74,7 +74,7 @@ function formatMorphology(m = {}) {
         abbr[m.gender],
         abbr[m.mood],
         m.construct === true ? "CST" : null
-    ].filter(Boolean).join(" • ");
+    ].filter(Boolean).join(" - ");
 }
 
 function highlightVerse(verse, word, stem, wordInVerse) {
@@ -148,6 +148,62 @@ function highlightVerse(verse, word, stem, wordInVerse) {
 
     return parts.slice(start, end + 1).join("");
 }
+
+function verbLine(q) {
+    const weakTypes = {
+        initial_w: "Assimilated (<span class='arabic'>و</span>)",
+        initial_y: "Assimilated (<span class='arabic'>ي</span>)",
+        hollow_w: "Hollow (<span class='arabic'>و</span>)",
+        hollow_y: "Hollow (<span class='arabic'>ي</span>)",
+        final_w: "Defective (<span class='arabic'>و</span>)",
+        final_y: "Defective (<span class='arabic'>ي</span>)",
+        double_adjacent: "Doubly Weak (Adjacent)",
+        double_separated: "Doubly Weak (Separated)"
+    };
+
+    const capitalize = str =>
+        str ? str.charAt(0).toUpperCase() + str.slice(1) : null;
+
+    let form = q.form ? `Form ${q.form}` : null;
+
+    if (q.form === "I" && q.form_i_vowels) {
+        form += ` [${q.form_i_vowels.replace(/\s*~\s*/, " ~ ")}]`;
+    }
+
+    const type = q.root_class === "weak"
+        ? weakTypes[q.weak_type] || "Weak"
+        : capitalize(q.root_class);
+
+    return [
+        form,
+        type,
+        capitalize(q.transitivity)
+    ].filter(Boolean).join(" - ");
+}
+
+function nounLine(q = {}) {
+    const derivation = q.derivation
+        ?.replace(/_/g, " ")
+        .replace(/\b\w/g, c => c.toUpperCase());
+
+    let baseVerb = q.base_verb;
+
+    if (baseVerb && q.base_verb_form) {
+        q.base_verb = `<span class="arabic">${q.base_verb}</span>`
+        baseVerb += ` (${q.base_verb_form})`
+    }
+
+    const declension = q.is_diptote == null
+        ? null
+        : q.is_diptote ? "Diptote" : "Triptote";
+
+    return [
+        derivation,
+        baseVerb,
+        declension
+    ].filter(Boolean).join(" - ");
+}
+
 /* ---------- Views ---------- */
 
 function navigate(step) {
@@ -161,6 +217,7 @@ function loadCard(surah, word) {
     if (word.index == g.words[g.words.length - 1].index) next.style.display = 'none';
     else next.style.display = 'grid';
     const fullVerse = g.verses[word.verse - 1];
+    
     document.getElementById("surah").innerHTML = wheelSurahs[surah - 1];
     document.getElementById("reference").innerHTML = "Ayah " + word.verse;
     document.getElementById("verse").innerHTML = highlightVerse(fullVerse, word.word_here, word.stem_here, word.word_in_verse);
@@ -168,22 +225,57 @@ function loadCard(surah, word) {
     document.getElementById("meaning-ur").innerHTML = word.meaning_here.ur;
     document.getElementById("pos").innerHTML = word.pos.replace(/_/g, ' ').replace(/(^|\s)\S/g, letter => letter.toUpperCase());
     document.getElementById("role").innerHTML = word.syntactic_role_en.replace(/[\p{Script_Extensions=Arabic}]+(?:\s+[\p{Script_Extensions=Arabic}]+)*/gu, '<span class="arabic">$&</span>');
-    document.getElementById("morph").innerHTML = formatMorphology(word.morphology_here);;
+    document.getElementById("morph").innerHTML = formatMorphology(word.morphology_here);
+    
+    document.getElementById("lemma").innerHTML = word.lemma;
+    document.getElementById("lemma-count").innerHTML = word.lemma_frequency.count;
+    document.getElementById("lemma-boxes").style.setProperty('--grade', word.lemma_frequency.grade);
+    document.getElementById("lemma-meaning-en").innerHTML = word.lemma_meaning_en;
+    document.getElementById("lemma-meaning-ur").innerHTML = word.lemma_meaning_ur;
+
+    if (word.pos === "verb") {
+        document.getElementById("qualities-line").innerHTML = verbLine(word.lemma_qualities);
+        document.getElementById("qualities-table").innerHTML = `<div><span class="dim">Imperfect</span><span class="arabic">${word.lemma_qualities.imperfect}</span></div><div><span class="dim">Verbal Noun</span><span class="arabic">${word.lemma_qualities.verbal_noun}</span></div>`
+    }
+    else {
+        document.getElementById("qualities-line").innerHTML = nounLine(word.lemma_qualities);
+        if (word.lemma_qualities.pattern && word.lemma_qualities.broken_plurals) {
+            document.getElementById("qualities-table").style.display = "grid";
+            document.getElementById("qualities-table").innerHTML = "";
+            if (word.lemma_qualities.pattern) document.getElementById("qualities-table").innerHTML += `<div><span class="dim">Pattern</span><span class="arabic">${word.lemma_qualities.pattern}</span></div>`
+            if (word.lemma_qualities.broken_plurals.length > 0) document.getElementById("qualities-table").innerHTML += `<div><span class="dim">Broken Plural(s)</span><span class="arabic">${word.lemma_qualities.broken_plurals}</span></div>`
+        }
+        else document.getElementById("qualities-table").style.display = "none";
+    }
+    
+    if (word.root) {
+        document.getElementById("right-root-box").style.display = "block";
+        document.getElementById("root").innerHTML = word.root;
+        document.getElementById("root-count").innerHTML = word.root_frequency.count;
+        document.getElementById("root-boxes").style.setProperty('--grade', word.root_frequency.grade);
+        document.getElementById("root-meaning-en").innerHTML = word.root_meaning_en;
+        document.getElementById("root-meaning-ur").innerHTML = word.root_meaning_ur;    
+    }
+    else document.getElementById("right-root-box").style.display = "none";
 }
 
 async function goTo(surah, ayah = 1){
     wheel.style.display = "none";
     const file = String(surah).padStart(3, "0") + ".json";
-    const surahResponse = await fetch("/surahs/" + file);
+    const surahResponse = await fetch("/quran/" + file);
     const surahWords = await surahResponse.json();
-    const verseResponse = await fetch("/surahs/uthmani.txt");
+    const verseResponse = await fetch("/quran/uthmani.txt");
     const verseText = await verseResponse.text();
     g.surah = surah;
     g.verses = verseText.split(/\r?\n/).filter(line => line.startsWith(`${Number(surah)}|`)).map(line => line.split("|")[2]);
     g.words = surahWords.words;
     const lastVerse = g.words[g.words.length - 1].verse;
     if (ayah > lastVerse) ayah = lastVerse; 
-    g.index = g.words.findIndex(word => word.verse === ayah);
+    do {
+        g.index = g.words.findIndex(word => word.verse === ayah);
+        ayah += 1;
+    }
+    while (g.index < 0)
     loadCard(g.surah, g.words[g.index]);
     card.style.display = "grid";
 }

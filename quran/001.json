@@ -33,8 +33,8 @@
       },
       "lemma_meaning_en": "name, designation",
       "lemma_meaning_ur": "نام، اسم",
-      "root_meaning_en": "height, elevation, eminence; naming",
-      "root_meaning_ur": "بلندی، رفعت، نام گذاری",
+      "root_meaning_en": "height, elevation, exaltation",
+      "root_meaning_ur": "بلندی، رفعت، سربلندی",
       "lemma_frequency": {
         "count": 39,
         "grade": 7
@@ -43,7 +43,7 @@
         "count": 381,
         "grade": 9
       },
-      "syntactic_role_en": "Genitive noun governed by بِ; it heads an iḍāfah with اللّٰهِ. The prepositional phrase depends on an implied verb, “I begin.”",
+      "syntactic_role_en": "Genitive noun governed by the attached preposition بِـ and head of the possessive phrase with ٱللَّهِ. The prepositional phrase depends on an omitted verb meaning “I begin.”",
       "qac": {
         "location": "1:1:1:2",
         "lemma": "{som",
@@ -79,8 +79,8 @@
       },
       "lemma_meaning_en": "Allah, the one true God",
       "lemma_meaning_ur": "اللہ، واحد معبودِ برحق",
-      "root_meaning_en": "divinity, worship, adoration",
-      "root_meaning_ur": "الوہیت، عبادت، پرستش",
+      "root_meaning_en": "deity, worship, divinity",
+      "root_meaning_ur": "معبود، عبادت، الوہیت",
       "lemma_frequency": {
         "count": 2699,
         "grade": 10
@@ -89,7 +89,7 @@
         "count": 2851,
         "grade": 10
       },
-      "syntactic_role_en": "Genitive complement of اِسْمِ in the iḍāfah; the following two epithets qualify it.",
+      "syntactic_role_en": "Genitive complement of اِسْم in بِسْمِ; the two adjectives that follow qualify this divine name.",
       "qac": {
         "location": "1:1:2:1",
         "lemma": "{ll~ah",
@@ -121,10 +121,10 @@
       },
       "meaning_here": {
         "en": "the Most Compassionate",
-        "ur": "بے حد مہربان"
+        "ur": "نہایت مہربان"
       },
-      "lemma_meaning_en": "supremely compassionate, immensely merciful",
-      "lemma_meaning_ur": "بے حد مہربان، نہایت رحم کرنے والا",
+      "lemma_meaning_en": "exceedingly compassionate",
+      "lemma_meaning_ur": "بے حد مہربان",
       "root_meaning_en": "mercy, compassion, tenderness",
       "root_meaning_ur": "رحم، شفقت، نرمی",
       "lemma_frequency": {
@@ -135,7 +135,7 @@
         "count": 339,
         "grade": 9
       },
-      "syntactic_role_en": "First genitive adjective qualifying اللّٰهِ in the basmalah.",
+      "syntactic_role_en": "First genitive adjective qualifying ٱللَّهِ in the opening phrase.",
       "qac": {
         "location": "1:1:3:2",
         "lemma": "r~aHoma`n",
@@ -168,11 +168,11 @@
         "is_diptote": false
       },
       "meaning_here": {
-        "en": "the Most Merciful",
-        "ur": "نہایت رحم فرمانے والا"
+        "en": "the Especially Merciful",
+        "ur": "بہت رحم فرمانے والا"
       },
       "lemma_meaning_en": "merciful, compassionate",
-      "lemma_meaning_ur": "رحم کرنے والا، شفیق",
+      "lemma_meaning_ur": "رحم کرنے والا، مہربان",
       "root_meaning_en": "mercy, compassion, tenderness",
       "root_meaning_ur": "رحم، شفقت، نرمی",
       "lemma_frequency": {
@@ -183,7 +183,7 @@
         "count": 339,
         "grade": 9
       },
-      "syntactic_role_en": "Second genitive adjective qualifying اللّٰهِ in the basmalah.",
+      "syntactic_role_en": "Second genitive adjective qualifying ٱللَّهِ, following ٱلرَّحْمَـٰنِ.",
       "qac": {
         "location": "1:1:4:2",
         "lemma": "r~aHiym",
@@ -218,9 +218,9 @@
         "ur": "تمام تعریف"
       },
       "lemma_meaning_en": "praise, commendation",
-      "lemma_meaning_ur": "حمد، تعریف، ستائش",
+      "lemma_meaning_ur": "حمد، تعریف",
       "root_meaning_en": "praise, commendation, admiration",
-      "root_meaning_ur": "حمد، ستائش، تحسین",
+      "root_meaning_ur": "حمد، تعریف، تحسین",
       "lemma_frequency": {
         "count": 43,
         "grade": 7
@@ -229,7 +229,7 @@
         "count": 63,
         "grade": 6
       },
-      "syntactic_role_en": "Nominative subject (mubtadaʾ) of the nominal sentence; the predicate is supplied by the phrase لِلَّهِ.",
+      "syntactic_role_en": "Nominative subject of the nominal sentence; the prepositional phrase لِلَّهِ supplies its predicate through an implied governing expression.",
       "qac": {
         "location": "1:2:1:2",
         "lemma": "Hamod",
@@ -260,13 +260,13 @@
         "is_diptote": false
       },
       "meaning_here": {
-        "en": "is due to Allah",
-        "ur": "اللہ ہی کے لیے ہے"
+        "en": "belongs to Allah",
+        "ur": "اللہ کے لیے ہے"
       },
       "lemma_meaning_en": "Allah, the one true God",
       "lemma_meaning_ur": "اللہ، واحد معبودِ برحق",
-      "root_meaning_en": "divinity, worship, adoration",
-      "root_meaning_ur": "الوہیت، عبادت، پرستش",
+      "root_meaning_en": "deity, worship, divinity",
+      "root_meaning_ur": "معبود، عبادت، الوہیت",
       "lemma_frequency": {
         "count": 2699,
         "grade": 10
@@ -275,7 +275,7 @@
         "count": 2851,
         "grade": 10
       },
-      "syntactic_role_en": "Genitive proper noun governed by لِ. The prepositional phrase depends on an omitted predicate of الْحَمْدُ.",
+      "syntactic_role_en": "Genitive noun governed by the attached لِـ; the prepositional phrase functions as the predicate of ٱلْحَمْدُ.",
       "qac": {
         "location": "1:2:2:2",
         "lemma": "{ll~ah",
@@ -298,10 +298,10 @@
         "construct": true
       },
       "lemma_qualities": {
-        "derivation": "intensive_adjective",
+        "derivation": "relational_noun",
         "pattern": "فَعْل",
-        "base_verb": "رَبَّ",
-        "base_verb_form": "I",
+        "base_verb": null,
+        "base_verb_form": null,
         "broken_plurals": [
           "أَرْبَاب",
           "رُبُوب",
@@ -314,9 +314,9 @@
         "ur": "پروردگار"
       },
       "lemma_meaning_en": "lord, master, sustainer",
-      "lemma_meaning_ur": "رب، مالک، پروردگار",
-      "root_meaning_en": "lordship, ownership, nurture, governance",
-      "root_meaning_ur": "ربوبیت، ملکیت، پرورش، تدبیر",
+      "lemma_meaning_ur": "پروردگار، مالک، مربی",
+      "root_meaning_en": "lordship, governance, nurture",
+      "root_meaning_ur": "ربوبیت، تدبیر، پرورش",
       "lemma_frequency": {
         "count": 975,
         "grade": 10
@@ -325,7 +325,7 @@
         "count": 980,
         "grade": 10
       },
-      "syntactic_role_en": "Genitive adjective of اللّٰهِ, and the first term of the iḍāfah with الْعَالَمِينَ.",
+      "syntactic_role_en": "Genitive adjective of the divine name in لِلَّهِ; it heads a possessive phrase with ٱلْعَـٰلَمِينَ as its complement.",
       "qac": {
         "location": "1:2:3:1",
         "lemma": "rab~",
@@ -364,7 +364,7 @@
       "lemma_meaning_en": "world, realm of created beings",
       "lemma_meaning_ur": "جہان، عالمِ مخلوقات",
       "root_meaning_en": "knowledge, recognition, signs",
-      "root_meaning_ur": "علم، پہچان، نشانیاں",
+      "root_meaning_ur": "علم، شناخت، نشانیاں",
       "lemma_frequency": {
         "count": 73,
         "grade": 8
@@ -373,7 +373,7 @@
         "count": 854,
         "grade": 10
       },
-      "syntactic_role_en": "Genitive complement of رَبِّ; the yāʾ marks genitive in this plural treated like a sound masculine plural.",
+      "syntactic_role_en": "Genitive complement of رَبِّ; the ending ـِينَ marks the genitive in a plural treated like the sound masculine plural.",
       "qac": {
         "location": "1:2:4:2",
         "lemma": "Ea`lamiyn",
@@ -405,10 +405,10 @@
       },
       "meaning_here": {
         "en": "the Most Compassionate",
-        "ur": "بے حد مہربان"
+        "ur": "نہایت مہربان"
       },
-      "lemma_meaning_en": "supremely compassionate, immensely merciful",
-      "lemma_meaning_ur": "بے حد مہربان، نہایت رحم کرنے والا",
+      "lemma_meaning_en": "exceedingly compassionate",
+      "lemma_meaning_ur": "بے حد مہربان",
       "root_meaning_en": "mercy, compassion, tenderness",
       "root_meaning_ur": "رحم، شفقت، نرمی",
       "lemma_frequency": {
@@ -419,7 +419,7 @@
         "count": 339,
         "grade": 9
       },
-      "syntactic_role_en": "Genitive adjective of اللّٰهِ in the praise sentence begun in verse 2.",
+      "syntactic_role_en": "Genitive adjective of the divine name in 1:2, continuing its description after رَبِّ ٱلْعَـٰلَمِينَ.",
       "qac": {
         "location": "1:3:1:2",
         "lemma": "r~aHoma`n",
@@ -452,11 +452,11 @@
         "is_diptote": false
       },
       "meaning_here": {
-        "en": "the Most Merciful",
-        "ur": "نہایت رحم فرمانے والا"
+        "en": "the Especially Merciful",
+        "ur": "بہت رحم فرمانے والا"
       },
       "lemma_meaning_en": "merciful, compassionate",
-      "lemma_meaning_ur": "رحم کرنے والا، شفیق",
+      "lemma_meaning_ur": "رحم کرنے والا، مہربان",
       "root_meaning_en": "mercy, compassion, tenderness",
       "root_meaning_ur": "رحم، شفقت، نرمی",
       "lemma_frequency": {
@@ -467,7 +467,7 @@
         "count": 339,
         "grade": 9
       },
-      "syntactic_role_en": "Genitive adjective of اللّٰهِ, following الرَّحْمَانِ in the praise sentence.",
+      "syntactic_role_en": "Genitive adjective of the divine name in 1:2, continuing the sequence of attributes.",
       "qac": {
         "location": "1:3:2:2",
         "lemma": "r~aHiym",
@@ -515,7 +515,7 @@
         "count": 206,
         "grade": 8
       },
-      "syntactic_role_en": "Fourth genitive adjective of اللّٰهِ in the praise sentence; it heads the iḍāfah with يَوْمِ.",
+      "syntactic_role_en": "Fourth genitive adjective of the divine name in 1:2; it heads the possessive construction with يَوْمِ.",
       "qac": {
         "location": "1:4:1:1",
         "lemma": "ma`lik",
@@ -551,8 +551,8 @@
         "en": "of the Day",
         "ur": "دن کا"
       },
-      "lemma_meaning_en": "day, time, occasion",
-      "lemma_meaning_ur": "دن، وقت، موقع",
+      "lemma_meaning_en": "day, time",
+      "lemma_meaning_ur": "دن، وقت",
       "root_meaning_en": "day, time, occasion",
       "root_meaning_ur": "دن، وقت، موقع",
       "lemma_frequency": {
@@ -563,7 +563,7 @@
         "count": 405,
         "grade": 9
       },
-      "syntactic_role_en": "Genitive complement of مَالِكِ and, in turn, the head of an iḍāfah with الدِّينِ.",
+      "syntactic_role_en": "Genitive complement of مَـٰلِكِ and itself the head of a possessive construction with ٱلدِّينِ.",
       "qac": {
         "location": "1:4:2:1",
         "lemma": "yawom",
@@ -597,12 +597,12 @@
       },
       "meaning_here": {
         "en": "of Recompense",
-        "ur": "جزا کے"
+        "ur": "جزا و سزا کے"
       },
-      "lemma_meaning_en": "recompense, religion, obedience",
-      "lemma_meaning_ur": "جزا، دین، اطاعت",
-      "root_meaning_en": "obedience, religion, recompense, indebtedness",
-      "root_meaning_ur": "اطاعت، دین، جزا، قرض",
+      "lemma_meaning_en": "religion, obedience, recompense",
+      "lemma_meaning_ur": "دین، اطاعت، جزا و سزا",
+      "root_meaning_en": "obedience, religion, recompense",
+      "root_meaning_ur": "اطاعت، دین، جزا و سزا",
       "lemma_frequency": {
         "count": 92,
         "grade": 8
@@ -611,7 +611,7 @@
         "count": 101,
         "grade": 7
       },
-      "syntactic_role_en": "Genitive complement of يَوْمِ; together they specify the Day of Recompense.",
+      "syntactic_role_en": "Genitive complement of يَوْمِ, specifying the day as that of recompense.",
       "qac": {
         "location": "1:4:3:2",
         "lemma": "diyn",
@@ -660,7 +660,7 @@
         "count": 275,
         "grade": 8
       },
-      "syntactic_role_en": "Main verb of the first clause, with an implied subject “we.” Its direct object إِيَّاكَ comes first for emphasis.",
+      "syntactic_role_en": "Indicative main verb of the first clause, with an implied subject “we.” Its direct object إِيَّاكَ comes first for exclusivity.",
       "qac": {
         "location": "1:5:2:1",
         "lemma": "Eabada",
@@ -691,14 +691,14 @@
         "form_i_vowels": null,
         "imperfect": "يَسْتَعِينُ",
         "verbal_noun": "اِسْتِعَانَة",
-        "transitivity": "ambitransitive"
+        "transitivity": "transitive"
       },
       "meaning_here": {
-        "en": "we seek help",
+        "en": "we ask for help",
         "ur": "ہم مدد مانگتے ہیں"
       },
       "lemma_meaning_en": "to seek help, to ask for assistance",
-      "lemma_meaning_ur": "مدد چاہنا، مدد طلب کرنا",
+      "lemma_meaning_ur": "مدد مانگنا، اعانت طلب کرنا",
       "root_meaning_en": "aid, assistance, cooperation",
       "root_meaning_ur": "مدد، اعانت، تعاون",
       "lemma_frequency": {
@@ -709,7 +709,7 @@
         "count": 11,
         "grade": 3
       },
-      "syntactic_role_en": "Main verb of the coordinated second clause, with implied subject “we” and fronted direct object إِيَّاكَ expressing exclusivity.",
+      "syntactic_role_en": "Indicative verb of the coordinated second clause, with an implied subject “we” and the fronted direct object إِيَّاكَ, emphasizing exclusivity.",
       "qac": {
         "location": "1:5:4:1",
         "lemma": "{sotaEiynu",
@@ -739,8 +739,8 @@
         "weak_type": "final_y",
         "form_i_vowels": "a~i",
         "imperfect": "يَهْدِي",
-        "verbal_noun": "هُدَى",
-        "transitivity": "ambitransitive"
+        "verbal_noun": "هُدًى",
+        "transitivity": null
       },
       "meaning_here": {
         "en": "Guide us",
@@ -748,8 +748,8 @@
       },
       "lemma_meaning_en": "to guide, to direct aright",
       "lemma_meaning_ur": "ہدایت دینا، راہ دکھانا",
-      "root_meaning_en": "guidance, right direction, leading",
-      "root_meaning_ur": "ہدایت، صحیح سمت، رہنمائی",
+      "root_meaning_en": "guidance, right direction, gifts",
+      "root_meaning_ur": "ہدایت، رہنمائی، تحفہ",
       "lemma_frequency": {
         "count": 144,
         "grade": 9
@@ -758,7 +758,7 @@
         "count": 316,
         "grade": 9
       },
-      "syntactic_role_en": "Imperative used as a supplication; the implied subject is “You,” and نَا is its first direct object. الصِّرَاطَ is analyzed here as a second object.",
+      "syntactic_role_en": "Imperative used as a supplication, with the implied subject “You” and attached first direct object نَا. The path is expressed by the second accusative complement.",
       "qac": {
         "location": "1:6:1:1",
         "lemma": "hadaY",
@@ -790,12 +790,12 @@
       },
       "meaning_here": {
         "en": "to the path",
-        "ur": "راستے کی طرف"
+        "ur": "راستہ"
       },
-      "lemma_meaning_en": "path, clear road",
-      "lemma_meaning_ur": "راستہ، واضح راہ",
-      "root_meaning_en": "road, path, way",
-      "root_meaning_ur": "راہ، راستہ، طریقہ",
+      "lemma_meaning_en": "road, path, way",
+      "lemma_meaning_ur": "راستہ، راہ",
+      "root_meaning_en": "road, way; swallowing in the related spelling with س",
+      "root_meaning_ur": "راستہ، راہ؛ متعلقہ مادے سرط میں نگلنا",
       "lemma_frequency": {
         "count": 45,
         "grade": 7
@@ -804,7 +804,7 @@
         "count": 45,
         "grade": 6
       },
-      "syntactic_role_en": "Accusative second object of اهْدِ, on the selected reading; it is qualified by الْمُسْتَقِيمَ.",
+      "syntactic_role_en": "Second direct object of ٱهْدِنَا on the selected expanded transitive reading; alternatively accusative through omission of a preposition.",
       "qac": {
         "location": "1:6:2:2",
         "lemma": "Sira`T",
@@ -838,10 +838,10 @@
         "en": "the straight",
         "ur": "سیدھا"
       },
-      "lemma_meaning_en": "straight, upright, undeviating",
-      "lemma_meaning_ur": "سیدھا، راست، راہ سے نہ ہٹنے والا",
-      "root_meaning_en": "standing, uprightness, right order",
-      "root_meaning_ur": "کھڑا ہونا، راست روی، درست انتظام",
+      "lemma_meaning_en": "straight, upright, right",
+      "lemma_meaning_ur": "سیدھا، درست، راست",
+      "root_meaning_en": "standing, uprightness, rectitude",
+      "root_meaning_ur": "کھڑا ہونا، استقامت، درستی",
       "lemma_frequency": {
         "count": 37,
         "grade": 7
@@ -850,7 +850,7 @@
         "count": 660,
         "grade": 10
       },
-      "syntactic_role_en": "Accusative adjective modifying الصِّرَاطَ, the second object of اهْدِ.",
+      "syntactic_role_en": "Accusative adjective modifying ٱلصِّرَٰطَ; it agrees with that noun in case, number and definiteness.",
       "qac": {
         "location": "1:6:3:2",
         "lemma": "m~usotaqiym",
@@ -884,10 +884,10 @@
         "en": "the path",
         "ur": "راستہ"
       },
-      "lemma_meaning_en": "path, clear road",
-      "lemma_meaning_ur": "راستہ، واضح راہ",
-      "root_meaning_en": "road, path, way",
-      "root_meaning_ur": "راہ، راستہ، طریقہ",
+      "lemma_meaning_en": "road, path, way",
+      "lemma_meaning_ur": "راستہ، راہ",
+      "root_meaning_en": "road, way; swallowing in the related spelling with س",
+      "root_meaning_ur": "راستہ، راہ؛ متعلقہ مادے سرط میں نگلنا",
       "lemma_frequency": {
         "count": 45,
         "grade": 7
@@ -896,7 +896,7 @@
         "count": 45,
         "grade": 6
       },
-      "syntactic_role_en": "Accusative matching apposition (badal muṭābiq) to الصِّرَاطَ in verse 6; it heads an iḍāfah with الَّذِينَ.",
+      "syntactic_role_en": "Accusative apposition restating ٱلصِّرَٰطَ in 1:6; it heads the possessive phrase with ٱلَّذِينَ.",
       "qac": {
         "location": "1:7:1:1",
         "lemma": "Sira`T",
@@ -931,12 +931,12 @@
       },
       "meaning_here": {
         "en": "You have bestowed favor",
-        "ur": "تو نے انعام فرمایا"
+        "ur": "تو نے انعام کیا"
       },
       "lemma_meaning_en": "to bestow favor, to confer a blessing",
       "lemma_meaning_ur": "انعام کرنا، نعمت عطا کرنا",
-      "root_meaning_en": "ease, comfort, favor, blessing",
-      "root_meaning_ur": "آرام، آسودگی، احسان، نعمت",
+      "root_meaning_en": "ease, blessing, favor",
+      "root_meaning_ur": "آسودگی، نعمت، احسان",
       "lemma_frequency": {
         "count": 17,
         "grade": 6
@@ -945,7 +945,7 @@
         "count": 140,
         "grade": 7
       },
-      "syntactic_role_en": "Perfect verb heading the relative clause of الَّذِينَ; the attached تَ is its subject, and عَلَيْهِمْ is its prepositional complement.",
+      "syntactic_role_en": "Perfect verb of the relative clause explaining ٱلَّذِينَ. Attached تَ is its subject, and the phrase عَلَيْهِمْ supplies the recipient.",
       "qac": {
         "location": "1:7:3:1",
         "lemma": ">anoEama",
@@ -978,13 +978,13 @@
         "is_diptote": false
       },
       "meaning_here": {
-        "en": "other than",
+        "en": "not of",
         "ur": "نہ ان کے"
       },
-      "lemma_meaning_en": "other, other than, except",
-      "lemma_meaning_ur": "غیر، دوسرا، سوا",
-      "root_meaning_en": "otherness, difference, change",
-      "root_meaning_ur": "غیریت، فرق، تبدیلی",
+      "lemma_meaning_en": "other, other than",
+      "lemma_meaning_ur": "دوسرا، سوا، غیر",
+      "root_meaning_en": "otherness, alteration, change",
+      "root_meaning_ur": "غیریت، تبدیلی، تغیر",
       "lemma_frequency": {
         "count": 147,
         "grade": 9
@@ -993,7 +993,7 @@
         "count": 154,
         "grade": 7
       },
-      "syntactic_role_en": "Genitive adjective of الَّذِينَ on the selected reading; it heads an iḍāfah with الْمَغْضُوبِ, excluding the following group.",
+      "syntactic_role_en": "Genitive apposition to ٱلَّذِينَ, restricting the group referred to; it heads a possessive phrase whose complement is ٱلْمَغْضُوبِ.",
       "qac": {
         "location": "1:7:5:1",
         "lemma": "gayor",
@@ -1025,11 +1025,11 @@
       },
       "meaning_here": {
         "en": "those subjected to wrath",
-        "ur": "جن پر غضب کیا گیا"
+        "ur": "جن پر غضب ہوا"
       },
-      "lemma_meaning_en": "subject to anger, an object of wrath",
-      "lemma_meaning_ur": "جس پر غضب کیا گیا ہو، موردِ غضب",
-      "root_meaning_en": "anger, wrath, indignation",
+      "lemma_meaning_en": "object of anger, one who incurs wrath",
+      "lemma_meaning_ur": "جس پر غضب کیا جائے، موردِ غضب",
+      "root_meaning_en": "anger, wrath, displeasure",
       "root_meaning_ur": "غصہ، غضب، ناراضی",
       "lemma_frequency": {
         "count": 1,
@@ -1039,7 +1039,7 @@
         "count": 24,
         "grade": 5
       },
-      "syntactic_role_en": "Genitive complement of غَيْرِ; the following عَلَيْهِمْ functions as the passive participle’s deputy subject.",
+      "syntactic_role_en": "Genitive complement of غَيْرِ; as a passive participle it takes the following prepositional phrase عَلَيْهِمْ in the syntactic position of a deputy subject.",
       "qac": {
         "location": "1:7:6:2",
         "lemma": "magoDuwb",
@@ -1072,13 +1072,13 @@
         "is_diptote": false
       },
       "meaning_here": {
-        "en": "those who are astray",
-        "ur": "گمراہ لوگ"
+        "en": "of those who go astray",
+        "ur": "گمراہوں کے"
       },
-      "lemma_meaning_en": "astray, erring, lost",
+      "lemma_meaning_en": "erring, straying",
       "lemma_meaning_ur": "گمراہ، بھٹکا ہوا",
       "root_meaning_en": "straying, error, loss",
-      "root_meaning_ur": "گمراہی، خطا، بھٹکنا",
+      "root_meaning_ur": "گمراہی، بھٹکنا، ضائع ہونا",
       "lemma_frequency": {
         "count": 14,
         "grade": 5
@@ -1087,7 +1087,7 @@
         "count": 191,
         "grade": 8
       },
-      "syntactic_role_en": "Genitive noun coordinated with الْمَغْضُوبِ عَلَيْهِمْ by وَ; لَا reinforces the negation expressed by غَيْرِ.",
+      "syntactic_role_en": "Genitive active participle coordinated with ٱلْمَغْضُوبِ عَلَيْهِمْ through وَ; لَا reinforces the negation conveyed by غَيْرِ.",
       "qac": {
         "location": "1:7:9:2",
         "lemma": "DaA^l~",
@@ -1096,22 +1096,22 @@
     }
   ],
   "metadata": {
-    "status": "complete",
+    "status": "needs_review",
     "verse_count": 7,
     "original_word_count": 29,
     "content_word_count": 23,
     "unique_lemmas": 19,
     "unique_roots": 18,
     "conventions": {
-      "indexing": "One entry per eligible QAC STEM in numerical verse, word and segment order; original positions include excluded tokens.",
-      "stem_boundaries": "Exact Tanzil substring aligned to all QAC FORM segments; attached elements are preserved in word_here.",
-      "headwords": "Vocalized citation forms, without case endings; raw QAC LEM/ROOT retained independently.",
-      "meanings": "Contextual glosses reflect the entire occurrence; general lemma and root meanings are editorial bilingual summaries of the supplied references.",
-      "transitivity": "Lexical active frames, not merely overt objects in the current verse; prepositional-only frames do not count as direct objects.",
-      "missing_values": "Null for inapplicable or unresolved scalar fields; empty broken-plural array means no direct broken plural established in consulted evidence."
+      "indexing": "Consecutive eligible STEM entries in QAC order; original word positions include excluded words.",
+      "stem_boundaries": "Exact Uthmani substring aligned to all QAC segments, retaining stem marks.",
+      "headwords": "Vocalized dictionary citation forms; exact QAC keys preserved for counts.",
+      "meanings": "Contextual whole-word glosses distinguished from general lemma and root meanings; Urdu general glosses are editorial renderings.",
+      "transitivity": "Lemma-level direct-object licensing; syntax describes the selected occurrence.",
+      "missing_values": "Null for inapplicable or unresolved scalars; empty arrays where no direct broken plural was established."
     },
     "frequency_method": {
-      "scope": "All 114 surahs of QAC morphology v0.4, 77,429 original word positions. Exact raw keys pooled across eligible POS.",
+      "scope": "All 114 surahs of supplied QAC v0.4",
       "eligible_tags": [
         "N",
         "ADJ",
@@ -1125,7 +1125,7 @@
       "root_types": 1642,
       "repeated_lemma_types": 2779,
       "repeated_root_types": 1247,
-      "grading": "Singletons grade 1; repeated keys ranked by best tied rank, cumulative cutoffs 1, 2, 5, 10, 20, 30, 40, 60 percent with ceilings. Remaining repeated keys grade 2.",
+      "grading": "Singletons grade 1; repeated keys ranked by best tied rank; cumulative top 1, 2, 5, 10, 20, 30, 40, 60 percent give grades 10 through 3; remaining repeated grade 2.",
       "minimum_count_by_grade": [
         {
           "grade": 1,
@@ -1180,69 +1180,66 @@
       ]
     },
     "reading_notes": [
-      "1:1:1:2 — Darwīsh, vol. 1 pp. 8–9 (P5–P6.xhtml), records Basran سمو and Kufan وسم etymologies for اِسْم. Lane, سمو, supports the former and the reduced pattern اِفْع. QAC’s assigned root is retained. Darwīsh also permits an implied nominal predicate instead of the implied verb أبتديء; the verbal reading is adopted.",
-      "1:1:2:1 and 1:2:2:2 — Darwīsh, vol. 1 pp. 8–9 (P5–P6.xhtml), and Lane, اله, prefer treating اللّٰه as an underived proper name, with alternative derivations from إِلَاه or لَاه. Pattern and source verb are therefore not assigned; QAC root أ ل ه and its measured frequency are preserved. Singular masculine grammatical agreement is supplied from the context.",
-      "1:1:3:2 and 1:3:1:2 — Lane, رحم (lines 96268–96272), attests bare رَحْمَان as a diptote and the divine epithet with the article. The lexical bare adjective is used as the display lemma; Darwīsh, vol. 1 p. 9, distinguishes the intensive patterns فَعْلَان and فَعِيل.",
-      "1:2:1:2 — WBW English “All praises and thanks” is narrowed to “All praise” in keeping with Darwīsh, vol. 1 p. 13 (P10.xhtml), who distinguishes حمد from شكر, and Lane, حمد.",
-      "1:2:3:1 — Darwīsh, vol. 1 pp. 13–14 (P10–P11.xhtml), allows رَبّ as an adjective or substitute (badal) of Allah, and discusses derivation as contracted agent noun, verbal noun used adjectivally, or adjective. The adjectival syntax and intensive verbal-noun-as-epithet analysis in Lane, رب (lines 91254–91256), are adopted.",
-      "1:2:4:2 — Darwīsh, vol. 1 pp. 13–14, treats الْعَالَمِينَ as a plural attached to the sound masculine plural class. Lane, علم (lines 197179–197183), attests عَالَم and its broken plural عَوَالِم; the collective singular is restored without altering the QAC key.",
-      "1:4:1:1 — Darwīsh, vol. 1 p. 14 (P11.xhtml), discusses the alternative reading مَلِك and the distinction from مَالِك, and explicitly gives مُلَّاك as the broken plural of مَالِك. The supplied Uthmani reading مَالِك is retained.",
-      "1:5:4:1 — Lane, عون, form X (lines 202752–202754), attests both استعانه and استعان به; Quran 1:5 and 7:128 instantiate the direct and prepositional constructions respectively. The lemma-level label ambitransitive represents these two attested frames, not an omitted direct object.",
-      "1:6:1:1 and 1:6:2:2 — Darwīsh, vol. 1 pp. 14–15 (P11–P12.xhtml), gives both a second direct object and an accusative after omission of a preposition; the first is used in the syntax. The same discussion cites the usual one-object plus لِ/إِلَى frame (compare 2:142, 2:213). Lane, هدى (lines 280304–280314), independently attests intransitive هَدَى “went aright” as well as transitive guidance, hence ambitransitive at lemma level. Darwīsh, vol. 1 pp. 24–25 (P21–P22.xhtml), identifies هُدًى as a verbal noun; the display omits tanwīn.",
-      "1:6:2:2 and 1:7:1:1 — Lane, صرط and سرط, and Darwīsh, vol. 1 p. 14, attest سِرَاط as an earlier form related to swallowing and masculine/feminine usage. QAC’s ص ر ط and masculine contextual analysis are retained; no source verb is assigned to the ص spelling.",
-      "1:6:3:2 — Darwīsh, vol. 1 p. 15, identifies underlying مُسْتَقْوِم and its weak-vowel change; the underlying form X participial pattern is recorded.",
-      "1:7:3:1 — Lane, نعم form IV (line 275087), records the prepositional frame أَنْعَمَ عَلَيْهِ بِشَيْءٍ; 8:53 explicitly has the direct object هَا denoting a favor and a prepositional recipient. 4:69 and 17:83 use the recipient phrase alone. Ambitransitive represents the independently attested prepositional and direct-object frames; the actual clause here has no overt direct object.",
-      "1:7:5:1 — Darwīsh, vol. 1 pp. 15, 19 (P12, P16.xhtml), allows غَيْرِ as adjective of الَّذِينَ or as badal of الَّذِينَ or the pronoun in عَلَيْهِمْ; the adjectival reading is adopted. Lane, غير (line 213379), attests أَغْيَار as a broken plural, despite the normally singular form in this construction.",
-      "1:7:6:2 — WBW English active paraphrase is replaced by a passive gloss to preserve the corpus passive participle and Darwīsh’s deputy-subject analysis (vol. 1 p. 15). Lane, غضب (lines 208474, 208586), attests غَضِبَ عَلَيْهِ and مَغْضُوب عَلَيْهِ.",
-      "1:7:9:2 — Lane, ضل (line 165851), attests ضُلَّال as a direct broken plural of ضَالّ; ضَوَالّ belongs to ضَالَّة and is excluded. The contextual plural is the sound masculine plural."
+      "1:1:1:2 — Darwish, vol. 1 pp. 8–10 (P5–P7.xhtml): the Basran derivation from سمو and Kufan derivation from وسم are both discussed. Retained QAC smw and Lane’s اِفْع analysis (root سمو, lines 132373–132545). The opening phrase can alternatively depend on an implied nominal predicate.",
+      "1:1:2:1; 1:2:2:2 — Darwish, vol. 1 p. 8 (P5.xhtml), and Lane اله, line 6774: the divine name is preferably treated as underived with inseparable article; alternative etymologies exist. The QAC root Alh is retained; pattern and base verb are null rather than selecting a disputed derivation. Gender and singular number are inferred from grammatical agreement, not explicitly tagged on these PN rows.",
+      "1:1:3:2; 1:3:1:2 — Lane رحم, lines 96268–96272, explicitly records the article-free رَحْمَان as imperfectly declinable; Darwish pp. 9–10 (P6–P7.xhtml) discusses the intensive pattern and distinctive divine use.",
+      "1:2:3:1 — Darwish vol. 1 pp. 13–14 (P10–P11.xhtml) gives adjective or apposition and discusses several derivations of رَبّ; Lane رب, lines 91254–91256, also gives epithet or intensive use of a verbal noun. Selected adjective and relational noun; base verb left null because the precise derivation is disputed.",
+      "1:4:1:1 — Darwish vol. 1 p. 14 (P11.xhtml) distinguishes مَالِك from the alternative reading مَلِك and explicitly gives مُلَّاك as the broken plural of مَالِك. The supplied Uthmani reading is retained.",
+      "1:5:4:1 — Lane عون, lines 202752–202754, attests both direct-object and prepositional constructions of اِسْتَعَانَ. Chose transitive as the directly attested frame here; 2:45, 2:153 and 7:128 have a complement with بِـ. Darwish vol. 1 pp. 14, 16 (P11, P13.xhtml).",
+      "1:6:1:1; 1:6:2:2 — Darwish vol. 1 pp. 14–15 (P11–P12.xhtml) permits a second direct object or accusative through omission of a preposition; 17:9 and 42:52 exemplify prepositional complements. Lane هدى lines 280304–280314 also records an intransitive sense. Selected the second-direct-object syntax here, but lemma-level transitivity is null because one label does not cover the attested frames. هُدًى is used as the verbal noun (Lane line 280338; Darwish p. 26, P23.xhtml).",
+      "1:6:2:2; 1:7:1:1 — Lane صرط, lines 154844–154846, cross-refers to سرط, line 124546; Darwish vol. 1 p. 14 (P11.xhtml) describes the road/swallowing derivation and alternative spellings. Corpus SrT retained; no specific base verb asserted for the noun.",
+      "1:7:3:1 — Lane نعم, lines 275087–275095, records a prepositional favor-bestowing sense and independent direct-object senses such as kneading well. Classified ambitransitive at the lemma level; the Quranic favor-bestowing construction here uses عَلَى, as also at 2:40 and 33:37.",
+      "1:7:5:1 — Darwish vol. 1 pp. 15, 19 (P12, P16.xhtml) allows apposition to the pronoun in عَلَيْهِمْ or to ٱلَّذِينَ, or adjectival qualification of ٱلَّذِينَ. Selected apposition to ٱلَّذِينَ. Lane غير lines 213379–213397 supports the lexical sense and alternative analyses.",
+      "1:7:6:2; 1:7:7 — WBW English distributes the wrath expression awkwardly across the participle and عَلَيْهِمْ; glossed the participle as “those subjected to wrath” using the full translations and Lane غضب line 208586. The following prepositional phrase is not separately emitted.",
+      "Contextual glosses are edited for natural English and Urdu from the supplied WBW and full-verse translations; brackets and redundant alternatives were removed. No external references used."
     ],
     "sources": [
       {
         "file": "quran-uthmani.txt",
-        "source": "Tanzil Quran Text, Uthmani v1.1, © 2007–2026 Tanzil Project; CC BY 3.0",
-        "use": "Exact Arabic surface spans. Source notice:\n# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================",
+        "source": "Tanzil Quran Text (Uthmani, Version 1.1); Copyright (C) 2007–2026 Tanzil Project; CC Attribution 3.0.\n# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================",
+        "use": "Exact aligned Arabic surface and stem spans.",
         "url": "https://tanzil.net/"
       },
       {
         "file": "quranic-corpus-morphology-0.4.txt",
-        "source": "Quranic Arabic Corpus morphology v0.4, © 2011 Kais Dukes, GNU GPL",
-        "use": "Full-corpus segmentation, morphology, raw keys and frequency counts. Source notices:\n# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Quranic Arabic Corpus (morphology, version 0.4)\n#  Copyright (C) 2011 Kais Dukes\n#  License: GNU General Public License\n#\n#  The Quranic Arabic Corpus includes syntactic and morphological\n#  annotation of the Quran, and builds on the verified Arabic text\n#  distributed by the Tanzil project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies\n#    of this file, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This annotation can be used in any website or application,\n#    provided its source (the Quranic Arabic Corpus) is clearly\n#    indicated, and a link is made to http://corpus.quran.com to enable\n#    users to keep track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies\n#    of the text, and shall be reproduced appropriately in all works\n#    derived from or containing substantial portion of this file.\n#\n#  Please check updates at: http://corpus.quran.com/download\n\n# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, version 1.0.2)\n#  Copyright (C) 2008-2009 Tanzil.info\n#  License: Creative Commons BY-ND 3.0 Unported\n#\n#  This copy of quran text is carefully produced, highly\n#  verified and continuously monitored by a group of specialists\n#  at Tanzil project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies\n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This quran text can be used in any website or application,\n#    provided its source (Tanzil.info) is clearly indicated, and\n#    a link is made to http://tanzil.info to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies\n#    of the text, and shall be reproduced appropriately in all files\n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.info/updates/\n#\n#====================================================================",
-        "url": "http://corpus.quran.com/download"
+        "source": "Quranic Arabic Corpus v0.4, Kais Dukes (2011), GPL.\n# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Quranic Arabic Corpus (morphology, version 0.4)\n#  Copyright (C) 2011 Kais Dukes\n#  License: GNU General Public License\n#\n#  The Quranic Arabic Corpus includes syntactic and morphological\n#  annotation of the Quran, and builds on the verified Arabic text\n#  distributed by the Tanzil project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies\n#    of this file, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This annotation can be used in any website or application,\n#    provided its source (the Quranic Arabic Corpus) is clearly\n#    indicated, and a link is made to http://corpus.quran.com to enable\n#    users to keep track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies\n#    of the text, and shall be reproduced appropriately in all works\n#    derived from or containing substantial portion of this file.\n#\n#  Please check updates at: http://corpus.quran.com/download\n\n# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, version 1.0.2)\n#  Copyright (C) 2008-2009 Tanzil.info\n#  License: Creative Commons BY-ND 3.0 Unported\n#\n#  This copy of quran text is carefully produced, highly\n#  verified and continuously monitored by a group of specialists\n#  at Tanzil project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies\n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This quran text can be used in any website or application,\n#    provided its source (Tanzil.info) is clearly indicated, and\n#    a link is made to http://tanzil.info to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies\n#    of the text, and shall be reproduced appropriately in all files\n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.info/updates/\n#\n#====================================================================",
+        "use": "All 114 surahs: segmentation, POS, inflection, raw keys, frequencies.",
+        "url": "https://corpus.quran.com/download/"
       },
       {
         "file": "wbw.en.json",
-        "source": "Quran word-by-word English dataset (supplied JSON; translator/edition not stated in file)",
-        "use": "Contextual English glosses, joined by verse_key and position.",
+        "source": "Quran word-by-word English translation data, supplied JSON; translator not identified in file.",
+        "use": "English contextual glosses, positions and alignment.",
         "url": null
       },
       {
         "file": "wbw.ur.json",
-        "source": "Quran word-by-word Urdu dataset (supplied JSON; translator/edition not stated in file)",
-        "use": "Contextual Urdu glosses, joined by verse_key and position.",
+        "source": "Quran word-by-word Urdu translation data, supplied JSON; translator not identified in file.",
+        "use": "Urdu contextual glosses, positions and alignment.",
         "url": null
       },
       {
         "file": "en.sahih.txt",
-        "source": "Saheeh International; Tanzil en.sahih, updated 2011-04-24",
-        "use": "Full English verse translations and parallel verses.",
-        "url": "https://tanzil.net/"
+        "source": "Saheeh International English translation, supplied text.",
+        "use": "Full verse context, 1:1–7.",
+        "url": null
       },
       {
         "file": "ur.jalandhry.txt",
-        "source": "Fateh Muhammad Jalandhry; Tanzil ur.jalandhry, updated 2010-12-24",
-        "use": "Full Urdu verse translations.",
-        "url": "https://tanzil.net/"
+        "source": "Fateh Muhammad Jalandhry Urdu translation, supplied text.",
+        "use": "Full verse context, 1:1–7.",
+        "url": null
       },
       {
         "file": "Lane's Lexicon.txt",
-        "source": "Edward William Lane, An Arabic-English Lexicon; text conversion by Naveed Ul Islam; CC BY-SA 3.0 US",
-        "use": "Root/headword entries: اسم/سمو، اله، رحم، حمد، رب، علم، ملك، يوم، دين، عبد، عون، هدى، صرط/سرط، قوم، نعم، غير، غضب، ضل. Lexical senses, morphology, plurals and verb frames.",
+        "source": "Edward William Lane, An Arabic-English Lexicon; text conversion by Naveed Ul Islam; CC BY-SA 3.0 US.",
+        "use": "Root entries and cross-references (local text line numbers): اله 6724–6791; دين 85877–86068; رب 91184–91256; رحم 96182–96376; حمد 56849–56935; سرط 124502–124589; سمو 132373–132556; صرط 154840–154849; ضل 165693–165851; عبد 178176–178255; علم 197016–197270; عون 202724–202830; غضب 208472–208591; غير 213313–213484; قوم 240470–240687; ملك 261709–261780; نعم 275071–275174; هدى 280302–280361; يوم 290363–290391.",
         "url": "http://www.perseus.tufts.edu/hopper/collection?collection=Perseus:corpus:perseus,work,Lane,%20An%20Arabic-English%20Lexicon"
       },
       {
         "file": "I'rab al-Qur'an wa Bayanuhu.epub",
-        "source": "Muḥyī al-Dīn Darwīsh, إعراب القرآن وبيانه, 4th ed., 1415 AH; Dar al-Irshad, Dar al-Yamama, Dar Ibn Kathir",
-        "use": "OPF spine: vol. 1 pp. 8–20 (OEBPS/xhtml/P5.xhtml–P17.xhtml), Al-Fātiḥah; pp. 24–25 (P21–P22.xhtml), 2:1–5, verbal noun هدى. Grammar, alternative analyses and lexical observations.",
+        "source": "Muḥyī al-Dīn Darwīsh, إعراب القرآن وبيانه, 4th ed., 1415 AH, 10 vols., Dar al-Irshad / Dar al-Yamamah / Dar Ibn Kathir.",
+        "use": "OPF spine, Surah 1 heading and language, syntax, rhetoric and notes: vol. 1 printed pp. 8–20 (OEBPS/xhtml/P5–P17.xhtml); p. 26 (P23.xhtml) for guidance verbal noun discussion.",
         "url": null
       }
     ]
