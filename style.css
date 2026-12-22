@@ -19,7 +19,7 @@ body {
     place-items: center;
     overflow: hidden;
     font-family: "DM Sans", sans-serif;
-    padding: 0 30px;
+    padding: 0 40px;
 }
 
 a {
@@ -40,6 +40,8 @@ h1 {
     font-family: "Reem Kufi", serif;
     color: darkorange;
     font-size: 26px;
+    -webkit-user-select: none;
+    user-select: none;
 }
 
 #header {
@@ -132,6 +134,8 @@ h1 {
     display: grid;
     place-items: center;
     transition: background 0.2s;
+    -webkit-user-select: none;
+    user-select: none;
 }
 
 .navigation:hover {

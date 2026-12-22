@@ -1,0 +1,219 @@
+KEY FOR UNDERSTANDING MUFRAD:	Lemma Qualities & Morphology
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+01    lemma_qualities     /     Dictionary information
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+The first seven properties describe verbs. The remaining six describe nominals. Keys and fixed values match the JSON.
+A radical is a root letter. Forms I–XII use three radicals. QI–QIV use four. The patterns show how each form is built.
+“Arabic text” and “array of strings” name data types. The examples illustrate what these fields can contain.
+A null value means the property is inapplicable or unknown. An empty list is written [].
+
+───────────────┼─────────────────────┼─────────────────────┼────────────────────────────────────────────┼───────────────
+Property       │ What it describes   │ Value or type       │ What the value means                       │ Arabic example
+═══════════════╪═════════════════════╪═════════════════════╪════════════════════════════════════════════╪═══════════════
+form           │ The verb’s pattern  │ I                   │ Basic three-letter form. The middle vowel  │ فَعَلَ
+               │ in the dictionary.  │                     │ varies. See form_i_vowels below.           │
+               │ The Roman numeral   │ II                  │ Doubles the second radical. Often makes    │ فَعَّلَ
+               │ identifies the      │                     │ an action intensive or causative.          │
+               │ pattern. Its        │ III                 │ Lengthens the vowel after the first        │ فَاعَلَ
+               │ meaning depends on  │                     │ radical. Often involves another party.     │
+               │ the root and        │ IV                  │ Adds an initial hamzah. Often means        │ أَفْعَلَ
+               │ context.            │                     │ to cause someone to do something.          │
+               │                     │ V                   │ Adds ta- to Form II. Often describes an    │ تَفَعَّلَ
+               │                     │                     │ action affecting the subject itself.       │
+               │                     │ VI                  │ Adds ta- to Form III. Often expresses      │ تَفَاعَلَ
+               │                     │                     │ mutual action.                             │
+               │                     │ VII                 │ Adds in- before the root. Often describes  │ اِنْفَعَلَ
+               │                     │                     │ a change undergone by the subject.         │
+               │                     │ VIII                │ Inserts t after the first radical. This    │ اِفْتَعَلَ
+               │                     │                     │ consonant may merge with a nearby sound.   │
+               │                     │ IX                  │ Doubles the last radical. Often describes  │ اِفْعَلَّ
+               │                     │                     │ a color or physical characteristic.        │
+               │                     │ X                   │ Adds ista-. It can express seeking or      │ اِسْتَفْعَلَ
+               │                     │                     │ requesting something.                      │
+               │                     │ XI                  │ Rare form related to IX, with a long ā     │ اِفْعَالَّ
+               │                     │                     │ before the doubled final radical.          │
+               │                     │ XII                 │ Rare form with an inserted w and           │ اِفْعَوْعَلَ
+               │                     │                     │ a repeated second radical.                 │
+               │                     │ QI                  │ Basic four-letter form.                    │ فَعْلَلَ
+               │                     │ QII                 │ Adds ta- to the basic four-letter form.    │ تَفَعْلَلَ
+               │                     │ QIII                │ Adds an initial i and inserts n after      │ اِفْعَنْلَلَ
+               │                     │                     │ the second of four radicals.               │
+               │                     │ QIV                 │ Adds an initial i and doubles the last     │ اِفْعَلَلَّ
+               │                     │                     │ of four radicals.                          │
+               │                     │ null                │ The verb pattern is unresolved.            │
+───────────────┼─────────────────────┼─────────────────────┼────────────────────────────────────────────┼───────────────
+root_class     │ Whether the root    │ sound               │ No radical is wāw or yāʾ. Hamzah and       │ ع ب د
+               │ contains a weak     │                     │ doubling alone do not make a root weak.    │
+               │ letter.             │ weak                │ At least one radical is wāw or yāʾ.        │ ق و ل
+               │                     │ null                │ The root class is unknown.                 │
+───────────────┼─────────────────────┼─────────────────────┼────────────────────────────────────────────┼───────────────
+weak_type      │ Which radicals are  │ initial_w           │ Assimilated. The first radical is wāw.     │ و ع د
+               │ weak. The suffix w  │ initial_y           │ Assimilated. The first radical is yāʾ.     │ ي س ر
+               │ means wāw and y     │ hollow_w            │ Hollow. The middle radical is wāw.         │ ق و ل
+               │ means yāʾ. The      │ hollow_y            │ Hollow. The middle radical is yāʾ.         │ ب ي ع
+               │ examples show roots │ final_w             │ Defective. The last radical is wāw.        │ د ع و
+               │ in their original   │ final_y             │ Defective. The last radical is yāʾ.        │ ه د ي
+               │ order.              │ double_adjacent     │ Two weak radicals occur side by side.      │ ط و ي
+               │                     │ double_separated    │ A sound letter separates the weak pair.    │ و ق ي
+               │                     │ null                │ The root is sound or its weak type is      │
+               │                     │                     │ unknown.                                   │
+───────────────┼─────────────────────┼─────────────────────┼────────────────────────────────────────────┼───────────────
+form_i_vowels  │ Vowel on the middle │ a~u                 │ Perfect fatḥah, imperfect ḍammah.          │ نَصَرَ يَنْصُرُ
+               │ radical in the      │ a~i                 │ Perfect fatḥah, imperfect kasrah.          │ ضَرَبَ يَضْرِبُ
+               │ active perfect,     │ a~a                 │ Fatḥah in both forms.                      │ فَتَحَ يَفْتَحُ
+               │ then imperfect.     │ i~a                 │ Perfect kasrah, imperfect fatḥah.          │ سَمِعَ يَسْمَعُ
+               │ Read the Arabic     │ i~i                 │ Kasrah in both forms.                      │ حَسِبَ يَحْسِبُ
+               │ pair from right to  │ u~u                 │ Ḍammah in both forms.                      │ كَرُمَ يَكْرُمُ
+               │ left.               │ null                │ Outside triliteral Form I, or the pair     │
+               │                     │                     │ is unknown.                                │
+───────────────┼─────────────────────┼─────────────────────┼────────────────────────────────────────────┼───────────────
+imperfect      │ The verb’s citation │ Arabic text         │ Third person masculine singular, usually   │ يَعْبُدُ
+               │ form in the         │                     │ active indicative. Here, “he worships.”    │
+               │ imperfect.          │ null                │ No reliable imperfect form is available.   │
+───────────────┼─────────────────────┼─────────────────────┼────────────────────────────────────────────┼───────────────
+verbal_noun    │ The verb’s maṣdar,  │ Arabic text         │ One attested noun naming the action or     │ عِبَادَة
+               │ or action noun.     │                     │ state without tense. Here, “worship.”      │
+               │                     │ null                │ No reliable maṣdar has been established.   │
+───────────────┼─────────────────────┼─────────────────────┼────────────────────────────────────────────┼───────────────
+transitivity   │ How many direct     │ intransitive        │ Takes no direct object.                    │ جَلَسَ
+               │ objects the active  │ transitive          │ Takes one direct object.                   │ كَتَبَ رِسَالَةً
+               │ verb can take. A    │ ditransitive        │ Takes two direct objects in the same       │ أَعْطَاهُ كِتَابًا
+               │ prepositional       │                     │ construction, as in “gave him a book.”     │
+               │ complement does not │ tritransitive       │ Takes three direct objects together.       │ أَعْلَمْتُهُ زَيْدًا
+               │ count. An omitted   │                     │ The example means “I informed him          │ حَاضِرًا
+               │ object can still be │                     │ that Zayd was present.”                    │
+               │ implied.            │ ambitransitive      │ Can take a direct object or stand alone.   │ نَقَصَ / نَقَصَهُ
+               │                     │                     │ Here, “decreased” or “reduced it.”         │
+               │                     │ null                │ The evidence is unclear or no single       │
+               │                     │                     │ label fits the construction.               │
+───────────────┼─────────────────────┼─────────────────────┼────────────────────────────────────────────┼───────────────
+derivation     │ The kind of nominal │ lexical_noun        │ A basic noun with no more specific         │ اِسْم
+               │ or how it was       │                     │ derivation assigned.                       │
+               │ formed. This is a   │ proper_name         │ Names a particular person, place or        │ إِبْرَاهِيم
+               │ lexical category.   │                     │ other individual entity.                   │
+               │ Its role in the     │ collective_noun     │ Refers to a group as a unit.               │ قَوْم
+               │ sentence can vary.  │ relational_noun     │ Expresses a relation to another item,      │ غَيْر
+               │                     │                     │ such as “other than.”                      │
+               │                     │ time_noun           │ Names a time or period.                    │ يَوْم
+               │                     │ place_noun          │ Names a place, often where an action       │ مَسْجِد
+               │                     │                     │ takes place.                               │
+               │                     │ verbal_noun         │ A maṣdar naming an action or state.        │ حَمْد
+               │                     │                     │ Here the headword itself is the noun.      │
+               │                     │ active_participle   │ Describes the doer of an action or the     │ كَاتِب
+               │                     │                     │ bearer of a state.                         │
+               │                     │ passive_participle  │ Describes what receives or undergoes       │ مَكْتُوب
+               │                     │                     │ an action.                                 │
+               │                     │ intensive_adjective │ Expresses an especially strong or          │ غَفَّار
+               │                     │                     │ frequent quality.                          │
+               │                     │ adjective           │ Describes a quality with no more           │ كَبِير
+               │                     │                     │ specific derivation assigned.              │
+               │                     │ elative             │ Expresses comparison or superiority,       │ أَكْبَر
+               │                     │                     │ as in “greater” or “greatest.”             │
+               │                     │ nisba               │ Expresses affiliation, origin or           │ عَرَبِيّ
+               │                     │                     │ relation, as in “Arab” or “Arabic.”        │
+               │                     │ instrument_noun     │ Names a tool used to perform an action.    │ مِفْتَاح
+               │                     │ numeral             │ Expresses a number or order.               │ ثَلَاثَة
+               │                     │ adverb              │ Specifies a circumstance such as when      │ فَوْق
+               │                     │                     │ or where something happens.                │
+               │                     │ other               │ A known category outside those listed.     │
+               │                     │ null                │ The category could not be determined.      │
+───────────────┼─────────────────────┼─────────────────────┼────────────────────────────────────────────┼───────────────
+pattern        │ The nominal’s word  │ Arabic text         │ A template for the root letters and any    │ فَاعِل
+               │ pattern or wazn.    │                     │ added sounds. Here it fits “writer.”       │
+               │                     │ null                │ No reliable pattern has been assigned.     │
+───────────────┼─────────────────────┼─────────────────────┼────────────────────────────────────────────┼───────────────
+base_verb      │ The source verb of  │ Arabic text         │ The vocalized verb from which the noun     │ مَلَكَ
+               │ a derived nominal.  │                     │ or adjective is formed.                    │
+               │                     │ null                │ No source verb applies or is verified.     │
+───────────────┼─────────────────────┼─────────────────────┼────────────────────────────────────────────┼───────────────
+base_verb_form │ The pattern of that │ I–XII               │ Same three-radical codes and meanings      │ مَلَكَ
+               │ source verb.        │                     │ as form above. The example is Form I.      │
+               │                     │ QI–QIV              │ Same four-radical codes as form above.     │ زَلْزَلَ
+               │                     │                     │ The example is Form QI.                    │
+               │                     │ null                │ The source verb or its form is unknown     │
+               │                     │                     │ or inapplicable.                           │
+───────────────┼─────────────────────┼─────────────────────┼────────────────────────────────────────────┼───────────────
+broken_plurals │ Plural forms made   │ array of strings    │ One or more vocalized broken plurals.      │ أَسْمَاء
+               │ by changing the     │                     │ The example means “names.”                 │
+               │ internal pattern.   │ []                  │ No broken plural was verified. A regular   │
+               │                     │                     │ plural may still exist.                    │
+───────────────┼─────────────────────┼─────────────────────┼────────────────────────────────────────────┼───────────────
+is_diptote     │ Whether the bare    │ true                │ Diptote. Usually has no tanwīn and takes   │ بِمَسَاجِدَ
+               │ headword has        │                     │ fatḥah in the genitive unless definite     │
+               │ restricted case     │                     │ with al- or heading an iḍāfah.             │
+               │ endings.            │ false               │ Triptote. Normally takes kasrah in the     │ بِكِتَابٍ
+               │                     │                     │ genitive and allows tanwīn when bare.      │
+               │                     │ null                │ Indeclinable, uncertain or inapplicable.   │
+───────────────┼─────────────────────┼─────────────────────┼────────────────────────────────────────────┼───────────────
+
+
+02    morphology_here     /     Grammatical features in the verse
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+Verbs use conjugation, voice, person, number, gender and mood. Nominals use case, number, gender and construct.
+The Abbr. column follows formatMorphology(). A dash (—) means the formatter skips the value. It prints no dash.
+The card joins visible labels with • in the order shown below. Numbers are integers. true and false are booleans.
+
+────────────┼─────────────────────┼─────────────┼───────┼───────────────────────────────────────────────┼───────────────
+Property    │ What it describes   │ Value       │ Abbr. │ What the value means                          │ Arabic example
+════════════╪═════════════════════╪═════════════╪═══════╪═══════════════════════════════════════════════╪═══════════════
+case        │ The grammatical     │ nominative  │ NOM   │ Often marks a subject or the predicate of     │ كِتَابٌ
+            │ case of a nominal   │             │       │ a nominal sentence.                           │
+            │ in this sentence.   │ accusative  │ ACC   │ Often marks a direct object. It also occurs   │ كِتَابًا
+            │                     │             │       │ in other roles, including many adverbials.    │
+            │                     │ genitive    │ GEN   │ Used after a preposition or for the second    │ كِتَابٍ
+            │                     │             │       │ member of an iḍāfah.                          │
+            │                     │ null        │ —     │ The case is unavailable or unresolved.        │
+────────────┼─────────────────────┼─────────────┼───────┼───────────────────────────────────────────────┼───────────────
+conjugation │ The form of the     │ perfect     │ PERF  │ Presents the action as a whole. Commonly      │ كَتَبَ
+            │ verb as it occurs   │             │       │ expresses a past event, as in “he wrote.”     │
+            │ in the verse.       │ imperfect   │ IMPF  │ Often describes an ongoing, habitual or       │ يَكْتُبُ
+            │                     │             │       │ future action, as in “he writes.”             │
+            │                     │ imperative  │ IMPV  │ Addresses someone with a command, request     │ اُكْتُبْ
+            │                     │             │       │ or prayer. Here, “write!”                     │
+            │                     │ null        │ —     │ The conjugation could not be established.     │
+────────────┼─────────────────────┼─────────────┼───────┼───────────────────────────────────────────────┼───────────────
+voice       │ How the subject     │ active      │ ACT   │ The subject carries out the action or is      │ كَتَبَ
+            │ relates to the      │             │       │ in the stated condition. Here, “he wrote.”    │
+            │ action of a verb.   │ passive     │ PASS  │ The doer is left unstated. The example        │ كُتِبَ
+            │                     │             │       │ means “it was written.”                       │
+            │                     │ null        │ —     │ The voice is unknown.                         │
+────────────┼─────────────────────┼─────────────┼───────┼───────────────────────────────────────────────┼───────────────
+person      │ The speaker’s       │ 1           │ 1ST   │ First person. The speaker or a group          │ أَكْتُبُ
+            │ relation to the     │             │       │ including the speaker, “I” or “we.”           │
+            │ verb’s subject.     │ 2           │ 2ND   │ Second person. The person or people           │ تَكْتُبُ
+            │                     │             │       │ addressed, “you.”                             │
+            │                     │ 3           │ 3RD   │ Third person. Whoever or whatever is being    │ يَكْتُبُ
+            │                     │             │       │ discussed, “he,” “she,” “it” or “they.”       │
+            │                     │ null        │ —     │ The person is unknown.                        │
+────────────┼─────────────────────┼─────────────┼───────┼───────────────────────────────────────────────┼───────────────
+number      │ Grammatical number  │ singular    │ SIN   │ Singular form, ordinarily referring to one.   │ كِتَابٌ
+            │ of the nominal or   │ dual        │ DUAL  │ Dual form, ordinarily referring to two.       │ كِتَابَانِ
+            │ the verb form.      │ plural      │ PLU   │ Plural form, ordinarily referring to three    │ كُتُبٌ
+            │                     │             │       │ or more.                                      │
+            │                     │ null        │ —     │ Number is unspecified or cannot be assigned.  │
+────────────┼─────────────────────┼─────────────┼───────┼───────────────────────────────────────────────┼───────────────
+gender      │ Grammatical gender  │ masculine   │ MASC  │ Masculine agreement. Here, “a male writer.”   │ كَاتِبٌ
+            │ of the nominal or   │ feminine    │ FEM   │ Feminine agreement. Here, “a female writer.”  │ كَاتِبَةٌ
+            │ verb form.          │ null        │ —     │ Gender is shared, unspecified or unknown.     │ نَكْتُبُ
+            │                     │             │       │ “We write” applies to either gender.          │
+────────────┼─────────────────────┼─────────────┼───────┼───────────────────────────────────────────────┼───────────────
+mood        │ The grammatical     │ indicative  │ IND   │ Marfūʿ. The usual mood of an imperfect verb   │ يَكْتُبُ
+            │ mood of an          │             │       │ without a subjunctive or jussive governor.    │
+            │ imperfect verb. The │ subjunctive │ SUBJ  │ Manṣūb. Triggered here by lan, giving the     │ لَنْ يَكْتُبَ
+            │ examples show how a │             │       │ meaning “he will not write.”                  │
+            │ preceding particle  │ jussive     │ JUSS  │ Majzūm. Triggered here by lam, giving the     │ لَمْ يَكْتُبْ
+            │ can change the      │             │       │ meaning “he did not write.”                   │
+            │ ending.             │ null        │ —     │ Used for perfect and imperative verbs, or     │
+            │                     │             │       │ when the imperfect mood is unresolved.        │
+────────────┼─────────────────────┼─────────────┼───────┼───────────────────────────────────────────────┼───────────────
+construct   │ Whether the nominal │ true        │ CST   │ The noun heads an iḍāfah. A possessive        │ كِتَابُ زَيْدٍ
+            │ heads an iḍāfah, a  │             │       │ suffix also qualifies. In the example,        │
+            │ phrase such as      │             │       │ the head is the first word, “book.”           │
+            │ “Zayd’s book.”      │ false       │ —     │ The nominal does not head an iḍāfah.          │ كِتَابٌ
+            │                     │ null        │ —     │ Construct status is uncertain or does         │
+            │                     │             │       │ not apply.                                    │
+────────────┼─────────────────────┼─────────────┼───────┼───────────────────────────────────────────────┼───────────────
+
+Verb pattern reference — E. W. Lane, An Arabic-English Lexicon, introductory list of verb forms.
