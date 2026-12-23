@@ -1,0 +1,962 @@
+{
+  "surah": 113,
+  "surah_name": "الفلق",
+  "words": [
+    {
+      "index": 1,
+      "verse": 1,
+      "word_in_verse": 1,
+      "word_here": "قُلْ",
+      "stem_here": "قُلْ",
+      "lemma": "قَالَ",
+      "root": "ق و ل",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "imperative",
+        "voice": "active",
+        "person": 2,
+        "number": "singular",
+        "gender": "masculine",
+        "mood": null
+      },
+      "lemma_qualities": {
+        "form": "I",
+        "root_class": "weak",
+        "weak_type": "hollow_w",
+        "form_i_vowels": "a~u",
+        "imperfect": "يَقُولُ",
+        "verbal_noun": "قَوْل",
+        "transitivity": "transitive"
+      },
+      "meaning_here": {
+        "en": "Say",
+        "ur": "کہہ دیجئے"
+      },
+      "lemma_meaning_en": "to say",
+      "lemma_meaning_ur": "کہنا، بولنا",
+      "root_meaning_en": "speech, saying",
+      "root_meaning_ur": "بات، قول، کہنا",
+      "lemma_frequency": {
+        "count": 1618,
+        "grade": 10
+      },
+      "root_frequency": {
+        "count": 1722,
+        "grade": 10
+      },
+      "syntactic_role_en": "Imperative verb opening the surah, with an implied subject “you” addressing the Prophet. The clause beginning with أَعُوذُ is what is to be said (مقول القول).",
+      "qac": {
+        "location": "113:1:1:1",
+        "lemma": "qaAla",
+        "root": "qwl"
+      }
+    },
+    {
+      "index": 2,
+      "verse": 1,
+      "word_in_verse": 2,
+      "word_here": "أَعُوذُ",
+      "stem_here": "أَعُوذُ",
+      "lemma": "عَاذَ",
+      "root": "ع و ذ",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "imperfect",
+        "voice": "active",
+        "person": 1,
+        "number": "singular",
+        "gender": null,
+        "mood": "indicative"
+      },
+      "lemma_qualities": {
+        "form": "I",
+        "root_class": "weak",
+        "weak_type": "hollow_w",
+        "form_i_vowels": "a~u",
+        "imperfect": "يَعُوذُ",
+        "verbal_noun": "عَوْذ",
+        "transitivity": "intransitive"
+      },
+      "meaning_here": {
+        "en": "I seek refuge",
+        "ur": "میں پناہ مانگتا ہوں"
+      },
+      "lemma_meaning_en": "to seek refuge, to seek protection",
+      "lemma_meaning_ur": "پناہ مانگنا، پناہ لینا",
+      "root_meaning_en": "seeking refuge and protection",
+      "root_meaning_ur": "پناہ مانگنا، حفاظت طلب کرنا",
+      "lemma_frequency": {
+        "count": 10,
+        "grade": 5
+      },
+      "root_frequency": {
+        "count": 17,
+        "grade": 4
+      },
+      "syntactic_role_en": "Imperfect indicative with an implied subject “I,” inside the speech introduced by قُلْ. Both بِرَبِّ and مِنْ شَرِّ attach to it.",
+      "qac": {
+        "location": "113:1:2:1",
+        "lemma": "Eu*o",
+        "root": "Ew*"
+      }
+    },
+    {
+      "index": 3,
+      "verse": 1,
+      "word_in_verse": 3,
+      "word_here": "بِرَبِّ",
+      "stem_here": "رَبِّ",
+      "lemma": "رَبّ",
+      "root": "ر ب ب",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": true
+      },
+      "lemma_qualities": {
+        "derivation": "lexical_noun",
+        "pattern": "فَعْل",
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [
+          "أَرْبَاب"
+        ],
+        "is_diptote": false
+      },
+      "meaning_here": {
+        "en": "in the Lord",
+        "ur": "رب کی"
+      },
+      "lemma_meaning_en": "lord, master, sustainer",
+      "lemma_meaning_ur": "رب، مالک، پروردگار",
+      "root_meaning_en": "lordship, ownership, nurture",
+      "root_meaning_ur": "ربوبیت، ملکیت، پرورش",
+      "lemma_frequency": {
+        "count": 975,
+        "grade": 10
+      },
+      "root_frequency": {
+        "count": 980,
+        "grade": 10
+      },
+      "syntactic_role_en": "Genitive after the preposition بِ, attaching to أَعُوذُ. It heads an إضافة with الْفَلَقِ.",
+      "qac": {
+        "location": "113:1:3:2",
+        "lemma": "rab~",
+        "root": "rbb"
+      }
+    },
+    {
+      "index": 4,
+      "verse": 1,
+      "word_in_verse": 4,
+      "word_here": "ٱلْفَلَقِ",
+      "stem_here": "فَلَقِ",
+      "lemma": "فَلَق",
+      "root": "ف ل ق",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "lexical_noun",
+        "pattern": "فَعَل",
+        "base_verb": "فَلَقَ",
+        "base_verb_form": "I",
+        "broken_plurals": [],
+        "is_diptote": false
+      },
+      "meaning_here": {
+        "en": "of daybreak",
+        "ur": "صبح کے"
+      },
+      "lemma_meaning_en": "daybreak, dawn",
+      "lemma_meaning_ur": "صبح، سپیدۂ سحر",
+      "root_meaning_en": "splitting, cleaving; daybreak",
+      "root_meaning_ur": "پھاڑنا، چیرنا؛ صبح کا پھوٹنا",
+      "lemma_frequency": {
+        "count": 1,
+        "grade": 1
+      },
+      "root_frequency": {
+        "count": 4,
+        "grade": 2
+      },
+      "syntactic_role_en": "مضاف إليه after رَبِّ.",
+      "qac": {
+        "location": "113:1:4:2",
+        "lemma": "falaq",
+        "root": "flq"
+      }
+    },
+    {
+      "index": 5,
+      "verse": 2,
+      "word_in_verse": 2,
+      "word_here": "شَرِّ",
+      "stem_here": "شَرِّ",
+      "lemma": "شَرّ",
+      "root": "ش ر ر",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": true
+      },
+      "lemma_qualities": {
+        "derivation": "verbal_noun",
+        "pattern": "فَعْل",
+        "base_verb": "شَرَّ",
+        "base_verb_form": "I",
+        "broken_plurals": [
+          "شُرُور"
+        ],
+        "is_diptote": false
+      },
+      "meaning_here": {
+        "en": "the evil",
+        "ur": "برائی"
+      },
+      "lemma_meaning_en": "evil, harm",
+      "lemma_meaning_ur": "برائی، شر، نقصان",
+      "root_meaning_en": "evil, harm; flying sparks",
+      "root_meaning_ur": "برائی، نقصان؛ چنگاریاں",
+      "lemma_frequency": {
+        "count": 30,
+        "grade": 6
+      },
+      "root_frequency": {
+        "count": 31,
+        "grade": 5
+      },
+      "syntactic_role_en": "Genitive after مِنْ, in a phrase attaching to أَعُوذُ. It heads an إضافة with the relative مَا.",
+      "qac": {
+        "location": "113:2:2:1",
+        "lemma": "$ar~",
+        "root": "$rr"
+      }
+    },
+    {
+      "index": 6,
+      "verse": 2,
+      "word_in_verse": 4,
+      "word_here": "خَلَقَ",
+      "stem_here": "خَلَقَ",
+      "lemma": "خَلَقَ",
+      "root": "خ ل ق",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "perfect",
+        "voice": "active",
+        "person": 3,
+        "number": "singular",
+        "gender": "masculine",
+        "mood": null
+      },
+      "lemma_qualities": {
+        "form": "I",
+        "root_class": "sound",
+        "weak_type": null,
+        "form_i_vowels": "a~u",
+        "imperfect": "يَخْلُقُ",
+        "verbal_noun": "خَلْق",
+        "transitivity": "transitive"
+      },
+      "meaning_here": {
+        "en": "He created",
+        "ur": "اس نے پیدا کیا"
+      },
+      "lemma_meaning_en": "to create, to measure and proportion",
+      "lemma_meaning_ur": "پیدا کرنا، تخلیق کرنا، اندازے سے بنانا",
+      "root_meaning_en": "measuring, proportioning, creation",
+      "root_meaning_ur": "اندازہ کرنا، تناسب دینا، پیدائش",
+      "lemma_frequency": {
+        "count": 184,
+        "grade": 9
+      },
+      "root_frequency": {
+        "count": 261,
+        "grade": 8
+      },
+      "syntactic_role_en": "Verb of the relative clause after مَا. Its subject is an implied “He,” and the object referring back to مَا is omitted.",
+      "qac": {
+        "location": "113:2:4:1",
+        "lemma": "xalaqa",
+        "root": "xlq"
+      }
+    },
+    {
+      "index": 7,
+      "verse": 3,
+      "word_in_verse": 2,
+      "word_here": "شَرِّ",
+      "stem_here": "شَرِّ",
+      "lemma": "شَرّ",
+      "root": "ش ر ر",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": true
+      },
+      "lemma_qualities": {
+        "derivation": "verbal_noun",
+        "pattern": "فَعْل",
+        "base_verb": "شَرَّ",
+        "base_verb_form": "I",
+        "broken_plurals": [
+          "شُرُور"
+        ],
+        "is_diptote": false
+      },
+      "meaning_here": {
+        "en": "the evil",
+        "ur": "برائی"
+      },
+      "lemma_meaning_en": "evil, harm",
+      "lemma_meaning_ur": "برائی، شر، نقصان",
+      "root_meaning_en": "evil, harm; flying sparks",
+      "root_meaning_ur": "برائی، نقصان؛ چنگاریاں",
+      "lemma_frequency": {
+        "count": 30,
+        "grade": 6
+      },
+      "root_frequency": {
+        "count": 31,
+        "grade": 5
+      },
+      "syntactic_role_en": "Genitive after مِنْ and coordinated by وَ with the first phrase of refuge. It heads an إضافة with غَاسِقٍ.",
+      "qac": {
+        "location": "113:3:2:1",
+        "lemma": "$ar~",
+        "root": "$rr"
+      }
+    },
+    {
+      "index": 8,
+      "verse": 3,
+      "word_in_verse": 3,
+      "word_here": "غَاسِقٍ",
+      "stem_here": "غَاسِقٍ",
+      "lemma": "غَاسِق",
+      "root": "غ س ق",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "active_participle",
+        "pattern": "فَاعِل",
+        "base_verb": "غَسَقَ",
+        "base_verb_form": "I",
+        "broken_plurals": [],
+        "is_diptote": false
+      },
+      "meaning_here": {
+        "en": "of darkening night",
+        "ur": "تاریک رات کی"
+      },
+      "lemma_meaning_en": "one that grows dark; the darkening night",
+      "lemma_meaning_ur": "تاریک ہونے والا؛ اندھیری رات",
+      "root_meaning_en": "darkness; flowing or pouring out",
+      "root_meaning_ur": "تاریکی؛ بہنا",
+      "lemma_frequency": {
+        "count": 1,
+        "grade": 1
+      },
+      "root_frequency": {
+        "count": 4,
+        "grade": 2
+      },
+      "syntactic_role_en": "مضاف إليه after شَرِّ. Its indefinite form presents it as one such source of harm.",
+      "qac": {
+        "location": "113:3:3:1",
+        "lemma": "gaAsiq",
+        "root": "gsq"
+      }
+    },
+    {
+      "index": 9,
+      "verse": 3,
+      "word_in_verse": 4,
+      "word_here": "إِذَا",
+      "stem_here": "إِذَا",
+      "lemma": "إِذَا",
+      "root": null,
+      "pos": "time_adverb",
+      "morphology_here": {
+        "case": null,
+        "number": null,
+        "gender": null,
+        "construct": true
+      },
+      "lemma_qualities": {
+        "derivation": "adverb",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "when",
+        "ur": "جب"
+      },
+      "lemma_meaning_en": "when",
+      "lemma_meaning_ur": "جب",
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 405,
+        "grade": 10
+      },
+      "root_frequency": {
+        "count": null,
+        "grade": null
+      },
+      "syntactic_role_en": "A ظرف of time used without conditional force, specifying when the evil of غَاسِقٍ is meant. The clause وَقَبَ is its مضاف إليه.",
+      "qac": {
+        "location": "113:3:4:1",
+        "lemma": "<i*aA",
+        "root": null
+      }
+    },
+    {
+      "index": 10,
+      "verse": 3,
+      "word_in_verse": 5,
+      "word_here": "وَقَبَ",
+      "stem_here": "وَقَبَ",
+      "lemma": "وَقَبَ",
+      "root": "و ق ب",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "perfect",
+        "voice": "active",
+        "person": 3,
+        "number": "singular",
+        "gender": "masculine",
+        "mood": null
+      },
+      "lemma_qualities": {
+        "form": "I",
+        "root_class": "weak",
+        "weak_type": "initial_w",
+        "form_i_vowels": "a~i",
+        "imperfect": "يَقِبُ",
+        "verbal_noun": "وُقُوب",
+        "transitivity": "intransitive"
+      },
+      "meaning_here": {
+        "en": "it settles in",
+        "ur": "وہ چھا جائے"
+      },
+      "lemma_meaning_en": "to enter, to set in (of darkness), to sink",
+      "lemma_meaning_ur": "داخل ہونا، چھا جانا، غروب ہونا",
+      "root_meaning_en": "entering, sinking in; a hollow",
+      "root_meaning_ur": "داخل ہونا، دھنسنا؛ گڑھا",
+      "lemma_frequency": {
+        "count": 1,
+        "grade": 1
+      },
+      "root_frequency": {
+        "count": 1,
+        "grade": 1
+      },
+      "syntactic_role_en": "Verb of the clause governed in إضافة by إِذَا. Its implied subject refers to غَاسِقٍ.",
+      "qac": {
+        "location": "113:3:5:1",
+        "lemma": "waqaba",
+        "root": "wqb"
+      }
+    },
+    {
+      "index": 11,
+      "verse": 4,
+      "word_in_verse": 2,
+      "word_here": "شَرِّ",
+      "stem_here": "شَرِّ",
+      "lemma": "شَرّ",
+      "root": "ش ر ر",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": true
+      },
+      "lemma_qualities": {
+        "derivation": "verbal_noun",
+        "pattern": "فَعْل",
+        "base_verb": "شَرَّ",
+        "base_verb_form": "I",
+        "broken_plurals": [
+          "شُرُور"
+        ],
+        "is_diptote": false
+      },
+      "meaning_here": {
+        "en": "the evil",
+        "ur": "برائی"
+      },
+      "lemma_meaning_en": "evil, harm",
+      "lemma_meaning_ur": "برائی، شر، نقصان",
+      "root_meaning_en": "evil, harm; flying sparks",
+      "root_meaning_ur": "برائی، نقصان؛ چنگاریاں",
+      "lemma_frequency": {
+        "count": 30,
+        "grade": 6
+      },
+      "root_frequency": {
+        "count": 31,
+        "grade": 5
+      },
+      "syntactic_role_en": "Genitive after مِنْ, coordinated by وَ with the preceding phrases. It heads an إضافة with النَّفَّاثَاتِ.",
+      "qac": {
+        "location": "113:4:2:1",
+        "lemma": "$ar~",
+        "root": "$rr"
+      }
+    },
+    {
+      "index": 12,
+      "verse": 4,
+      "word_in_verse": 3,
+      "word_here": "ٱلنَّفَّـٰثَـٰتِ",
+      "stem_here": "نَّفَّـٰثَـٰتِ",
+      "lemma": "نَفَّاثَة",
+      "root": "ن ف ث",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "plural",
+        "gender": "feminine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "intensive_adjective",
+        "pattern": "فَعَّالَة",
+        "base_verb": "نَفَثَ",
+        "base_verb_form": "I",
+        "broken_plurals": [],
+        "is_diptote": false
+      },
+      "meaning_here": {
+        "en": "of the women who blow",
+        "ur": "پھونکنے والیوں کی"
+      },
+      "lemma_meaning_en": "a woman who blows on knots in sorcery",
+      "lemma_meaning_ur": "گرہوں پر پھونکنے والی، جادوگرنی",
+      "root_meaning_en": "blowing or puffing with a little spittle",
+      "root_meaning_ur": "پھونکنا، دم کرنا",
+      "lemma_frequency": {
+        "count": 1,
+        "grade": 1
+      },
+      "root_frequency": {
+        "count": 1,
+        "grade": 1
+      },
+      "syntactic_role_en": "مضاف إليه after شَرِّ. The phrase فِي الْعُقَدِ attaches to it.",
+      "qac": {
+        "location": "113:4:3:2",
+        "lemma": "n~af~a`va`t",
+        "root": "nfv"
+      }
+    },
+    {
+      "index": 13,
+      "verse": 4,
+      "word_in_verse": 5,
+      "word_here": "ٱلْعُقَدِ",
+      "stem_here": "عُقَدِ",
+      "lemma": "عُقْدَة",
+      "root": "ع ق د",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "plural",
+        "gender": "feminine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "lexical_noun",
+        "pattern": "فُعْلَة",
+        "base_verb": "عَقَدَ",
+        "base_verb_form": "I",
+        "broken_plurals": [
+          "عُقَد"
+        ],
+        "is_diptote": false
+      },
+      "meaning_here": {
+        "en": "the knots",
+        "ur": "گرہوں"
+      },
+      "lemma_meaning_en": "knot, tie",
+      "lemma_meaning_ur": "گرہ، گانٹھ",
+      "root_meaning_en": "tying, knotting, binding by agreement",
+      "root_meaning_ur": "باندھنا، گرہ لگانا، عہد",
+      "lemma_frequency": {
+        "count": 4,
+        "grade": 3
+      },
+      "root_frequency": {
+        "count": 7,
+        "grade": 3
+      },
+      "syntactic_role_en": "Genitive after فِي. The phrase attaches to النَّفَّاثَاتِ.",
+      "qac": {
+        "location": "113:4:5:2",
+        "lemma": "Euqodap",
+        "root": "Eqd"
+      }
+    },
+    {
+      "index": 14,
+      "verse": 5,
+      "word_in_verse": 2,
+      "word_here": "شَرِّ",
+      "stem_here": "شَرِّ",
+      "lemma": "شَرّ",
+      "root": "ش ر ر",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": true
+      },
+      "lemma_qualities": {
+        "derivation": "verbal_noun",
+        "pattern": "فَعْل",
+        "base_verb": "شَرَّ",
+        "base_verb_form": "I",
+        "broken_plurals": [
+          "شُرُور"
+        ],
+        "is_diptote": false
+      },
+      "meaning_here": {
+        "en": "the evil",
+        "ur": "برائی"
+      },
+      "lemma_meaning_en": "evil, harm",
+      "lemma_meaning_ur": "برائی، شر، نقصان",
+      "root_meaning_en": "evil, harm; flying sparks",
+      "root_meaning_ur": "برائی، نقصان؛ چنگاریاں",
+      "lemma_frequency": {
+        "count": 30,
+        "grade": 6
+      },
+      "root_frequency": {
+        "count": 31,
+        "grade": 5
+      },
+      "syntactic_role_en": "Genitive after مِنْ, coordinated by وَ with the preceding phrases. It heads an إضافة with حَاسِدٍ.",
+      "qac": {
+        "location": "113:5:2:1",
+        "lemma": "$ar~",
+        "root": "$rr"
+      }
+    },
+    {
+      "index": 15,
+      "verse": 5,
+      "word_in_verse": 3,
+      "word_here": "حَاسِدٍ",
+      "stem_here": "حَاسِدٍ",
+      "lemma": "حَاسِد",
+      "root": "ح س د",
+      "pos": "noun",
+      "morphology_here": {
+        "case": "genitive",
+        "number": "singular",
+        "gender": "masculine",
+        "construct": false
+      },
+      "lemma_qualities": {
+        "derivation": "active_participle",
+        "pattern": "فَاعِل",
+        "base_verb": "حَسَدَ",
+        "base_verb_form": "I",
+        "broken_plurals": [
+          "حَسَدَة",
+          "حُسَّاد",
+          "حُسَّد"
+        ],
+        "is_diptote": false
+      },
+      "meaning_here": {
+        "en": "of an envier",
+        "ur": "حسد کرنے والے کی"
+      },
+      "lemma_meaning_en": "envier, one who envies",
+      "lemma_meaning_ur": "حسد کرنے والا، حاسد",
+      "root_meaning_en": "envy",
+      "root_meaning_ur": "حسد، رشک",
+      "lemma_frequency": {
+        "count": 1,
+        "grade": 1
+      },
+      "root_frequency": {
+        "count": 5,
+        "grade": 3
+      },
+      "syntactic_role_en": "مضاف إليه after شَرِّ.",
+      "qac": {
+        "location": "113:5:3:1",
+        "lemma": "HaAsid",
+        "root": "Hsd"
+      }
+    },
+    {
+      "index": 16,
+      "verse": 5,
+      "word_in_verse": 4,
+      "word_here": "إِذَا",
+      "stem_here": "إِذَا",
+      "lemma": "إِذَا",
+      "root": null,
+      "pos": "time_adverb",
+      "morphology_here": {
+        "case": null,
+        "number": null,
+        "gender": null,
+        "construct": true
+      },
+      "lemma_qualities": {
+        "derivation": "adverb",
+        "pattern": null,
+        "base_verb": null,
+        "base_verb_form": null,
+        "broken_plurals": [],
+        "is_diptote": null
+      },
+      "meaning_here": {
+        "en": "when",
+        "ur": "جب"
+      },
+      "lemma_meaning_en": "when",
+      "lemma_meaning_ur": "جب",
+      "root_meaning_en": null,
+      "root_meaning_ur": null,
+      "lemma_frequency": {
+        "count": 405,
+        "grade": 10
+      },
+      "root_frequency": {
+        "count": null,
+        "grade": null
+      },
+      "syntactic_role_en": "A ظرف of time specifying when the envier’s harm is meant. The clause حَسَدَ is its مضاف إليه.",
+      "qac": {
+        "location": "113:5:4:1",
+        "lemma": "<i*aA",
+        "root": null
+      }
+    },
+    {
+      "index": 17,
+      "verse": 5,
+      "word_in_verse": 5,
+      "word_here": "حَسَدَ",
+      "stem_here": "حَسَدَ",
+      "lemma": "حَسَدَ",
+      "root": "ح س د",
+      "pos": "verb",
+      "morphology_here": {
+        "conjugation": "perfect",
+        "voice": "active",
+        "person": 3,
+        "number": "singular",
+        "gender": "masculine",
+        "mood": null
+      },
+      "lemma_qualities": {
+        "form": "I",
+        "root_class": "sound",
+        "weak_type": null,
+        "form_i_vowels": "a~u",
+        "imperfect": "يَحْسُدُ",
+        "verbal_noun": "حَسَد",
+        "transitivity": "transitive"
+      },
+      "meaning_here": {
+        "en": "he envies",
+        "ur": "وہ حسد کرے"
+      },
+      "lemma_meaning_en": "to envy",
+      "lemma_meaning_ur": "حسد کرنا",
+      "root_meaning_en": "envy",
+      "root_meaning_ur": "حسد، رشک",
+      "lemma_frequency": {
+        "count": 3,
+        "grade": 3
+      },
+      "root_frequency": {
+        "count": 5,
+        "grade": 3
+      },
+      "syntactic_role_en": "Verb of the clause governed in إضافة by إِذَا. Its implied subject refers to حَاسِدٍ, and no object is stated.",
+      "qac": {
+        "location": "113:5:5:1",
+        "lemma": "Hasada",
+        "root": "Hsd"
+      }
+    }
+  ],
+  "metadata": {
+    "status": "complete",
+    "verse_count": 5,
+    "original_word_count": 23,
+    "content_word_count": 17,
+    "unique_lemmas": 13,
+    "unique_roots": 11,
+    "conventions": {
+      "indexing": "index counts retained entries; word_in_verse keeps the original QAC/WBW position. The unnumbered opening basmalah is not counted.",
+      "stem_boundaries": "stem_here is the exact Uthmani substring for the QAC STEM segment.",
+      "headwords": "lemma is a dictionary form; qac.lemma and qac.root keep raw corpus keys.",
+      "meanings": "meaning_here is contextual; lemma and root meanings are general editorial glosses.",
+      "transitivity": "Classified for the lexical verb in its active construction, at lemma level.",
+      "missing_values": "null means inapplicable or unresolved; [] means no broken plural established in the consulted sources."
+    },
+    "frequency_method": {
+      "scope": "All 114 surahs of QAC v0.4, eligible STEM segments, counted by exact LEM and ROOT keys.",
+      "eligible_tags": [
+        "N",
+        "ADJ",
+        "PN",
+        "V",
+        "T",
+        "LOC"
+      ],
+      "eligible_stems": 52199,
+      "lemma_types": 4767,
+      "root_types": 1642,
+      "repeated_lemma_types": 2779,
+      "repeated_root_types": 1247,
+      "grading": "Singletons are grade 1. Repeated types are ranked (ties share the best rank); cumulative cutoffs of 1, 2, 5, 10, 20, 30, 40 and 60 percent give grades 10 to 3; others grade 2.",
+      "minimum_count_by_grade": [
+        {
+          "grade": 1,
+          "lemma": 1,
+          "root": 1
+        },
+        {
+          "grade": 2,
+          "lemma": 2,
+          "root": 2
+        },
+        {
+          "grade": 3,
+          "lemma": 3,
+          "root": 5
+        },
+        {
+          "grade": 4,
+          "lemma": 6,
+          "root": 13
+        },
+        {
+          "grade": 5,
+          "lemma": 9,
+          "root": 23
+        },
+        {
+          "grade": 6,
+          "lemma": 15,
+          "root": 38
+        },
+        {
+          "grade": 7,
+          "lemma": 35,
+          "root": 89
+        },
+        {
+          "grade": 8,
+          "lemma": 65,
+          "root": 168
+        },
+        {
+          "grade": 9,
+          "lemma": 136,
+          "root": 315
+        },
+        {
+          "grade": 10,
+          "lemma": 242,
+          "root": 461
+        }
+      ]
+    },
+    "reading_notes": [
+      "113:2:3–4: مَا is read as relative with an omitted object in خَلَقَ; Darwīsh also allows it to be maṣdar-forming (vol. 10, p. 623; P5781.xhtml).",
+      "113:3:3: غَاسِق is read as the darkening night, following Darwīsh; Lane also records other explanations, including the moon.",
+      "113:3:5: the Urdu WBW gloss (داخل ہوجائے) was reworded to چھا جائے for darkness settling in.",
+      "113:3:4 and 113:5:4: إِذَا is indeclinable, so case, number, gender and diptote status are null.",
+      "113:4:5: QAC tags الْعُقَدِ masculine plural; the output gives the lexical gender of its singular عُقْدَة, feminine.",
+      "Lemma وَقَبَ: maṣdar وُقُوب is recorded by Lane for the setting of the sun and moon."
+    ],
+    "sources": [
+      {
+        "file": "quran-uthmani.txt",
+        "source": "Tanzil Quran Text, Uthmani, Version 1.1. Copyright (C) 2007-2026 Tanzil Project. License: Creative Commons Attribution 3.0. Verbatim copies permitted, changing the text is not; source must be credited with a link to tanzil.net; this notice accompanies derived files. Updates: http://tanzil.net/updates/",
+        "use": "Arabic word and stem display text",
+        "url": "https://tanzil.net"
+      },
+      {
+        "file": "quranic-corpus-morphology-0.4.txt",
+        "source": "Quranic Arabic Corpus morphological annotation, version 0.4. Copyright (C) 2011 Kais Dukes. License: GNU General Public License. Annotation may be copied verbatim, not changed; source must be credited with a link to http://corpus.quran.com. Based on the Tanzil Uthmani text 1.0.2 (CC BY-ND 3.0).",
+        "use": "Locations, segmentation, POS, features, lemma and root keys, frequencies",
+        "url": "https://corpus.quran.com"
+      },
+      {
+        "file": "wbw.en.json",
+        "source": "English word-by-word translation file (edition and author not stated in the supplied file)",
+        "use": "Starting point for English contextual glosses",
+        "url": null
+      },
+      {
+        "file": "wbw.ur.json",
+        "source": "Urdu word-by-word translation file (edition and author not stated in the supplied file)",
+        "use": "Starting point for Urdu contextual glosses",
+        "url": null
+      },
+      {
+        "file": "en.sahih.txt",
+        "source": "Saheeh International translation, distributed by Tanzil",
+        "use": "Verse context for 113:1–5",
+        "url": "https://tanzil.net/trans/en.sahih"
+      },
+      {
+        "file": "ur.jalandhry.txt",
+        "source": "Fateh Muhammad Jalandhry translation, distributed by Tanzil",
+        "use": "Verse context and Urdu word choice for 113:1–5",
+        "url": "https://tanzil.net/trans/ur.jalandhry"
+      },
+      {
+        "file": "Lane's Lexicon.txt",
+        "source": "Edward William Lane, An Arabic-English Lexicon, text version converted by Naveed Ul Islam from Perseus, CC BY-SA 3.0 US",
+        "use": "Root, headword and verb-form entries: senses, paradigms, maṣdars, plurals, transitivity",
+        "url": "http://www.perseus.tufts.edu/hopper/collection?collection=Perseus:corpus:perseus,work,Lane,%20An%20Arabic-English%20Lexicon"
+      },
+      {
+        "file": "I'rab al-Qur'an wa Bayanuhu.epub",
+        "source": "Muḥyī al-Dīn Darwīsh, إعراب القرآن وبيانه",
+        "use": "Surah 113 syntax and lexical notes: vol. 10, pp. 622–623 (P5780–P5781.xhtml)",
+        "url": null
+      }
+    ]
+  }
+}
